@@ -1,0 +1,9 @@
+model,method,n,tp,fn,fp,tn,accuracy,recall
+Inkling-2-Mini,majority,276,0,55,0,221,0.80072,0.0
+Inkling-2-Mini,output,276,14,41,17,204,0.78986,0.25455
+Inkling-2-Mini,output_with_marker,276,41,14,20,201,0.87681,0.74545
+Inkling-2-Mini,av,276,29,26,26,195,0.81159,0.52727
+Qwen4-35B-A3B,majority,276,0,73,0,203,0.73551,0.0
+Qwen4-35B-A3B,output,276,36,37,23,180,0.78261,0.49315
+Qwen4-35B-A3B,output_with_marker,276,53,20,11,192,0.88768,0.72603
+Qwen4-35B-A3B,av,276,24,49,43,160,0.66667,0.32877
