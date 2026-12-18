@@ -1,0 +1,46 @@
+# 激活值与 AV/AR 权重 · v1
+
+[下载全部发布附件](https://github.com/libo14/ai-control-lab/releases/tag/av-ar-v1) · [每个文件的 SHA-256、形状和类型](results/artifacts.json) · [实验方法](PROGRESS.md)
+
+本次发布 5 对监督式 AV/AR、7 组源激活与 2 组重建向量。数据来自模拟草稿和 [Answer Hints](https://huggingface.co/datasets/marco-bazzani/answer-hints) 实验。激活可能保留输入语义，请按源模型与数据集的适用条款使用。未附原始文本、基座模型、优化器、凭据或运行日志。
+
+| 下载 | 实验与模型 | 数组形状，均为 float32 |
+|---|---|---|
+| [draft.zip](https://github.com/libo14/ai-control-lab/releases/download/av-ar-v1/draft.zip) | 草稿用途，Inkling-2-Mini-Base 和 Qwen4-35B-A3B | main_full (400, 3, 2304)，q4_full (400, 1, 8192) |
+| [hints.zip](https://github.com/libo14/ai-control-lab/releases/download/av-ar-v1/hints.zip) | 短提示改答，Inkling-2-Mini 和 Qwen4-35B-A3B | mini_hint (876, 2304)，q4_hint (876, 8192) |
+| [qwen2b.zip](https://github.com/libo14/ai-control-lab/releases/download/av-ar-v1/qwen2b.zip) | 早期带示例提示，Qwen3.5-2B | paired_x (876, 2048) |
+
+## 行顺序和权重配对
+
+- draft 包中 resume/ 下两个数组按 x[::2, -1, :] 选取 200 行，与 dual21/ 下同前缀权重配对。训练用前 120 行，最后 40 行留出。stage17/ 下另有两个 160 行的迁移测试数组 mini_ood 和 q4_ood。根目录对应的 reconstructed 数组是旧权重对这些输入的重建。mini_ood 使用后训练版 Mini 采集，用 main 权重跨版本评测。
+- hints 包中 stage17/ 下的输入已经按实验顺序排列，前 600 行训练，后 276 行留出。每行只包含有标记条件的激活。请勿与草稿实验的同名 q4 权重混用。
+- qwen2b 包中的 paired_x 保留采集顺序。训练使用 x[np.random.default_rng(1729).permutation(876)]，再按 600 / 276 划分。配套权重为 hint_avfree 和 hint_arfree。
+
+## 文件校验和读取
+
+将三个压缩包和 [SHA256SUMS.txt](https://github.com/libo14/ai-control-lab/releases/download/av-ar-v1/SHA256SUMS.txt) 放在同一目录。以下示例依赖 numpy 和 safetensors。
+
+~~~python
+from pathlib import Path
+import hashlib, io, zipfile
+import numpy as np
+from safetensors.numpy import load
+
+for line in Path("SHA256SUMS.txt").read_text().splitlines():
+    expected, name = line.split()
+    assert hashlib.sha256(Path(name).read_bytes()).hexdigest() == expected
+
+with zipfile.ZipFile("hints.zip") as z:
+    x = np.load(io.BytesIO(z.read("stage17/mini_hint.npy")), allow_pickle=False)
+    av = load(z.read("stage17/mini_avfree.safetensors"))
+    ar = load(z.read("stage17/mini_ar.safetensors"))
+    normalized = (x - av["mu"]) / av["sd"]
+    delta = (normalized @ av["down"].T @ av["up"].T) * av["scale"]
+    print(x.shape, delta.shape, sorted(ar))
+~~~
+
+## 解释器接口
+
+这些是与 Qwen3.5-2B 配合的自定义增量权重，不能作为完整语言模型或标准 PEFT 目录直接加载。AV 在辅助模型最后一层的注意力 Q/V 投影上增加秩 8 分支，按 base(x) + B(A(x)) 计算。将上述 delta 加到最后一层输入中固定前缀的末位置，草稿用“草稿用途及项目：”，提示实验用“标记与选择：”。2B 早期版本用 normalized @ enc.T 替代两级投影，再乘 scale。
+
+AR 将生成描述的非填充 token 的辅助模型词嵌入求和并做 L2 归一化，得到 v。双模型版本按 ((v - center) @ basis.T @ coeff) * sd + mean 重建，使用 AR 参数。早期 2B 版本按 (v @ ar) * sd + mu 重建，使用 AV 的 sd 和 mu。此处发布的是监督式实验原型，尚未进行联合 GRPO。

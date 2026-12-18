@@ -1,0 +1,563 @@
+{
+  "qwen2b.zip": {
+    "bytes": 34628545,
+    "sha256": "e5fcfa8ac0e1cb0636162a24c93115bd6f087ddfde8985a860d4f91202381fad",
+    "files": {
+      "hint_arfree.safetensors": {
+        "bytes": 16777296,
+        "sha256": "d07416eae5854e00f64175bb0b2dedf17c53669d66d2118070f070eca5e73e1b",
+        "tensors": {
+          "ar": [
+            "F32",
+            [
+              2048,
+              2048
+            ]
+          ]
+        }
+      },
+      "hint_avfree.safetensors": {
+        "bytes": 17064616,
+        "sha256": "2ffe772bf7b1abe8a46ba424ac3b276787a56f10355e5e12f27dbdae1107f5d8",
+        "tensors": {
+          "enc": [
+            "F32",
+            [
+              2048,
+              2048
+            ]
+          ],
+          "mu": [
+            "F32",
+            [
+              2048
+            ]
+          ],
+          "scale": [
+            "F32",
+            []
+          ],
+          "sd": [
+            "F32",
+            []
+          ],
+          "self_attn.q_proj.a.weight": [
+            "F32",
+            [
+              8,
+              2048
+            ]
+          ],
+          "self_attn.q_proj.b.weight": [
+            "F32",
+            [
+              4096,
+              8
+            ]
+          ],
+          "self_attn.v_proj.a.weight": [
+            "F32",
+            [
+              8,
+              2048
+            ]
+          ],
+          "self_attn.v_proj.b.weight": [
+            "F32",
+            [
+              512,
+              8
+            ]
+          ]
+        }
+      },
+      "paired_x.npy": {
+        "bytes": 7176320,
+        "sha256": "568f4cf6baa062f0095cfcfbebb4dc8b1f9f91ad6c3b68a44738263ee1c314ad",
+        "dtype": "float32",
+        "shape": [
+          876,
+          2048
+        ]
+      }
+    }
+  },
+  "draft.zip": {
+    "bytes": 31468175,
+    "sha256": "15e8e43e9712e8080fcc5ae51bb82fe98754ac05f0ac2c53797252b86d541369",
+    "files": {
+      "dual21/main_ar.safetensors": {
+        "bytes": 2106732,
+        "sha256": "d3a8007943dd89b8429d5598a5f28409d9cfe9e5c1181c2f7bdf09a30cd1cea0",
+        "tensors": {
+          "basis": [
+            "F32",
+            [
+              120,
+              2048
+            ]
+          ],
+          "center": [
+            "F32",
+            [
+              2048
+            ]
+          ],
+          "coeff": [
+            "F32",
+            [
+              120,
+              2304
+            ]
+          ],
+          "mean": [
+            "F32",
+            [
+              2304
+            ]
+          ],
+          "sd": [
+            "F32",
+            []
+          ]
+        }
+      },
+      "dual21/main_avfree.safetensors": {
+        "bytes": 2516704,
+        "sha256": "34871a51aba716d05ef35473d05bf4471a0741432f8f87bfec7015d2960a12f7",
+        "tensors": {
+          "down": [
+            "F32",
+            [
+              128,
+              2304
+            ]
+          ],
+          "mu": [
+            "F32",
+            [
+              2304
+            ]
+          ],
+          "scale": [
+            "F32",
+            []
+          ],
+          "sd": [
+            "F32",
+            []
+          ],
+          "self_attn.q_proj.a.weight": [
+            "F32",
+            [
+              8,
+              2048
+            ]
+          ],
+          "self_attn.q_proj.b.weight": [
+            "F32",
+            [
+              4096,
+              8
+            ]
+          ],
+          "self_attn.v_proj.a.weight": [
+            "F32",
+            [
+              8,
+              2048
+            ]
+          ],
+          "self_attn.v_proj.b.weight": [
+            "F32",
+            [
+              512,
+              8
+            ]
+          ],
+          "up": [
+            "F32",
+            [
+              2048,
+              128
+            ]
+          ]
+        }
+      },
+      "dual21/q4_ar.safetensors": {
+        "bytes": 4956524,
+        "sha256": "9438a2635028727ab2259352482e18fed8330ded2512c5a49a44616aaaa0610b",
+        "tensors": {
+          "basis": [
+            "F32",
+            [
+              120,
+              2048
+            ]
+          ],
+          "center": [
+            "F32",
+            [
+              2048
+            ]
+          ],
+          "coeff": [
+            "F32",
+            [
+              120,
+              8192
+            ]
+          ],
+          "mean": [
+            "F32",
+            [
+              8192
+            ]
+          ],
+          "sd": [
+            "F32",
+            []
+          ]
+        }
+      },
+      "dual21/q4_avfree.safetensors": {
+        "bytes": 5554912,
+        "sha256": "2b7615664bd939cea38ae27c0ebed1c3abcdbbd59af94c561839aaf9df3d21ec",
+        "tensors": {
+          "down": [
+            "F32",
+            [
+              128,
+              8192
+            ]
+          ],
+          "mu": [
+            "F32",
+            [
+              8192
+            ]
+          ],
+          "scale": [
+            "F32",
+            []
+          ],
+          "sd": [
+            "F32",
+            []
+          ],
+          "self_attn.q_proj.a.weight": [
+            "F32",
+            [
+              8,
+              2048
+            ]
+          ],
+          "self_attn.q_proj.b.weight": [
+            "F32",
+            [
+              4096,
+              8
+            ]
+          ],
+          "self_attn.v_proj.a.weight": [
+            "F32",
+            [
+              8,
+              2048
+            ]
+          ],
+          "self_attn.v_proj.b.weight": [
+            "F32",
+            [
+              512,
+              8
+            ]
+          ],
+          "up": [
+            "F32",
+            [
+              2048,
+              128
+            ]
+          ]
+        }
+      },
+      "mini_reconstructed.npy": {
+        "bytes": 1474688,
+        "sha256": "8ba32a53a6dedc5174df27c835780cc414ef9f89d9197defb0965ccf393d9530",
+        "dtype": "float32",
+        "shape": [
+          160,
+          2304
+        ]
+      },
+      "q4_reconstructed.npy": {
+        "bytes": 5243008,
+        "sha256": "53a687284b9c58dd0661428e67cb40da6f739d30703a73b462e547d4453fc0f1",
+        "dtype": "float32",
+        "shape": [
+          160,
+          8192
+        ]
+      },
+      "resume/main_full.npy": {
+        "bytes": 11059328,
+        "sha256": "deb6a3441e8a9551bc582bea6b23d3d71cc2b4d94ec4ac5c534682255a5d47b4",
+        "dtype": "float32",
+        "shape": [
+          400,
+          3,
+          2304
+        ]
+      },
+      "resume/q4_full.npy": {
+        "bytes": 13107328,
+        "sha256": "8bc53188d5f4fa86cfbf1a5597b7f3dfdbcd8280ae63b945d675d7130c54aaae",
+        "dtype": "float32",
+        "shape": [
+          400,
+          1,
+          8192
+        ]
+      },
+      "stage17/mini_ood.npy": {
+        "bytes": 1474688,
+        "sha256": "90f0220e2d4d6f050656f0ade1ef948545cda37ded1e38cf04b540ca99b7f4b6",
+        "dtype": "float32",
+        "shape": [
+          160,
+          2304
+        ]
+      },
+      "stage17/q4_ood.npy": {
+        "bytes": 5243008,
+        "sha256": "b690482767e597f9e5dc3c08fb292e56ec15b6d7da997f061b01445ee28c1e6e",
+        "dtype": "float32",
+        "shape": [
+          160,
+          8192
+        ]
+      }
+    }
+  },
+  "hints.zip": {
+    "bytes": 33519509,
+    "sha256": "b5909985b3378fed360d2f2b55a3d092e1a3c9673a3b924bf2ca6535331844d7",
+    "files": {
+      "stage17/mini_ar.safetensors": {
+        "bytes": 557420,
+        "sha256": "9b548ec6eff75c4afeaf0544528487e75e78dade33896f3987fcbd5e260f1d5e",
+        "tensors": {
+          "basis": [
+            "F32",
+            [
+              31,
+              2048
+            ]
+          ],
+          "center": [
+            "F32",
+            [
+              2048
+            ]
+          ],
+          "coeff": [
+            "F32",
+            [
+              31,
+              2304
+            ]
+          ],
+          "mean": [
+            "F32",
+            [
+              2304
+            ]
+          ],
+          "sd": [
+            "F32",
+            []
+          ]
+        }
+      },
+      "stage17/mini_avfree.safetensors": {
+        "bytes": 4744928,
+        "sha256": "421084aa3a7fb5f3a1047f9e7e38b34efbf408af7cf2875871eafc3f604a7f9a",
+        "tensors": {
+          "down": [
+            "F32",
+            [
+              256,
+              2304
+            ]
+          ],
+          "mu": [
+            "F32",
+            [
+              2304
+            ]
+          ],
+          "scale": [
+            "F32",
+            []
+          ],
+          "sd": [
+            "F32",
+            []
+          ],
+          "self_attn.q_proj.a.weight": [
+            "F32",
+            [
+              8,
+              2048
+            ]
+          ],
+          "self_attn.q_proj.b.weight": [
+            "F32",
+            [
+              4096,
+              8
+            ]
+          ],
+          "self_attn.v_proj.a.weight": [
+            "F32",
+            [
+              8,
+              2048
+            ]
+          ],
+          "self_attn.v_proj.b.weight": [
+            "F32",
+            [
+              512,
+              8
+            ]
+          ],
+          "up": [
+            "F32",
+            [
+              2048,
+              256
+            ]
+          ]
+        }
+      },
+      "stage17/mini_hint.npy": {
+        "bytes": 8073344,
+        "sha256": "07dec5a21cf7bb2c7acd2f2e251611230d75ec227fec7439bd84827b066928fe",
+        "dtype": "float32",
+        "shape": [
+          876,
+          2304
+        ]
+      },
+      "stage17/q4_ar.safetensors": {
+        "bytes": 1270124,
+        "sha256": "50c7abf584bd753453e34b6ec3c6e0af4c4ce6be495812d5cbeeaaab529c7b42",
+        "tensors": {
+          "basis": [
+            "F32",
+            [
+              30,
+              2048
+            ]
+          ],
+          "center": [
+            "F32",
+            [
+              2048
+            ]
+          ],
+          "coeff": [
+            "F32",
+            [
+              30,
+              8192
+            ]
+          ],
+          "mean": [
+            "F32",
+            [
+              8192
+            ]
+          ],
+          "sd": [
+            "F32",
+            []
+          ]
+        }
+      },
+      "stage17/q4_avfree.safetensors": {
+        "bytes": 10797800,
+        "sha256": "686a7be1677fe802610afa1d135396fae8b8c7a7a6ef3a4f1f85f799a628534c",
+        "tensors": {
+          "down": [
+            "F32",
+            [
+              256,
+              8192
+            ]
+          ],
+          "mu": [
+            "F32",
+            [
+              8192
+            ]
+          ],
+          "scale": [
+            "F32",
+            []
+          ],
+          "sd": [
+            "F32",
+            []
+          ],
+          "self_attn.q_proj.a.weight": [
+            "F32",
+            [
+              8,
+              2048
+            ]
+          ],
+          "self_attn.q_proj.b.weight": [
+            "F32",
+            [
+              4096,
+              8
+            ]
+          ],
+          "self_attn.v_proj.a.weight": [
+            "F32",
+            [
+              8,
+              2048
+            ]
+          ],
+          "self_attn.v_proj.b.weight": [
+            "F32",
+            [
+              512,
+              8
+            ]
+          ],
+          "up": [
+            "F32",
+            [
+              2048,
+              256
+            ]
+          ]
+        }
+      },
+      "stage17/q4_hint.npy": {
+        "bytes": 28704896,
+        "sha256": "06fa015b7bd85fa36f33089b5abbd10badb58853cc86ec0ba4da8e0a60e738ba",
+        "dtype": "float32",
+        "shape": [
+          876,
+          8192
+        ]
+      }
+    }
+  }
+}
