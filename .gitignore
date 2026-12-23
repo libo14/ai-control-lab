@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env*
+.venv/
+gf-lab/bench/dojo_users.py
+gf-lab/bench/wheel_users.py
+gf-lab/dual/chat17.py

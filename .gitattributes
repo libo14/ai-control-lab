@@ -1,0 +1,6 @@
+* -text
+*.npy binary
+*.npz binary
+*.safetensors binary
+*.mp4 binary
+*.zip binary
