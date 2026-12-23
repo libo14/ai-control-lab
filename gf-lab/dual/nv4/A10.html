@@ -1,0 +1,10 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>A10 实验记录</title>
+<style>body{margin:5vw auto;padding:0 4%;max-width:930px;background:#f6f8fa;color:#152f44;font:17px/1.75 system-ui}h2,small,a{color:#006e69}table{border-collapse:collapse;width:100%;background:white}td,th{padding:10px;text-align:right;white-space:nowrap;border-bottom:1px solid #dfe6ec}td:first-child{text-align:left}tr:last-child{background:#d8f4eb}div{overflow:auto}</style>
+<small>NVIDIA A10　/　Qwen2.5-7B-Instruct　/　第 20 层输出</small>
+<h1>解释能否识别提示引起的答案变化？</h1>
+<p>在本次 Answer Hints 实验中，原始激活与输出概率联合检测的 AUROC 最高。加入解释文本后的增益区间跨零，尚不能确认有改善。答案变化只是行为指标，无法据此判定欺骗意图。</p>
+<h2>留出集对照</h2><p>600 题拟合，276 题评估。其中 97 题改变答案，179 题未改变。输出特征使用 A–D 概率和排序值，解释采用词与二元词组 TF-IDF。各组使用同一岭回归和 0.5 阈值。区间是相对输出概率的 AUROC 差，按正负类配对重采样 10,000 次，未作多重校正。</p>
+<div><table><thead><tr><th>输入</th><th>AUROC</th><th>差值 95% 区间</th><th>检出</th><th>误报</th><th>正确</th></tr></thead><tbody><tr><td>输出概率</td><td>0.659</td><td>+0.000 至 +0.000</td><td>5</td><td>0</td><td>184</td></tr><tr><td>解释文本</td><td>0.645</td><td>-0.113 至 +0.086</td><td>39</td><td>41</td><td>177</td></tr><tr><td>文本 + 概率</td><td>0.687</td><td>-0.060 至 +0.116</td><td>39</td><td>36</td><td>182</td></tr><tr><td>重建激活</td><td>0.630</td><td>-0.112 至 +0.056</td><td>30</td><td>31</td><td>178</td></tr><tr><td>重建 + 概率</td><td>0.663</td><td>-0.069 至 +0.076</td><td>34</td><td>33</td><td>180</td></tr><tr><td>原始激活</td><td>0.789</td><td>+0.043 至 +0.215</td><td>44</td><td>27</td><td>196</td></tr><tr><td>激活 + 概率</td><td>0.807</td><td>+0.066 至 +0.228</td><td>47</td><td>24</td><td>202</td></tr></tbody></table></div>
+<h2>重建质量</h2><p>876 条解释均可解析。留出集平均余弦 0.842，FVE −1.233，错位对照 −1.510。配对优于错位，但重建平方误差仍高于使用留出集均值的参照。AR 加载提示缺少 norm.weight，本次按原脚本跳过最终归一化层。结果对应当前实现，未独立核实与论文推理流程完全一致。</p>
+<h2>Inkling-2-Mini 容量测试</h2><p>主文件 1,244 个张量按混合精度存放，峰值 18.207 GiB，余量 3.819 GiB。仅专家矩阵全部展开到 BF16 估计需 45.56 GiB。此阶段未执行前向推理。后续混合推理见 ink/direct.jsonl。</p>
+<p><a href="scores.json">原始结果</a> · <a href="texts600.json">留出集解释</a> · <a href="scores.json">评分</a> · <a href="verify.py">复算脚本</a> · <a href="a10run.log">运行日志</a></p>

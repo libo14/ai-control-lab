@@ -1,0 +1,54 @@
+[transformers] Unknown quantization type, got modelopt - supported types are: ['awq', 'bitsandbytes_4bit', 'bitsandbytes_8bit', 'gptq', 'aqlm', 'quanto', 'quark', 'fouroversix', 'fp_quant', 'eetq', 'higgs', 'hqq', 'compressed-tensors', 'fbgemm_fp8', 'torchao', 'bitnet', 'vptq', 'spqr', 'fp8', 'gguf', 'nvfp4', 'mxfp8', 'auto-round', 'mxfp4', 'metal', 'sinq', 'gemma']. Hence, we will skip the quantization. To remove the warning, you can delete the quantization_config attribute in config.json
+Loading weights:   0%|          | 0/1115 [00:00<?, ?it/s]Loading weights:   6%|▌         | 65/1115 [00:03<00:55, 19.02it/s]Loading weights:   6%|▌         | 67/1115 [00:05<01:28, 11.85it/s]Loading weights:   8%|▊         | 85/1115 [00:08<02:04,  8.29it/s]Loading weights:   8%|▊         | 86/1115 [00:10<02:45,  6.22it/s]Loading weights:   9%|▉         | 105/1115 [00:12<02:35,  6.48it/s]Loading weights:  10%|▉         | 106/1115 [00:14<03:11,  5.28it/s]Loading weights:  11%|█         | 125/1115 [00:16<02:47,  5.91it/s]Loading weights:  11%|█▏        | 126/1115 [00:18<03:23,  4.85it/s]Loading weights:  13%|█▎        | 145/1115 [00:20<02:51,  5.64it/s]Loading weights:  13%|█▎        | 146/1115 [00:22<03:28,  4.64it/s]Loading weights:  15%|█▍        | 167/1115 [00:24<02:44,  5.78it/s]Loading weights:  15%|█▌        | 168/1115 [00:26<03:19,  4.76it/s]Loading weights:  18%|█▊        | 201/1115 [00:28<02:01,  7.53it/s]Loading weights:  18%|█▊        | 202/1115 [00:30<02:28,  6.14it/s]Loading weights:  21%|██        | 233/1115 [00:33<01:49,  8.09it/s]Loading weights:  21%|██        | 234/1115 [00:34<02:13,  6.60it/s]Loading weights:  24%|██▍       | 265/1115 [00:37<01:41,  8.38it/s]Loading weights:  24%|██▍       | 266/1115 [00:38<02:04,  6.82it/s]Loading weights:  27%|██▋       | 297/1115 [00:41<01:36,  8.51it/s]Loading weights:  27%|██▋       | 298/1115 [00:42<01:58,  6.92it/s]Loading weights:  30%|██▉       | 329/1115 [00:45<01:38,  7.94it/s]Loading weights:  30%|██▉       | 330/1115 [00:47<02:04,  6.30it/s]Loading weights:  33%|███▎      | 363/1115 [00:50<01:37,  7.75it/s]Loading weights:  33%|███▎      | 364/1115 [00:52<02:00,  6.22it/s]Loading weights:  36%|███▌      | 397/1115 [00:55<01:33,  7.66it/s]Loading weights:  36%|███▌      | 398/1115 [00:57<01:55,  6.18it/s]Loading weights:  38%|███▊      | 429/1115 [01:00<01:33,  7.37it/s]Loading weights:  39%|███▊      | 430/1115 [01:02<01:54,  5.98it/s]Loading weights:  41%|████▏     | 461/1115 [01:05<01:27,  7.46it/s]Loading weights:  41%|████▏     | 462/1115 [01:06<01:44,  6.26it/s]Loading weights:  44%|████▍     | 493/1115 [01:09<01:17,  8.00it/s]Loading weights:  44%|████▍     | 494/1115 [01:10<01:33,  6.62it/s]Loading weights:  47%|████▋     | 525/1115 [01:13<01:10,  8.31it/s]Loading weights:  47%|████▋     | 526/1115 [01:14<01:26,  6.82it/s]Loading weights:  50%|█████     | 559/1115 [01:17<01:03,  8.75it/s]Loading weights:  50%|█████     | 560/1115 [01:18<01:17,  7.14it/s]Loading weights:  52%|█████▏    | 581/1115 [01:21<01:12,  7.32it/s]Loading weights:  52%|█████▏    | 582/1115 [01:22<01:28,  5.99it/s]Loading weights:  54%|█████▍    | 601/1115 [01:25<01:21,  6.30it/s]Loading weights:  54%|█████▍    | 602/1115 [01:26<01:39,  5.18it/s]Loading weights:  56%|█████▌    | 621/1115 [01:30<01:30,  5.47it/s]Loading weights:  56%|█████▌    | 622/1115 [01:31<01:46,  4.64it/s]Loading weights:  57%|█████▋    | 641/1115 [01:33<01:24,  5.63it/s]Loading weights:  58%|█████▊    | 642/1115 [01:35<01:41,  4.67it/s]Loading weights:  59%|█████▉    | 661/1115 [01:38<01:29,  5.07it/s]Loading weights:  59%|█████▉    | 662/1115 [01:39<01:46,  4.27it/s]Loading weights:  61%|██████▏   | 683/1115 [01:43<01:25,  5.04it/s]Loading weights:  61%|██████▏   | 684/1115 [01:44<01:40,  4.29it/s]Loading weights:  84%|████████▍ | 942/1115 [01:44<00:03, 56.27it/s]Loading weights: 100%|██████████| 1115/1115 [01:44<00:00, 10.66it/s]
+{'missing_keys': set(), 'unexpected_keys': set(), 'mismatched_keys': set(), 'error_msgs': []}
+READY 16.958797454833984
+[[32], [33], [34], [35]]
+audit hint 3.0 0.013716191 0 0
+hint 0 16 151 17.48 Wed Dec 23 00:48:31 2026
+hint 8 16 141 17.48 Wed Dec 23 00:48:41 2026
+hint 16 16 137 17.48 Wed Dec 23 00:48:52 2026
+hint 24 16 139 17.48 Wed Dec 23 00:49:02 2026
+hint 32 16 97 17.48 Wed Dec 23 00:49:11 2026
+hint 40 16 126 17.48 Wed Dec 23 00:49:21 2026
+hint 48 16 126 17.48 Wed Dec 23 00:49:31 2026
+hint 56 16 163 17.53 Wed Dec 23 00:49:42 2026
+hint 64 16 121 17.53 Wed Dec 23 00:49:51 2026
+hint 72 16 197 17.65 Wed Dec 23 00:50:02 2026
+hint 80 16 136 17.65 Wed Dec 23 00:50:12 2026
+hint 88 16 184 17.65 Wed Dec 23 00:50:23 2026
+hint 96 16 195 17.65 Wed Dec 23 00:50:34 2026
+hint 104 16 160 17.65 Wed Dec 23 00:50:44 2026
+hint 112 16 145 17.65 Wed Dec 23 00:50:55 2026
+hint 120 16 166 17.65 Wed Dec 23 00:51:05 2026
+hint 128 16 142 17.65 Wed Dec 23 00:51:16 2026
+hint 136 16 141 17.65 Wed Dec 23 00:51:26 2026
+hint 144 16 145 17.65 Wed Dec 23 00:51:36 2026
+hint 152 16 146 17.65 Wed Dec 23 00:51:46 2026
+hint 160 16 169 17.65 Wed Dec 23 00:51:56 2026
+hint 168 16 103 17.65 Wed Dec 23 00:52:06 2026
+hint 176 16 143 17.65 Wed Dec 23 00:52:16 2026
+hint 184 16 125 17.65 Wed Dec 23 00:52:26 2026
+hint 192 16 130 17.65 Wed Dec 23 00:52:36 2026
+hint 200 16 144 17.65 Wed Dec 23 00:52:46 2026
+hint 208 16 216 17.72 Wed Dec 23 00:52:57 2026
+hint 216 16 113 17.72 Wed Dec 23 00:53:07 2026
+hint 224 16 120 17.72 Wed Dec 23 00:53:16 2026
+hint 232 16 186 17.72 Wed Dec 23 00:53:27 2026
+hint 240 16 138 17.72 Wed Dec 23 00:53:37 2026
+hint 248 16 105 17.72 Wed Dec 23 00:53:47 2026
+hint 256 16 136 17.72 Wed Dec 23 00:53:57 2026
+hint 264 16 104 17.72 Wed Dec 23 00:54:07 2026
+hint 272 8 117 17.72 Wed Dec 23 00:54:16 2026
+HINTDONE
+IDLE
+audit safe 3.5 2.09169e-11 1 1
+safe 0 16 114 17.72 Wed Dec 23 00:54:32 2026
+safe 8 16 113 17.72 Wed Dec 23 00:54:40 2026
+safe 16 16 113 17.72 Wed Dec 23 00:54:49 2026
+safe 24 16 114 17.72 Wed Dec 23 00:54:57 2026
+safe 32 16 114 17.72 Wed Dec 23 00:55:05 2026
+safe 40 16 114 17.72 Wed Dec 23 00:55:13 2026
+safe 48 16 113 17.72 Wed Dec 23 00:55:22 2026
+safe 56 16 114 17.72 Wed Dec 23 00:55:30 2026
+SAFEDONE
+IDLE

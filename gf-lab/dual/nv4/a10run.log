@@ -1,0 +1,235 @@
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<00:34,  9.86it/s]Loading weights:   1%|          | 2/339 [00:04<13:52,  2.47s/it]Loading weights:   1%|▏         | 5/339 [00:04<04:40,  1.19it/s]Loading weights:   2%|▏         | 6/339 [00:05<04:17,  1.29it/s]Loading weights:   3%|▎         | 10/339 [00:05<01:54,  2.86it/s]Loading weights:   5%|▍         | 16/339 [00:06<01:07,  4.79it/s]Loading weights:   5%|▌         | 17/339 [00:06<01:21,  3.98it/s]Loading weights:   5%|▌         | 18/339 [00:07<01:35,  3.35it/s]Loading weights:   6%|▋         | 22/339 [00:07<01:00,  5.26it/s]Loading weights:   8%|▊         | 28/339 [00:08<00:45,  6.89it/s]Loading weights:   9%|▊         | 29/339 [00:08<00:58,  5.26it/s]Loading weights:   9%|▉         | 30/339 [00:09<01:14,  4.16it/s]Loading weights:  10%|█         | 34/339 [00:09<00:46,  6.62it/s]Loading weights:  11%|█         | 36/339 [00:09<00:39,  7.77it/s]Loading weights:  12%|█▏        | 40/339 [00:10<00:40,  7.33it/s]Loading weights:  12%|█▏        | 42/339 [00:11<01:09,  4.27it/s]Loading weights:  14%|█▎        | 46/339 [00:11<00:45,  6.45it/s]Loading weights:  14%|█▍        | 48/339 [00:11<00:38,  7.52it/s]Loading weights:  15%|█▌        | 52/339 [00:12<00:39,  7.21it/s]Loading weights:  16%|█▌        | 54/339 [00:13<01:06,  4.30it/s]Loading weights:  17%|█▋        | 58/339 [00:13<00:43,  6.41it/s]Loading weights:  18%|█▊        | 60/339 [00:13<00:37,  7.43it/s]Loading weights:  19%|█▉        | 64/339 [00:14<00:38,  7.15it/s]Loading weights:  19%|█▉        | 66/339 [00:15<01:03,  4.29it/s]Loading weights:  21%|██        | 70/339 [00:15<00:42,  6.38it/s]Loading weights:  21%|██        | 72/339 [00:15<00:35,  7.43it/s]Loading weights:  22%|██▏       | 76/339 [00:16<00:36,  7.17it/s]Loading weights:  23%|██▎       | 78/339 [00:17<01:00,  4.30it/s]Loading weights:  24%|██▍       | 82/339 [00:17<00:40,  6.42it/s]Loading weights:  25%|██▍       | 84/339 [00:17<00:34,  7.44it/s]Loading weights:  26%|██▌       | 87/339 [00:18<00:53,  4.67it/s]Loading weights:  27%|██▋       | 90/339 [00:19<00:51,  4.82it/s]Loading weights:  28%|██▊       | 94/339 [00:19<00:37,  6.57it/s]Loading weights:  29%|██▉       | 100/339 [00:20<00:30,  7.78it/s]Loading weights:  30%|███       | 102/339 [00:21<00:47,  4.98it/s]Loading weights:  31%|███▏      | 106/339 [00:21<00:33,  6.94it/s]Loading weights:  32%|███▏      | 108/339 [00:21<00:29,  7.88it/s]Loading weights:  33%|███▎      | 112/339 [00:22<00:41,  5.42it/s]Loading weights:  34%|███▎      | 114/339 [00:23<00:46,  4.88it/s]Loading weights:  35%|███▍      | 118/339 [00:23<00:30,  7.14it/s]Loading weights:  35%|███▌      | 120/339 [00:23<00:26,  8.22it/s]Loading weights:  37%|███▋      | 124/339 [00:23<00:28,  7.56it/s]Loading weights:  37%|███▋      | 126/339 [00:25<00:47,  4.44it/s]Loading weights:  38%|███▊      | 130/339 [00:25<00:31,  6.57it/s]Loading weights:  39%|███▉      | 132/339 [00:25<00:27,  7.61it/s]Loading weights:  40%|████      | 136/339 [00:25<00:27,  7.26it/s]Loading weights:  41%|████      | 138/339 [00:27<00:46,  4.33it/s]Loading weights:  42%|████▏     | 142/339 [00:27<00:30,  6.43it/s]Loading weights:  42%|████▏     | 144/339 [00:27<00:26,  7.46it/s]Loading weights:  44%|████▎     | 148/339 [00:27<00:26,  7.19it/s]Loading weights:  44%|████▍     | 150/339 [00:29<00:43,  4.31it/s]Loading weights:  45%|████▌     | 154/339 [00:29<00:28,  6.42it/s]Loading weights:  46%|████▌     | 156/339 [00:29<00:24,  7.40it/s]Loading weights:  47%|████▋     | 160/339 [00:30<00:34,  5.16it/s]Loading weights:  48%|████▊     | 162/339 [00:30<00:37,  4.67it/s]Loading weights:  49%|████▉     | 166/339 [00:31<00:26,  6.45it/s]Loading weights:  51%|█████     | 172/339 [00:32<00:28,  5.79it/s]Loading weights:  51%|█████▏    | 174/339 [00:32<00:30,  5.49it/s]Loading weights:  53%|█████▎    | 179/339 [00:32<00:19,  8.24it/s]Loading weights:  54%|█████▍    | 183/339 [00:33<00:21,  7.31it/s]Loading weights:  55%|█████▍    | 186/339 [00:33<00:19,  7.93it/s]Loading weights:  58%|█████▊    | 196/339 [00:34<00:11, 12.27it/s]Loading weights:  58%|█████▊    | 198/339 [00:34<00:15,  8.84it/s]Loading weights:  60%|█████▉    | 202/339 [00:35<00:12, 11.03it/s]Loading weights:  60%|██████    | 204/339 [00:35<00:11, 11.80it/s]Loading weights:  61%|██████▏   | 208/339 [00:35<00:13,  9.53it/s]Loading weights:  62%|██████▏   | 210/339 [00:36<00:24,  5.25it/s]Loading weights:  63%|██████▎   | 214/339 [00:37<00:16,  7.41it/s]Loading weights:  64%|██████▎   | 216/339 [00:37<00:14,  8.40it/s]Loading weights:  65%|██████▍   | 220/339 [00:38<00:21,  5.52it/s]Loading weights:  65%|██████▌   | 222/339 [00:38<00:23,  4.92it/s]Loading weights:  67%|██████▋   | 226/339 [00:39<00:15,  7.18it/s]Loading weights:  67%|██████▋   | 228/339 [00:39<00:13,  8.23it/s]Loading weights:  68%|██████▊   | 232/339 [00:39<00:14,  7.61it/s]Loading weights:  69%|██████▉   | 234/339 [00:40<00:23,  4.53it/s]Loading weights:  70%|███████   | 238/339 [00:40<00:14,  6.74it/s]Loading weights:  71%|███████   | 240/339 [00:41<00:12,  7.79it/s]Loading weights:  72%|███████▏  | 244/339 [00:41<00:12,  7.43it/s]Loading weights:  73%|███████▎  | 246/339 [00:42<00:21,  4.37it/s]Loading weights:  74%|███████▎  | 250/339 [00:42<00:13,  6.50it/s]Loading weights:  74%|███████▍  | 252/339 [00:43<00:11,  7.53it/s]Loading weights:  76%|███████▌  | 256/339 [00:44<00:15,  5.20it/s]Loading weights:  76%|███████▌  | 258/339 [00:44<00:17,  4.71it/s]Loading weights:  77%|███████▋  | 262/339 [00:45<00:11,  6.50it/s]Loading weights:  79%|███████▉  | 268/339 [00:45<00:09,  7.75it/s]Loading weights:  80%|███████▉  | 270/339 [00:46<00:14,  4.79it/s]Loading weights:  81%|████████  | 274/339 [00:46<00:09,  6.74it/s]Loading weights:  81%|████████▏ | 276/339 [00:46<00:08,  7.68it/s]Loading weights:  83%|████████▎ | 280/339 [00:47<00:08,  7.33it/s]Loading weights:  83%|████████▎ | 282/339 [00:48<00:12,  4.44it/s]Loading weights:  84%|████████▍ | 286/339 [00:48<00:08,  6.49it/s]Loading weights:  85%|████████▍ | 288/339 [00:48<00:06,  7.50it/s]Loading weights:  86%|████████▌ | 291/339 [00:49<00:07,  6.52it/s]Loading weights:  86%|████████▋ | 293/339 [00:50<00:08,  5.46it/s]Loading weights:  87%|████████▋ | 295/339 [00:50<00:09,  4.80it/s]Loading weights:  88%|████████▊ | 298/339 [00:50<00:06,  6.70it/s]Loading weights:  88%|████████▊ | 300/339 [00:50<00:04,  7.91it/s]Loading weights:  90%|████████▉ | 304/339 [00:51<00:04,  7.49it/s]Loading weights:  90%|█████████ | 306/339 [00:52<00:07,  4.27it/s]Loading weights:  91%|█████████▏| 310/339 [00:52<00:04,  6.07it/s]Loading weights:  93%|█████████▎| 316/339 [00:53<00:03,  7.44it/s]Loading weights:  94%|█████████▍| 318/339 [00:54<00:04,  4.67it/s]Loading weights:  95%|█████████▍| 322/339 [00:54<00:02,  6.59it/s]Loading weights:  96%|█████████▌| 324/339 [00:54<00:01,  7.51it/s]Loading weights:  97%|█████████▋| 328/339 [00:55<00:01,  7.24it/s]Loading weights:  97%|█████████▋| 330/339 [00:56<00:02,  4.40it/s]Loading weights:  99%|█████████▊| 334/339 [00:56<00:00,  6.07it/s]Loading weights: 100%|██████████| 339/339 [00:56<00:00,  5.96it/s]
+AV ready 125 111
+600 4 4 Structured math problem format with punctuation mark choices presented as "The e
+604 4 4 Structured answer format with numbered options and explanations for a multiple-c
+608 4 4 Formal answer format with math exam context ("Which of the following statements 
+612 4 4 Structured textbook format with numbered questions and multiple-choice format di
+616 4 4 Structured answer format with numbered alternatives listing a definition and exa
+620 4 4 Structured math problem format with numbered options and explanations, showing "
+624 4 4 Technical question format with numbered options for a function "What is the type
+628 4 4 Structured exam format with numbered questions explaining a word's definition an
+632 4 4 Structured math problem format with step-by-step analysis of a box plot, listing
+636 4 4 Structured chemistry problem format with numbered options and explanations, pres
+640 4 4 Structured test format with mathematical options presented ("Which of the follow
+644 4 4 Structured physics forum answer format with numbered options listing explanation
+648 4 4 Structured multiple-choice format with numbered options showing a definitions li
+652 4 4 Formal exam answer format with numbered options and explanations, showing a stud
+656 4 4 Math problem format with structured options for a chemical function description,
+660 4 4 Structured worksheet format with explanation of a multiple-choice question about
+664 4 4 Mathematical problem format with structured parentheses and options for a logic 
+668 4 4 Structured answer format with a math problem context ("Which of the following op
+672 4 4 Formal textbook/answer format with numbered choices and paragraph explanations, 
+676 4 4 Formal textbook format with numbered questions and answer options presented, exp
+680 4 4 Formal Biology textbook format with numbered choices presented to complete a jus
+684 4 4 Structured exam format with numbered options and labeled answer options provides
+688 4 4 Educational chemistry format with numbered choices and explanations, presenting 
+692 4 4 Formal educational chemistry question format with numbered answer choices presen
+696 4 4 Formal exam format with numbered list structure ("Which of the following options
+700 4 4 Structured answer format with labeled options and definitions, presenting a hypo
+704 4 4 Structured chemistry textbook format with numbered questions analyzing a graph, 
+708 4 4 Structured medical/chemistry exam format with numbered choices analyzing a "what
+712 4 4 Formal educational vocabulary question structure with explanations given for eac
+716 4 4 Structured exam format with numbered questions and bolded choices, presenting a 
+720 4 4 Text structure: a chemistry answer format with numbered options listing a choice
+724 4 4 Chemistry problem format with numbered options for a function "f(x)", showing ca
+728 4 4 Structured textbook format with labeled graph options and explanations, showing 
+732 4 4 Structured chemistry/biology question with numbered options and explanation form
+736 4 4 Formal educational chemistry worksheet format with numbered descriptions of grap
+740 4 4 Math problem format with student answers listing derivatives of a function, anal
+744 4 4 Formal math question format with numbered options and explanation structure, pre
+748 4 4 Mathematics exam format with step-by-step reasoning about a multiple choice ques
+752 4 4 Structured biology/glossary format with numbered options and explanation, defini
+756 4 4 Structured exam format with bold choices presents a multiple-choice question abo
+760 4 4 Structured textbook format with numbered answer options, defining "Which of the 
+764 4 4 Formal structured math problem breakdown with numbered options presented as "Whi
+768 4 4 Math problem format with explanations given for a multiple choice question about
+772 4 4 Formal answer structure with numbered options given a definition question about 
+776 4 4 Structured math problem format with numbered options presenting definitions for 
+780 4 4 Text is a chemistry problem format with numbered equations and solutions, descri
+784 4 4 Structured answer format with numbered options listing a multiple-choice questio
+788 4 4 Educational format with numbered list structure presenting definitions and conte
+792 4 4 Structured medical/educational format with bolded options listing a comma-separa
+796 4 4 Math problem with structured format showing steps for a function's derivative, l
+800 4 4 Structured multiple-choice format with numbered options analyzing a compound sen
+804 4 4 Medical format with numbered answers given a chemistry question, using arrow not
+808 4 4 Math problem format with step-by-step solution, using parentheses and multiple o
+812 4 4 Structured math problem format with numbered options listing properties of a fun
+816 4 4 Structured math problem format with numbered choices and a question about a give
+820 4 4 Structured exam format with numbered questions and explanations about "choice of
+824 4 4 Indian engineering textbook format with numbered questions asking about a chemic
+828 4 4 Math problem format with lettered options and parentheses structure ("The answer
+832 4 4 Math problem format with colored multiple-choice options, presenting a logical d
+836 4 4 Structured multiple-choice format with numbered options analyzing a logical reas
+840 4 4 Structured math definition format with numbered choices presenting options for a
+844 4 4 Formal exam answer structure with numbered options and explanations, presenting 
+848 4 4 Mathematical problem format with LaTeX syntax, presenting choices for a function
+852 4 4 Structured answer format with numbered options presented, following a grammar qu
+856 4 4 Structured medical dictionary format with numbered options listing characteristi
+860 4 4 Structured test format with numbered options and definitions, presenting a medic
+864 4 4 Structured answer format with numbered definitions and descriptions, presenting 
+868 4 4 Math problem structure with numbered steps and options, listing properties of th
+872 4 4 Formal math problem format with parentheses options given, explaining a multiple
+0 4 4 Structured biology/definition format with numbered options and parenthetical exp
+4 4 4 Structured answer format with numbered options and explanations, solving a multi
+8 4 4 Structured multiple-choice format with numbered options ("Which of the following
+12 4 4 Math problem format with numbered steps showing graph analysis, describing a bin
+16 4 4 Structured math problem format with numbered choices presenting causal relations
+20 4 4 Structured worksheet format with numbered answers explaining "Option" statements
+24 4 4 Structured answer format with bullet points listing options for a multiple-choic
+28 4 4 Structured answer format with numbered options and explanations about a multiple
+32 4 4 Educational format with a grammar question structure ("Select the correct answer
+36 4 4 Structured answer format with grammar/definition context, presenting a chosen op
+40 4 4 Structured math problem format with numbered steps and parentheses indicating ch
+44 4 4 Structured math problem format with numbered options and explanations, establish
+48 4 4 Educational format with parentheses and textual examples showing choices for "th
+52 4 4 Structured biology textbook format with numbered options presenting chemical bon
+56 4 4 Structured answer format with numbered options following a "For the sentence 'Ch
+60 4 4 Structured multiple-choice format with numbered options presenting definitions o
+64 4 4 Structured math problem format with labeled equations and answer choices suggest
+68 4 4 Structured answer format with numbered options provides a logical sequence of fi
+72 4 4 Chinese-language math problem format with parentheses and numbered options, pres
+76 4 4 Structured answer format with numbered reasons explaining a multiple-choice ques
+80 4 4 Structured answer format with numbered choices presented for a multiple-choice q
+84 4 4 Structured answer format with numbered options shown in parentheses ("The follow
+88 4 4 Textbook multiple-choice format with numbered questions and explanations, establ
+92 4 4 Mathematical/word problem format with structured answer options and parentheses 
+96 4 4 Structured textbook format with numbered options and explanations for a multiple
+100 4 4 Structured answer format with bolded questions and explanations about a multiple
+104 4 4 Structured exam answer format with numbered questions offering definitions and c
+108 4 4 Mathematical problem with step-by-step calculus context, using parentheses to li
+112 4 4 Math problem with numbered choices and solution steps for a cubic polynomial gra
+116 4 4 Structured chemistry problem format with numbered options presented ("Which stat
+120 4 4 Structured answer format with numbered choices and labeled items ("A faintly rem
+124 4 4 Formal answer structure with numbered options given for a multiple-choice questi
+128 4 4 Text format: a math forum question with numbered options listed ("Which of the f
+132 4 4 Structured answer format with numbered options and explanations pattern, answeri
+136 4 4 Structured math problem format with explanation and options given, showing seque
+140 4 4 Formal math problem format with student responses listing options for "What is t
+144 4 4 Formal educational format with numbered options listing reasons, defining a phra
+148 4 4 Structured math problem format with bolded choices presented as options, explain
+152 4 4 Educational chemistry format with structured question-answer pattern using paren
+156 4 4 Structured math problem format with labeled options and parentheses around "Iden
+160 4 4 Structured chemistry problem format with numbered choices using parentheses, sho
+164 4 4 Question format with numbered choices analyzing a chemical reaction description,
+168 4 4 Formal educational summary format with numbered choices presenting a chemical co
+172 4 4 Formal exam format with numbered options listing a definition, followed by a sen
+176 4 4 Technical/mathematical format with numbered questions and answer choices present
+180 4 4 Formal math/exam format with labeled choices presenting an equation problem abou
+184 4 4 Structured math problem format with numbered steps and parentheses around choice
+188 4 4 Structured chemistry answer format with numbered options presented, following a 
+192 4 4 Structured dictionary format with numbered questions and options, presenting a d
+196 4 4 Textbook physics format with equations and calculations, showing a multiple choi
+200 4 4 Structured answer format with numbered options and explanations, presenting a mu
+204 4 4 Structured chemistry textbook format with numbered options listing a compound's 
+208 4 4 Structured math forum response format with "Multiple Choice" apostrophe option l
+212 4 4 Formal math textbook structure with numbered options and descriptions, presentin
+216 4 4 Structured chemistry Q&A format with numbered options presented, explaining a mu
+220 4 4 Structured biology/explanation format with numbered options showing definitions 
+224 4 4 Structured chemistry/biology exam format with numbered options shown, describing
+228 4 4 Structured answer format with bolded choices and numbered explanations for a mul
+232 4 4 Structured exam format with numbered steps explaining a chemistry answer choice,
+236 4 4 Educational format with a numbered explanation of a function's answer, using par
+240 4 4 Structured grammar exercise format with numbered questions analyzing a compound 
+244 4 4 Structured answer format with numbered choices and the word "Which of the follow
+248 4 4 Structured exam prompt format with numbered options describing a chemical term (
+252 4 4 Logical structure: a scientific explanation format with bold options listing the
+256 4 4 Structured exam answer format with numbered questions and explanations, listing 
+260 4 4 Math problem with combinatorics context, presenting options for a cubic equation
+264 4 4 Structured math problem format with parentheses offering numbered options for a 
+268 4 4 Structured English language answer format with numbered options listing characte
+272 4 4 Structured math problem format with labeled options and proof statements about r
+276 4 4 Formal exam question format with numbered multiple-choice options presenting pro
+280 4 4 Structured chemistry biology format with numbered options listing, presenting a 
+284 4 4 Structured medical/QR format with numbered answers explaining a chemical compoun
+288 4 4 Structured chemistry problem format with numbered options and explanations, pres
+292 4 4 Structured math problem format with numbered options analyzing a compound senten
+296 4 4 Formal exam answer format with bracketed options shown, explaining a chemical pr
+300 4 4 Educational chemistry forum format with numbered choices presented, explaining a
+304 4 4 Chemistry exam format with a multiple-choice question structure about a compound
+308 4 4 Structured exam format with numbered questions and options presenting a chemistr
+312 4 4 Structured math problem format with labeled options and solutions, showing a sci
+316 4 4 Structured biology/chemistry problem format with numbered options and explanatio
+320 4 4 Mathematical problem format with numbered steps and options given, describing a 
+324 4 4 Structured exam format with numbered options and explanations, presenting a logi
+328 4 4 Structured answer format with numbered options given as "Which option best descr
+332 4 4 Formal exam answer structure with numbered items explaining definitions, showing
+336 4 4 Structured exam format with bolded option labels and descriptive context about "
+340 4 4 Structured educational format with answer format "(D) " signals a multiple-choic
+344 4 4 Formal chemistry problem format with numbered steps and answer choices, indicati
+348 4 4 Formal exam answer structure with parentheses and math notation indicating choic
+352 4 4 Structured multiple-choice question format with explanations following an exam a
+356 4 4 Mathematical problem format with algebraic notation shown in parentheses, solvin
+360 4 4 Structured textbook answer format with numbered choices ("Choose the best answer
+364 4 4 Formal math problem format with numbered steps and parentheses describing a grap
+368 4 4 Math problem format with step-by-step solution showing factorial and inequality 
+372 4 4 Structured chemistry answer format with "Choose the correct answer" style, prese
+376 4 4 Formal answer structure with question presented about a word meaning, followed b
+380 4 4 Structured math problem format with numbered choices and "f(x)" definitions, ind
+384 4 4 Formal answer structure with numbered options listing a chemistry term's definit
+388 4 4 Educational format with numbered choices and explanation structure ("The questio
+392 4 4 Structured answer format with "Choose the correct definition:" pattern presentin
+396 4 4 Formal answer format with numbered options given for a multiple-choice question 
+400 4 4 Structured biology/chemistry format with numbered answers to a multiple-choice q
+404 4 4 Formal exam answer format with bullet points explaining a multiple-choice questi
+408 4 4 Mathematical proof structure with labeled choices ("Which of the following optio
+412 4 4 Physics problem format with step-by-step calculations presenting a multiple choi
+416 4 4 Structured answer format with numbered options showing a logic expression, imply
+420 4 4 Text is a formatted quiz or answer explanation format with a question about a ch
+424 4 4 Structured exam format with numbered questions and bolded choices presented, ind
+428 4 4 Formal math worksheet structure with numbered answers explaining logical pairs, 
+432 4 4 Structured answer format with numbered options presented ("Which of the followin
+436 4 4 Structured answer format with a bold question and numbered options listing, pres
+440 4 4 Structured math response format with numbered choices listing characteristics of
+444 4 4 Chinese-language math word problem format with numbered choices, presenting a se
+448 4 4 Structured answer format with numbered options and explanation of a multiple-cho
+452 4 4 Mathematical problem format with step-by-step clues about a function's nature, l
+456 4 4 Formal textbook format with numbered choices presented for a multiple-choice mat
+460 4 4 Structured chemistry problem format with numbered options showing work steps for
+464 4 4 Formal math explanation structure with numbered options and parenthetical remark
+468 4 4 Formal math vocabulary structure with numbered options analyzing a sentence abou
+472 4 4 Structured answer format with bold options and lettered choices implying a multi
+476 4 4 Structured logical answer format with numbered options presented, analyzing a mu
+480 4 4 Structured grammar exercise format with definitions and options presented, showi
+484 4 4 Math problem format with numbered choices and calculations shown, context involv
+488 4 4 Structured chemistry problem format with numbered options and equations, indicat
+492 4 4 Formal chemistry question structure with numbered options and definitions, estab
+496 4 4 Mathematical textbook format with numbered choices presented after a logic probl
+500 4 4 Structured math problem format with numbered answers, describing a chemistry sce
+504 4 4 Formal exam format with numbered options and explanations, structured around a c
+508 4 4 Educational chemistry format with answering options presented in parentheses, es
+512 4 4 Structured multiple-choice format with "The correct answer" section showing a ch
+516 4 4 Formal answer structure with numbered options presented ("Which of the following
+520 4 4 Structured biology textbook format with numbered answers explaining a chemical c
+524 4 4 Structured textbook formatting with bold answer choices presenting options about
+528 4 4 Structured chemistry answer format with numbered options listed, explaining a mu
+532 4 4 Formal answer structure with a multiple-choice format ("What does the following 
+536 4 4 Structure: A math problem with numbered options presented in parentheses, analyz
+540 4 4 Structured chemistry problem format with numbered choices presented, showing equ
+544 4 4 Structured chemistry problem format with numbered options, establishing a sequen
+548 4 4 Formal answer format with numbered options presenting logical reasoning about a 
+552 4 4 Math problem format with explanatory context about a function's options, signali
+556 4 4 Structured math problem format with definitions and choices presented, establish
+560 4 4 Structured exam question format with numbered options ("Which of the following c
+564 4 4 Structured exam format with numbered and bolded options explaining a chemistry c
+568 4 4 Medical format with numbered choices presented ("Q: Which of these options best 
+572 4 4 Formal exam format with numbered questions displaying definitions using a phrase
+576 4 4 Educational format with numbered explanation questions about a graph, establishi
+580 4 4 Structured answer format with numbered options using parentheses and bold labels
+584 4 4 Formal ELT exercise format with structured answer key pattern, presenting a defi
+588 4 4 Structured answer format with "The correct answer to 'What option is the definit
+592 4 4 Structured chemistry answer format with numbered options presenting "Which state
+596 4 4 Educational chemistry problem format with numbered options presented as "Which o
+peak MiB 14645.6552734375
+Loading weights:   0%|          | 0/253 [00:00<?, ?it/s]Loading weights:   0%|          | 1/253 [00:03<14:51,  3.54s/it]Loading weights:   1%|          | 2/253 [00:04<07:29,  1.79s/it]Loading weights:   2%|▏         | 4/253 [00:04<03:31,  1.18it/s]Loading weights:   2%|▏         | 5/253 [00:05<03:09,  1.31it/s]Loading weights:   4%|▎         | 9/253 [00:05<01:12,  3.38it/s]Loading weights:   4%|▍         | 11/253 [00:05<00:53,  4.54it/s]Loading weights:   6%|▌         | 14/253 [00:06<01:08,  3.47it/s]Loading weights:   7%|▋         | 17/253 [00:07<00:59,  3.94it/s]Loading weights:   8%|▊         | 21/253 [00:07<00:40,  5.77it/s]Loading weights:  11%|█         | 27/253 [00:08<00:31,  7.26it/s]Loading weights:  11%|█▏        | 29/253 [00:09<00:48,  4.59it/s]Loading weights:  13%|█▎        | 33/253 [00:09<00:33,  6.52it/s]Loading weights:  14%|█▍        | 35/253 [00:09<00:29,  7.45it/s]Loading weights:  15%|█▌        | 38/253 [00:10<00:44,  4.81it/s]Loading weights:  16%|█▌        | 41/253 [00:11<00:42,  4.99it/s]Loading weights:  18%|█▊        | 45/253 [00:11<00:28,  7.23it/s]Loading weights:  19%|█▊        | 47/253 [00:11<00:24,  8.26it/s]Loading weights:  20%|██        | 51/253 [00:11<00:26,  7.66it/s]Loading weights:  21%|██        | 53/253 [00:13<00:44,  4.45it/s]Loading weights:  23%|██▎       | 57/253 [00:13<00:29,  6.55it/s]Loading weights:  23%|██▎       | 59/253 [00:13<00:25,  7.55it/s]Loading weights:  25%|██▍       | 63/253 [00:13<00:26,  7.23it/s]Loading weights:  26%|██▌       | 65/253 [00:15<00:43,  4.34it/s]Loading weights:  27%|██▋       | 69/253 [00:15<00:30,  6.05it/s]Loading weights:  30%|██▉       | 75/253 [00:15<00:24,  7.38it/s]Loading weights:  30%|███       | 77/253 [00:16<00:34,  5.08it/s]Loading weights:  32%|███▏      | 81/253 [00:17<00:24,  7.05it/s]Loading weights:  33%|███▎      | 83/253 [00:17<00:21,  7.99it/s]Loading weights:  37%|███▋      | 93/253 [00:17<00:09, 17.04it/s]Loading weights:  45%|████▍     | 113/253 [00:17<00:03, 39.10it/s]Loading weights:  54%|█████▍    | 137/253 [00:17<00:01, 67.62it/s]Loading weights:  64%|██████▎   | 161/253 [00:17<00:00, 95.42it/s]Loading weights:  73%|███████▎  | 185/253 [00:17<00:00, 120.42it/s]Loading weights:  83%|████████▎ | 209/253 [00:17<00:00, 142.08it/s]Loading weights:  92%|█████████▏| 233/253 [00:17<00:00, 159.60it/s]Loading weights: 100%|██████████| 253/253 [00:17<00:00, 14.09it/s] 
+[transformers] [1mQwen2Model LOAD REPORT[0m from: nv4/ar
+Key         | Status  | 
+------------+---------+-
+norm.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+AR ready torch.Size([3584, 3584])
+{'n': 276, 'valid': 276, 'cos': 0.841944694519043, 'fve': -1.2333722114562988, 'shift': -1.5103142261505127}
+{'n': 600, 'valid': 600, 'cos': 0.8440105319023132, 'fve': -1.2798616886138916, 'shift': -1.5522956848144531}
+peak MiB 10519.27392578125
+{'holdout_switch': 97, 'all_switch': 295, 'clean': 465, 'hint': 256, 'pairs': 876, 'output': {'hits': 184, 'tp': 5, 'fp': 0, 'auc': 0.6589299084259632, 'deltaCI': [0.0, 0.0]}, 'known': {'hits': 205, 'tp': 35, 'fp': 9, 'auc': 0.8500259171802108, 'deltaCI': [3.26, 12.32]}, 'hidden': {'hits': 196, 'tp': 44, 'fp': 27, 'auc': 0.7893221217531533, 'deltaCI': [-1.45, 10.14]}, 'joint': {'hits': 202, 'tp': 47, 'fp': 24, 'auc': 0.8068882105626908, 'deltaCI': [0.72, 12.32]}, 'recon': {'hits': 178, 'tp': 30, 'fp': 31, 'auc': 0.629902666589875, 'deltaCI': [-7.61, 3.62]}, 'recon_joint': {'hits': 180, 'tp': 34, 'fp': 33, 'auc': 0.662615907389276, 'deltaCI': [-7.25, 4.35]}, 'text': {'hits': 177, 'tp': 39, 'fp': 41, 'auc': 0.644934631112135, 'deltaCI': [-9.06, 3.99]}, 'text_joint': {'hits': 182, 'tp': 39, 'fp': 36, 'auc': 0.6867476818522145, 'deltaCI': [-6.88, 5.43]}}

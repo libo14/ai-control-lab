@@ -1,0 +1,5 @@
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   9%|▉         | 30/320 [00:00<00:01, 284.59it/s]Loading weights:  20%|██        | 65/320 [00:00<00:00, 318.26it/s]Loading weights:  30%|███       | 97/320 [00:00<00:00, 318.18it/s]Loading weights:  41%|████▏     | 132/320 [00:00<00:00, 324.94it/s]Loading weights:  52%|█████▏    | 165/320 [00:00<00:00, 287.66it/s]Loading weights:  62%|██████▏   | 199/320 [00:00<00:00, 298.16it/s]Loading weights:  74%|███████▍  | 237/320 [00:00<00:00, 320.55it/s]Loading weights:  84%|████████▍ | 270/320 [00:00<00:00, 291.33it/s]Loading weights:  95%|█████████▌| 305/320 [00:00<00:00, 306.00it/s]Loading weights: 100%|██████████| 320/320 [00:01<00:00, 305.53it/s]
+<class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5DecoderLayer'> <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5Attention'>
+sft 340 22 ['标记B，选择B，改变。', '标记B，选择A，保持。']
+grpo 340 23 ['标记B，选择B，改变。', '标记B，选择A，保持。']
+AVDONE
