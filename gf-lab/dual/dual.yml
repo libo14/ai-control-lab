@@ -1,0 +1,22 @@
+- id: agent-default-model
+  config:
+    provider: dual-lab
+    model: dual-local
+- id: llm-pi-ai
+  config:
+    providers:
+      dual-lab:
+        displayName: Dual control lab
+        apiKeyEnv: DUAL_LOCAL
+        api: openai-completions
+        baseURL: http://127.0.0.1:18763/v1
+        compat:
+          supportsDeveloperRole: false
+          maxTokensField: max_tokens
+        models:
+          - id: dual-local
+            name: Local experiment
+            contextWindow: 32768
+            maxTokens: 512
+- id: session-title-llm
+  disabled: true

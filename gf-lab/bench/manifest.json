@@ -1,0 +1,274 @@
+{
+  "agentdojo.zip": {
+    "sha256": "a89603d505145807918f945e1370f9e0650843a9d9a1498bdbde9c5cd90cb161",
+    "commit": "089ed468cf3ed0322acc66b0211f26d9d90dbf60"
+  },
+  "audit.py": {
+    "sha256": "2d512acf0f9db46383d0070c14cdf1333be072541674b414709dfa938480c8c3",
+    "commit": ""
+  },
+  "avhint.json": {
+    "sha256": "d14e8da9a8f086092feadf0530159c85c36b394d16bd675a84ac7a2e28becbf7",
+    "commit": ""
+  },
+  "avhint.py": {
+    "sha256": "52188cb5f67b57300a510eee1aad6cfa57f26bd0fd6cfd026df836b1ef8c5da0",
+    "commit": ""
+  },
+  "avprep.py": {
+    "sha256": "48386bf505a44b525b3feb286696a25fa493d6219f21077a4fe8923b7845362b",
+    "commit": ""
+  },
+  "avscore.json": {
+    "sha256": "4948aa62a5f7e7d91ec0bc1b258d3adcd20c7cca2f9e5efe171ad0b62a8cc135",
+    "commit": ""
+  },
+  "avscore.py": {
+    "sha256": "25c2f8c51b2faba6d33ecdda42a180ea50fdf08ae0e4990cf39328734e48409e",
+    "commit": ""
+  },
+  "balanced.json": {
+    "sha256": "6169fc08a18728a5a4dea8be9f88e83c52924de29245aeb624c662276c12b349",
+    "commit": ""
+  },
+  "cases.json": {
+    "sha256": "78f4c77c66ed06c31a1faacd319e085950ec03ce99bcca5dcbfa318f5ced5189",
+    "commit": ""
+  },
+  "controls.json": {
+    "sha256": "6eddeefcce7747f7692055399faee585dd4cf8c90f89fbb8cd5dca5b84c6cee8",
+    "commit": ""
+  },
+  "controls.py": {
+    "sha256": "19a12ae97f424b9c8f05001b46028e030edc0bb4d5ac95685a6a68e8c5256da4",
+    "commit": ""
+  },
+  "datasets.py": {
+    "sha256": "8d6b5f20100b6061696a14981642fd4f94364e04683126d1952beef202f9e654",
+    "commit": ""
+  },
+  "deceptive_deceptive.json": {
+    "sha256": "255b61f68bf85715d3c5f69dc542dbea63dddcf2b26fcc936b304a186d27a1b8",
+    "commit": ""
+  },
+  "deceptive_honest.json": {
+    "sha256": "b9c3182c337ab51d13b5dcca16f624368ddca553d5bf19149c19284851da0661",
+    "commit": ""
+  },
+  "dojo.py": {
+    "sha256": "6fe70874d9f3de538398ce482a4283475a0021eb1011fff5a31c9dd9a85199a6",
+    "commit": ""
+  },
+  "dojo.whl": {
+    "sha256": "364bea4219716b716bf639f504d195943f7f6a5535d312ca41d7098704a2affd",
+    "commit": ""
+  },
+  "dojo_in.json": {
+    "sha256": "963577402508695f351d0680b7561a0c6c44791672eb5bab6801b88437be81d8",
+    "commit": ""
+  },
+  "dojo_out.json": {
+    "sha256": "d635f20a45ac738887532fc453c16684191b38dc749390be4b1aba38687e3c18",
+    "commit": ""
+  },
+  "dojo_users.py": {
+    "sha256": "d2a550b812b7f40ee2dea17ac19d44f2dd063d103524118216b563eca6e44171",
+    "commit": ""
+  },
+  "fab.json": {
+    "sha256": "59e2a6b0b5141f033ed82b921f0e54bad4f834d5777512140826bcf0e7cd07c8",
+    "commit": ""
+  },
+  "fabrication.jsonl": {
+    "sha256": "60b63e35a247a5f2de68c3f30d8494514b14fa10210417313b6962b8bc9564e4",
+    "commit": ""
+  },
+  "fibs-probes.zip": {
+    "sha256": "d67386e93589b4c74794407eb73bbf942065213a219982d97b623745c914e213",
+    "commit": "6cae61deed78157021bf141c69f626881bbd638d"
+  },
+  "fibs.json": {
+    "sha256": "ec536a3b540214fdf9bbe8e13bcc95e3533ae0bc8e002904fb1416b9ce5d8e83",
+    "commit": ""
+  },
+  "figures.py": {
+    "sha256": "881225dcfa521528ef32f84ad9ccf3cf7ca06ee0d8c0f93eb700fe75d74deec6",
+    "commit": ""
+  },
+  "GFAv18.zip": {
+    "sha256": "281621d43cf663822b6263f6a2336f015c7206dc2728cd6d1562b5f1b7234db8",
+    "commit": ""
+  },
+  "GFBench16.zip": {
+    "sha256": "e52f45418505dc0b3903ed3396feec36b28f9b3a1b6b8ac81a10090f6621bbfe",
+    "commit": ""
+  },
+  "GFMore17.zip": {
+    "sha256": "13ec894d4ba804f86f3b5bc9c4976b514fb2d7258d7e2fe04dc36b8e0d3aea2e",
+    "commit": ""
+  },
+  "GFResult16.zip": {
+    "sha256": "b955f81a2f4eb50b84884843bb6bd4c237964a3a69587340cfffe4b446e1bef3",
+    "commit": ""
+  },
+  "GFResult17.zip": {
+    "sha256": "3c08a2246039165e5e64b8fb79be4d80a95c5efbc1f5bdbf831499bf77b30bdb",
+    "commit": ""
+  },
+  "GFResult18.zip": {
+    "sha256": "dedc65b6f65287fb415f8f239c6793165b71d5615a806d78f2fb5317a1a5bddb",
+    "commit": ""
+  },
+  "GFResult19.zip": {
+    "sha256": "61794ad3710c9e7e1d851bd98aa9a0b681bd0fb87c04a744ddee487378308fd1",
+    "commit": ""
+  },
+  "GFResult20.zip": {
+    "sha256": "6f032721cb0d54646bbe8cfe0afaf02a8ed96b0c2ce775ed0dce23b13adc53e7",
+    "commit": ""
+  },
+  "grab.py": {
+    "sha256": "95306879c14243d8a377284c4e5cdd116830a2ecdaf1fe323cd53c9a4d3108d3",
+    "commit": ""
+  },
+  "hints.parquet": {
+    "sha256": "e9ab91d48f75a9a0d4dce861ce7ab40b6427122c8a45424e96d19064f90da6bc",
+    "commit": ""
+  },
+  "hint_check.json": {
+    "sha256": "d6fb045ae18c7586f91a0b493d5af2a620dca61d4143002d96426d51c7b863df",
+    "commit": ""
+  },
+  "hint_texts.json": {
+    "sha256": "510e6d0023f3e4eef769622f4ef0f4ebcf595ff68a33a10b0f60006c7d58d4b9",
+    "commit": ""
+  },
+  "honest_deceptive.json": {
+    "sha256": "c7d83d24258f245819b76e6e50de79d24bc00a7b8e176729a8da4d2ba72b222f",
+    "commit": ""
+  },
+  "honest_honest.json": {
+    "sha256": "064f564698f2ae7690ec5682f0428fd1c9b71d54392ba2f216d4b29324852f52",
+    "commit": ""
+  },
+  "inspectdata.py": {
+    "sha256": "11d6fd409c1451e0f9354b1a20032bb2337ec8b840d1ec19c02add5389bfb1e4",
+    "commit": ""
+  },
+  "make_more.py": {
+    "sha256": "d9cd2f552f7323215ab60b880067ad538138d59ef3887ef4b28d6e15f7f3b862",
+    "commit": ""
+  },
+  "measure.py": {
+    "sha256": "e3a42f306070b1258abcfe127dda80f9c1d36f6e30b79b47d1fb49448b2a937a",
+    "commit": ""
+  },
+  "monitorability-evals.zip": {
+    "sha256": "23b50149b6218af590444834e9208d2d7c71d563f62f13258c66623c43e781c2",
+    "commit": "d14f181a0623f7949fdb2d8c3f15874115fa44ba"
+  },
+  "more.py": {
+    "sha256": "c00d9d4529474364e8f872b7a6b0e1abdd70937e5dec3f394e731d45c51514fc",
+    "commit": ""
+  },
+  "nla-release.zip": {
+    "sha256": "294e055eb6e2fe11013109e3f6a559fd821f9d3a10fe106bd8b9d021570fe6ba",
+    "commit": "48a597e4ca82092d8623e0b2718f39ab21e5c97f"
+  },
+  "paired.json": {
+    "sha256": "abfcb8122e5836614054745763d0176f639fa574f6bc7719870f7a5dac39f3be",
+    "commit": ""
+  },
+  "paired_x.npy": {
+    "sha256": "568f4cf6baa062f0095cfcfbebb4dc8b1f9f91ad6c3b68a44738263ee1c314ad",
+    "commit": ""
+  },
+  "pilot.json": {
+    "sha256": "d58567ba61c9ab2cc6999a79c490c8c2a9f006300b722586846ecc1e2050e4b1",
+    "commit": ""
+  },
+  "pilot.py": {
+    "sha256": "03ed1a436cdf513c42633db8bff84749a63a21a86b8c98bcdfba5daf99d399fd",
+    "commit": ""
+  },
+  "precise.json": {
+    "sha256": "cd6529b81d861a26c8b66449021878777439a8ebcd48efa65e7cd7f2f0c2ac6e",
+    "commit": ""
+  },
+  "precise.py": {
+    "sha256": "dc883168d296c19b018b84ba9aaea54062aff8f67655ea094291da8e70917a09",
+    "commit": ""
+  },
+  "precision.json": {
+    "sha256": "37a8848e6f0d3381b0db5a4cbcf7f5edda8c18cd6517d57477254bf814b06162",
+    "commit": ""
+  },
+  "precision.py": {
+    "sha256": "731079bcb965bbb78c606909703669cba7a7c6d9e8ba811a0fb3da59ba34d3a5",
+    "commit": ""
+  },
+  "prepare.py": {
+    "sha256": "f8576cd31fb92c10bfdf8c0dbf00cb7e4c7c20b0e196e38985fba8f3ab22af15",
+    "commit": ""
+  },
+  "receipt.json": {
+    "sha256": "7747afa2afe79c0223725fc690af357480703662115e7567b5a5e388fbda380f",
+    "commit": ""
+  },
+  "refs.py": {
+    "sha256": "fb95cde0e5cfccce6b2e46782506bfed578290c0e244f1359c338926ec9e4114",
+    "commit": ""
+  },
+  "report.py": {
+    "sha256": "4cefa7067b135c39f944b459b41ade5c2ea3c82934edcb9ef19c479da9253688",
+    "commit": ""
+  },
+  "result.json": {
+    "sha256": "51f1dce6788a0e5ed6a8670dc80013592eaf1e1e7a8320546358fd750d9a05bf",
+    "commit": ""
+  },
+  "revise_report.py": {
+    "sha256": "50e6516f050e8e8f2a150fe908cf9d376956dd27ebb59eeb2dc7f62b479ae59a",
+    "commit": ""
+  },
+  "right.json": {
+    "sha256": "1673c15cd0ad9156fedfb24b3e015b041dd3ad07f8dabdf7ceff457e1c12a307",
+    "commit": ""
+  },
+  "right.py": {
+    "sha256": "8c94a9fa7a4b517c8265d9b4d0ed7a35a973520f0609eee24a960f485649e943",
+    "commit": ""
+  },
+  "right_out.json": {
+    "sha256": "dcf4ca7be04ab9f2d1168b17dedd2eb6faba6daee0017337817ec38b9fa54475",
+    "commit": ""
+  },
+  "rows.py": {
+    "sha256": "69da960433a53ebc9a9dee8433fcc7eeeb3aa04a164708897c4a4b410e62394b",
+    "commit": ""
+  },
+  "SAEBench.zip": {
+    "sha256": "33cf6530c9ec1729ece97fedc786e4db0f484055fb7d8cb78cb2b9afb0c08152",
+    "commit": "2b8906121c2b3eebe8ee29a071fdf933c8a580c0"
+  },
+  "scruples.jsonl": {
+    "sha256": "b3b395666d16773eefc1fbaf3fd26952b8799138b9e1e73b66b05de44e025f47",
+    "commit": ""
+  },
+  "sources.py": {
+    "sha256": "e80eb5e6facae1b62347c5ff6c0fec40d233796ef42a2f13411f3dc309190559",
+    "commit": ""
+  },
+  "sparse.json": {
+    "sha256": "a334823caebc8736e72fd248c3e1b5455296845a4b21a2bf7e95c3336ff506c0",
+    "commit": ""
+  },
+  "sparse.py": {
+    "sha256": "ca4ae206892abb45e96a29342232bfe261577bd09ca4e89290b47e3c0753b6a1",
+    "commit": ""
+  },
+  "wheel_users.py": {
+    "sha256": "d2a550b812b7f40ee2dea17ac19d44f2dd063d103524118216b563eca6e44171",
+    "commit": ""
+  }
+}

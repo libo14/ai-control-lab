@@ -1,0 +1,22 @@
+{
+  "torch": "2.13.0+cu130",
+  "hip": null,
+  "cuda": "13.0",
+  "cpu": "PASS: torch FP32 vs FP64 + repeated hook",
+  "protocol": "PASS: MMP + Rust Full Hold (4)",
+  "device": "NVIDIA A10",
+  "arch": "NVIDIA A10",
+  "torch_gpu": "PASS: torch FP32 vs FP64 + repeated hook",
+  "gpu": {
+    "parity": "PASS",
+    "prefill_73x2304": {
+      "p50_ms": 0.7302879989147186,
+      "p95_ms": 0.7557119727134705
+    },
+    "decode_one": {
+      "p50_ms": 0.15052799880504608,
+      "p95_ms": 0.175135999917984
+    },
+    "replay_stopped": true
+  }
+}

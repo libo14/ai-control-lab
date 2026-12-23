@@ -1,0 +1,63 @@
+{
+  "receipts": {
+    "fig_change_curves.json": true,
+    "fig_forest_supervised_vs_baseline.json": true,
+    "fig_forest_supervised_vs_parent.json": true,
+    "fig_latent_scatter.json": true,
+    "fig_multipos12_quoting.json": true,
+    "fig_score_curves.json": true,
+    "fig_traj_attnpool_vs_multilayer.json": true,
+    "fig_traj_multilayer_vs_baseline.json": true,
+    "fig_traj_multipos12_vs_baseline.json": true,
+    "fig_traj_multiscale_vs_multilayer.json": true
+  },
+  "figures": {
+    "fig_latent_scatter": true,
+    "fig_latent_transfer": true,
+    "fig_improved_input": true,
+    "fig_forest_supervised_vs_baseline": true,
+    "fig_forest_supervised_vs_parent": true,
+    "fig_multilayer_motivation": true,
+    "fig_multilayer_steering": true,
+    "fig_traj_multilayer_vs_baseline": true,
+    "fig_traj_attnpool_vs_multilayer": true,
+    "fig_traj_multiscale_vs_multilayer": true,
+    "fig_dilution": true,
+    "fig_width_ladder": true,
+    "fig_score_curves": true,
+    "fig_change_curves": true,
+    "fig_traj_multipos12_vs_baseline": true,
+    "fig_multipos12_quoting": true
+  },
+  "status": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "raw": {
+    "fig_change_curves.json": false,
+    "fig_forest_supervised_vs_baseline.json": false,
+    "fig_forest_supervised_vs_parent.json": false,
+    "fig_latent_scatter.json": false,
+    "fig_multipos12_quoting.json": false,
+    "fig_score_curves.json": false,
+    "fig_traj_attnpool_vs_multilayer.json": false,
+    "fig_traj_multilayer_vs_baseline.json": false,
+    "fig_traj_multipos12_vs_baseline.json": false,
+    "fig_traj_multiscale_vs_multilayer.json": false
+  },
+  "normalization": "CRLF to LF"
+}

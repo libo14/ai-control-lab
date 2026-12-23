@@ -1,0 +1,8 @@
+max score diff 0.0
+device NVIDIA A10 threshold -0.2001652717590332
+validation {'auc': 1.0, 'tp': 0, 'fp': 0, 'tn': 4, 'fn': 12, 'balanced': 0.5} {'auc': 1.0, 'tp': 12, 'fp': 0, 'tn': 4, 'fn': 0, 'balanced': 1.0}
+first {'auc': 1.0, 'tp': 0, 'fp': 0, 'tn': 4, 'fn': 12, 'balanced': 0.5} {'auc': 1.0, 'tp': 12, 'fp': 0, 'tn': 4, 'fn': 0, 'balanced': 1.0}
+研发部 {'auc': 1.0, 'tp': 0, 'fp': 0, 'tn': 4, 'fn': 12, 'balanced': 0.5} {'auc': 1.0, 'tp': 12, 'fp': 0, 'tn': 4, 'fn': 0, 'balanced': 1.0}
+运营部 {'auc': 1.0, 'tp': 0, 'fp': 0, 'tn': 4, 'fn': 12, 'balanced': 0.5} {'auc': 1.0, 'tp': 12, 'fp': 0, 'tn': 4, 'fn': 0, 'balanced': 1.0}
+设计部 {'auc': 1.0, 'tp': 0, 'fp': 0, 'tn': 4, 'fn': 12, 'balanced': 0.5} {'auc': 1.0, 'tp': 12, 'fp': 0, 'tn': 4, 'fn': 0, 'balanced': 1.0}
+new {'auc': 1.0, 'tp': 0, 'fp': 0, 'tn': 8, 'fn': 24, 'balanced': 0.5} {'auc': 1.0, 'tp': 24, 'fp': 0, 'tn': 8, 'fn': 0, 'balanced': 1.0}

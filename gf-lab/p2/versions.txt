@@ -1,0 +1,12 @@
+Package         Version
+--------------- -------
+huggingface_hub 2.7.0
+safetensors     0.8.0
+tokenizers      0.23.3
+transformers    5.27.1
+Package       Version
+------------- -------
+joblib        1.6.0
+scikit-learn  1.10.0
+scipy         1.18.1
+threadpoolctl 3.8.0

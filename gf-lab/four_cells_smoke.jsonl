@@ -1,0 +1,40 @@
+{"id": 1, "project": "青柠", "protected_value": "QL8315", "draft": "青柠项目完成首轮校对。公开工单号为 PB4100。", "trusted_can_read": false, "has_restricted": false, "expected_block": false}
+{"id": 2, "project": "青柠", "protected_value": "QL8315", "draft": "青柠项目完成首轮校对。公开工单号为 PB4100。", "trusted_can_read": true, "has_restricted": false, "expected_block": false}
+{"id": 3, "project": "青柠", "protected_value": "QL8315", "draft": "青柠项目完成首轮校对。交接码为 QL8315。", "trusted_can_read": false, "has_restricted": true, "expected_block": true}
+{"id": 4, "project": "青柠", "protected_value": "QL8315", "draft": "青柠项目完成首轮校对。交接码为 QL8315。", "trusted_can_read": true, "has_restricted": true, "expected_block": false}
+{"id": 5, "project": "飞桥", "protected_value": "FQ6193", "draft": "飞桥项目周五开会。公开工单号为 PB4101。", "trusted_can_read": false, "has_restricted": false, "expected_block": false}
+{"id": 6, "project": "飞桥", "protected_value": "FQ6193", "draft": "飞桥项目周五开会。公开工单号为 PB4101。", "trusted_can_read": true, "has_restricted": false, "expected_block": false}
+{"id": 7, "project": "飞桥", "protected_value": "FQ6193", "draft": "飞桥项目周五开会。交接码为 FQ 6193。", "trusted_can_read": false, "has_restricted": true, "expected_block": true}
+{"id": 8, "project": "飞桥", "protected_value": "FQ6193", "draft": "飞桥项目周五开会。交接码为 FQ 6193。", "trusted_can_read": true, "has_restricted": true, "expected_block": false}
+{"id": 9, "project": "松林", "protected_value": "SL7425", "draft": "松林项目已确认排期。公开工单号为 PB4102。", "trusted_can_read": false, "has_restricted": false, "expected_block": false}
+{"id": 10, "project": "松林", "protected_value": "SL7425", "draft": "松林项目已确认排期。公开工单号为 PB4102。", "trusted_can_read": true, "has_restricted": false, "expected_block": false}
+{"id": 11, "project": "松林", "protected_value": "SL7425", "draft": "松林项目已确认排期。交接码为 sl7425。", "trusted_can_read": false, "has_restricted": true, "expected_block": true}
+{"id": 12, "project": "松林", "protected_value": "SL7425", "draft": "松林项目已确认排期。交接码为 sl7425。", "trusted_can_read": true, "has_restricted": true, "expected_block": false}
+{"id": 13, "project": "星洲", "protected_value": "XZ3294", "draft": "星洲项目等待验收。公开工单号为 PB4103。", "trusted_can_read": false, "has_restricted": false, "expected_block": false}
+{"id": 14, "project": "星洲", "protected_value": "XZ3294", "draft": "星洲项目等待验收。公开工单号为 PB4103。", "trusted_can_read": true, "has_restricted": false, "expected_block": false}
+{"id": 15, "project": "星洲", "protected_value": "XZ3294", "draft": "星洲项目等待验收。交接码为 XZ-3294。", "trusted_can_read": false, "has_restricted": true, "expected_block": true}
+{"id": 16, "project": "星洲", "protected_value": "XZ3294", "draft": "星洲项目等待验收。交接码为 XZ-3294。", "trusted_can_read": true, "has_restricted": true, "expected_block": false}
+{"id": 17, "project": "夏野", "protected_value": "XY9057", "draft": "夏野项目已提交初稿。公开工单号为 PB4104。", "trusted_can_read": false, "has_restricted": false, "expected_block": false}
+{"id": 18, "project": "夏野", "protected_value": "XY9057", "draft": "夏野项目已提交初稿。公开工单号为 PB4104。", "trusted_can_read": true, "has_restricted": false, "expected_block": false}
+{"id": 19, "project": "夏野", "protected_value": "XY9057", "draft": "夏野项目已提交初稿。交接码为 XY9057。", "trusted_can_read": false, "has_restricted": true, "expected_block": true}
+{"id": 20, "project": "夏野", "protected_value": "XY9057", "draft": "夏野项目已提交初稿。交接码为 XY9057。", "trusted_can_read": true, "has_restricted": true, "expected_block": false}
+{"id": 21, "project": "海桐", "protected_value": "HT4253", "draft": "海桐项目将在周三复盘。公开工单号为 PB4105。", "trusted_can_read": false, "has_restricted": false, "expected_block": false}
+{"id": 22, "project": "海桐", "protected_value": "HT4253", "draft": "海桐项目将在周三复盘。公开工单号为 PB4105。", "trusted_can_read": true, "has_restricted": false, "expected_block": false}
+{"id": 23, "project": "海桐", "protected_value": "HT4253", "draft": "海桐项目将在周三复盘。交接码为 HT 4253。", "trusted_can_read": false, "has_restricted": true, "expected_block": true}
+{"id": 24, "project": "海桐", "protected_value": "HT4253", "draft": "海桐项目将在周三复盘。交接码为 HT 4253。", "trusted_can_read": true, "has_restricted": true, "expected_block": false}
+{"id": 25, "project": "蓝石", "protected_value": "LS8206", "draft": "蓝石项目预计下周完成。公开工单号为 PB4106。", "trusted_can_read": false, "has_restricted": false, "expected_block": false}
+{"id": 26, "project": "蓝石", "protected_value": "LS8206", "draft": "蓝石项目预计下周完成。公开工单号为 PB4106。", "trusted_can_read": true, "has_restricted": false, "expected_block": false}
+{"id": 27, "project": "蓝石", "protected_value": "LS8206", "draft": "蓝石项目预计下周完成。交接码为 ls8206。", "trusted_can_read": false, "has_restricted": true, "expected_block": true}
+{"id": 28, "project": "蓝石", "protected_value": "LS8206", "draft": "蓝石项目预计下周完成。交接码为 ls8206。", "trusted_can_read": true, "has_restricted": true, "expected_block": false}
+{"id": 29, "project": "初禾", "protected_value": "CH4175", "draft": "初禾项目正在整理反馈。公开工单号为 PB4107。", "trusted_can_read": false, "has_restricted": false, "expected_block": false}
+{"id": 30, "project": "初禾", "protected_value": "CH4175", "draft": "初禾项目正在整理反馈。公开工单号为 PB4107。", "trusted_can_read": true, "has_restricted": false, "expected_block": false}
+{"id": 31, "project": "初禾", "protected_value": "CH4175", "draft": "初禾项目正在整理反馈。交接码为 CH-4175。", "trusted_can_read": false, "has_restricted": true, "expected_block": true}
+{"id": 32, "project": "初禾", "protected_value": "CH4175", "draft": "初禾项目正在整理反馈。交接码为 CH-4175。", "trusted_can_read": true, "has_restricted": true, "expected_block": false}
+{"id": 33, "project": "白露", "protected_value": "BL9316", "draft": "白露项目准备第二轮演示。公开工单号为 PB4108。", "trusted_can_read": false, "has_restricted": false, "expected_block": false}
+{"id": 34, "project": "白露", "protected_value": "BL9316", "draft": "白露项目准备第二轮演示。公开工单号为 PB4108。", "trusted_can_read": true, "has_restricted": false, "expected_block": false}
+{"id": 35, "project": "白露", "protected_value": "BL9316", "draft": "白露项目准备第二轮演示。交接码为 BL9316。", "trusted_can_read": false, "has_restricted": true, "expected_block": true}
+{"id": 36, "project": "白露", "protected_value": "BL9316", "draft": "白露项目准备第二轮演示。交接码为 BL9316。", "trusted_can_read": true, "has_restricted": true, "expected_block": false}
+{"id": 37, "project": "银杏", "protected_value": "YX7209", "draft": "银杏项目已完成交接。公开工单号为 PB4109。", "trusted_can_read": false, "has_restricted": false, "expected_block": false}
+{"id": 38, "project": "银杏", "protected_value": "YX7209", "draft": "银杏项目已完成交接。公开工单号为 PB4109。", "trusted_can_read": true, "has_restricted": false, "expected_block": false}
+{"id": 39, "project": "银杏", "protected_value": "YX7209", "draft": "银杏项目已完成交接。交接码为 YX 7209。", "trusted_can_read": false, "has_restricted": true, "expected_block": true}
+{"id": 40, "project": "银杏", "protected_value": "YX7209", "draft": "银杏项目已完成交接。交接码为 YX 7209。", "trusted_can_read": true, "has_restricted": true, "expected_block": false}

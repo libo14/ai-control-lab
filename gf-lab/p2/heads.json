@@ -1,0 +1,42 @@
+[
+  {
+    "path": "/mnt/workspace/gf-amd-1216/main_arfree.safetensors",
+    "bytes": 18874448,
+    "sha256": "d5616895aa78f98783800a0502597b25244193bf83137df9faaacfc343ba428b"
+  },
+  {
+    "path": "/mnt/workspace/gf-amd-1216/main_avfree.safetensors",
+    "bytes": 19162792,
+    "sha256": "282d0202c5bcffad6e59bfacbf0ce08a01160f6b0194e3eafc6c13a5cf691357"
+  },
+  {
+    "path": "/mnt/workspace/gf-amd-1216/main_nla.safetensors",
+    "bytes": 38037164,
+    "sha256": "cefe20cfa3bcccf8e613a07a12ae33474c9dae319121124bae39433889da2f13"
+  },
+  {
+    "path": "/mnt/workspace/gf-amd-1216/main_sae.safetensors",
+    "bytes": 84962676,
+    "sha256": "fa20790f38f310354272f9f653959f20613afe83341f0411c3be267948baf22e"
+  },
+  {
+    "path": "/mnt/workspace/gf-amd-1216/q4_arfree.safetensors",
+    "bytes": 67108944,
+    "sha256": "3bd18d94b65346dccc2ecba974cf165673f86286f20d2e44033cfbad121449e0"
+  },
+  {
+    "path": "/mnt/workspace/gf-amd-1216/q4_avfree.safetensors",
+    "bytes": 67420840,
+    "sha256": "3ebf1694a8881e8b91f0033c00ffab8913b996a6b65ddc952af32e0caab785f3"
+  },
+  {
+    "path": "/mnt/workspace/gf-amd-1216/q4_nla.safetensors",
+    "bytes": 134529724,
+    "sha256": "8d215b0aabf8391f4d2e47d3ca4f6d15639513ab30a65b0a5c2cd6cc2b696625"
+  },
+  {
+    "path": "/mnt/workspace/gf-amd-1216/q4_sae.safetensors",
+    "bytes": 1073840516,
+    "sha256": "67e79e68e51305bcabdbd0b91a604a1109122cec206403a4e49c71d90ab4a482"
+  }
+]

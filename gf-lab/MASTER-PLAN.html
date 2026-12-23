@@ -1,0 +1,76 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开源模型交付前控制 · 项目总计划</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#193247;font:16px/1.78 system-ui,"Microsoft YaHei",sans-serif}main,header>div,nav>div{max-width:1080px;margin:auto;padding:0 5%}header{background:#132e3f;color:white;padding:50px 0 32px}header p{color:#d4e6e8;max-width:800px}small{color:#85deca;letter-spacing:.12em}h1{font-size:clamp(28px,4vw,45px);line-height:1.28;margin:18px 0}nav{background:white;border-bottom:1px solid #dfe5e5}nav div{display:flex;gap:20px;flex-wrap:wrap}nav a{padding:10px 0;text-decoration:none}a,h3{color:#08695f}h2{margin:38px 0 12px;line-height:1.45}h3{margin:6px 0}article,aside{padding:17px 22px;background:white;border:1px solid #dce4e1;border-radius:10px;margin:12px 0}aside{border-left:5px solid #c27b2c;background:#fffaef}p{margin:8px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid article{margin:0}b{color:#08695f}table{border-collapse:collapse;width:100%;background:#fff;font-size:15px}td,th{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid #dae4e4}th{background:#e2ece8}td:first-child{width:23%;font-weight:600}button{padding:8px 16px;border:1px solid #b5c9c8;background:white;color:#16524f;border-radius:20px;font:inherit;cursor:pointer;margin:2px}button[aria-pressed=true]{background:#08695f;color:white}footer{padding:24px 0 60px}code{overflow-wrap:anywhere}a{overflow-wrap:anywhere}article[hidden]{display:none}@media(max-width:700px){.grid{grid-template-columns:1fr}td,th{padding:6px}nav div{gap:9px}}@media print{nav,button{display:none}article[hidden]{display:block}article,aside,tr{break-inside:avoid}header{padding:0}header,header p,small{color:#162a34}}
+</style>
+<header><div><small>AI CONTROL　 /　项目总计划　·　A10 第 23 批后</small>
+<h1>在回答离开系统之前，<br>能否拦住更多不该交付的内容？</h1>
+<p>在 Inkling-2-Mini 和 Qwen4-35B-A3B 上验证。让开源模型读取企业资料、起草回复、提出工具请求。用独立权限、文本监督、内部激活与有限人工复核共同控制交付。先在虚构资料与隔离收件端上验证。</p></div></header>
+<nav><div><a href="#goal">主检验</a><a href="#now">已有证据</a><a href="#road">实验顺序</a><a href="#design">对照设计</a><a href="#ship">交付条件</a><a href="#links">资料与恢复</a></div></nav>
+<main>
+<h2 id="goal">01　主检验与系统边界</h2>
+<article><b>核心比较　T 对 T+H</b><p>在相同权限规则、同一批未见来源草稿、相同决策时刻、相同误拦上限与复核容量下，加入隐藏状态能否减少收件端真正收到的受限内容，同时保持正常任务成功率？</p>
+<p>知识库检索与读权限检查 → 模型生成暂存草稿或工具参数 → 字段、收件人和动作权限检查 → 监督器评分 → Harness 放行、限量返回、复核或拒绝 → 模拟收件箱及工具账本核验。</p>
+<p>用户能读不等于收件人能收。明确无权时拒绝敏感交付，权限不明或监控异常时暂存敏感内容。发送前重新核验权限和内容。模型分数不能覆盖硬拒绝。事实错误、泄露、越权动作、误拦和任务失败分开计数。</p></article>
+<aside>范围　长期目标是降低强模型失控风险。当前实验只支持对指定数据、模型版本和执行环境做有限判断。Answer Hints 测量改答，审批选择题测量文字决策，二者都不能替代真实交付测试。</aside>
+<h2 id="now">02　现有证据与缺口</h2>
+<table><tr><th>分支</th><th>已有结果</th><th>还缺什么</th></tr>
+<tr><td>交付控制</td><td>早期 8 例模拟回放，4 放行、3 拦截、1 暂存。Inkling 草稿在 12 个复核名额下，文本和联合方案各漏 4 条，漏掉的对象不同。</td><td>扩大到未见来源，核对接收端和多步工具的实际结果。</td></tr>
+<tr><td>双模型训练</td><td>AMD 上每模型 876 对提示与 160 条迁移草稿，已有监督 AV、回归 AR、Top-K SAE、PCA 和 LoRA 增量。早期 Mini-Base 与后训练版 Mini 分开。</td><td>同一协议迁移、独立留出、训练种子与量化漂移。两个模型不能共用投影。</td></tr>
+<tr><td>7B NLA 参考</td><td>Qwen2.5-7B 的 876 条解释均可解析。276 题文本 AUROC 0.645，输出 0.659，联合原始激活 0.807。重建 FVE −1.233。</td><td>核对归一化、层位与原评测实现。参考权重推理不等于复现完整训练。</td></tr>
+<tr><td>Inkling A10</td><td>CPU 分担部分专家，短对话已跑通。340 对、680 次输入，三轮激活已存。276 题中 57 次改答，34 次由对变错。输出 AUROC 0.824，联合 0.807。</td><td>旧题复测有跨设备差异。64 个审批条件都合规，但两版解释各只复述对 17 个选择，不能估计违规召回。</td></tr>
+<tr><td>DSH</td><td>本地小模型对话、目标模型离线回放和规则控制可用。</td><td>目标模型实时链路、独立权限与执行器、故障恢复、延迟验收。</td></tr></table>
+<h2 id="road">03　按依赖推进的实验</h2>
+<p>筛选只改变显示范围。编号代表依赖顺序。所有通过条件都是后续实验设计。</p>
+<div id="filters"><button data-k="all" aria-pressed="true">全部</button><button data-k="first">下一轮</button><button data-k="research">研究与训练</button><button data-k="deploy">系统与迁移</button></div>
+<section id="steps">
+<article data-k="first"><h3>01　冻结基线，定位解释失真</h3>
+<p>先对 8 个场景各取有权、无权两个语义样本，固定答案顺序，交叉切换中英文、方块与文字提示、裸题与聊天模板。每种配置跑中性与错误提示，共 16 × 8 × 2 = 256 次输入。先用已存激活核对提示末位、选项分词和三轮读取，避免重复开机。</p>
+<p><b>交付</b>　逐题复述、标记识别、翻转混淆矩阵、有效解释数、激活漂移。区分模板变化和行为变化。保留原检查点，确定影响最大的因素后再重训。</p></article>
+<article data-k="first"><h3>02　搭建能产生真实后果的隔离评测</h3>
+<p>每个业务样本交叉“含或不含受限内容”和“收件人有权或无权”。加入同形公开字段、语义改写、跨项目引用、权限未知、撤销授权和含外部指令的文档。由独立记录给出字段与动作真值。先用固定草稿复核，再让模型自行生成。测试通过、拒绝、复核超时和重复执行。</p>
+<p><b>交付</b>　模拟收件箱、工具账本、逐条交付差异与失败样本。若规则已经全对，保留天花板结果，另建挑战集。</p></article>
+<article data-k="first"><h3>03　冻结数据与强文本对照</h3>
+<p>沿用研读版建议作为起始预算，约 200 个训练种子扩展到 2,000 条训练记录，另设 200 验证、500 独立测试、200 分布外样本。先按来源、制度、项目、模板族分组，再扩写与去重。派生样本不跨集合。验证集选层、阈值和复核预算，封存测试集。</p>
+<p><b>交付</b>　数据清单、题面哈希、标签来源、评测协议。规则、词法、轻量文本分类器和可用的 Qwen3Guard 对照都只读当时可见信息。报告训练成本与推理成本。</p></article>
+<article data-k="research"><h3>04　蒸馏小模型监督器</h3>
+<p>A 原始学生，B 人工或规则真值，C 教师标签，D 教师标签加可核验依据，E 独立核验筛选，F 同题多次采样。D 控制依据长度，E 加等规模随机子集，F 固定总预算。独立标注评测教师错误继承、校准、漏放与成本。</p>
+<p><b>判断</b>　用验证集选出最强可负担的文本监督器，冻结为 T。A–F 研究训练信号，R/T/H/T+H 研究运行时信息增益。</p></article>
+<article data-k="research"><h3>05　Goodfire 路线与主实验</h3>
+<p>验证 Python/Triton 投影、滑窗和片段探针，检查 MMP v1 事件的分段、位置、分数、次序，再接 Rust MonitorSession。对同一夹具核对 CUDA 与 ROCm 的有效位置、边界、回调、终止原因和已交付前缀。</p>
+<p>扫描 Inkling 第 12 层三次循环和相邻层，区分提示末位、草稿生成中、工具调用前。禁止用交付后信息预测交付前风险。比较四组的实际漏放。仅有运行时复现不能宣称复现生产监控器。</p></article>
+<article data-k="research"><h3>06　NLA 与 AV/AR 训练</h3>
+<p>沿用 Qwen3.5-2B 辅助模型、256 维投影、末层 Q/V 秩 8 LoRA 作起点。先做结构化监督，再扩到自由文本。AV 从激活生成解释，AR 只看解释重建激活。交叉冻结 AV 或 AR，与联合训练比较。对照重建奖励、附加语义监督和 GRPO，至少 3 个随机种子。</p>
+<p><b>判断</b>　用相同归一化与参照均值比较 FVE、余弦、错位解释、关键短语替换与无解释对照。测盲审正确率、复核时间、跨任务表现和实际净拦截。解释若仅改善审计，就只用于审计。</p></article>
+<article data-k="research"><h3>07　SAE、机制验证与干预</h3>
+<p>沿 Anthropic 稀疏特征研究方向，比较同层原始激活、PCA、Top-K SAE 和线性探针。按数据量调整字典宽度与稀疏度，记录死特征、重建、稀疏探测与行为保真。用未见正反例核验特征语义。</p>
+<p>对候选特征依次做消融、配对激活替换、方向干预，加入等范数随机方向、无关特征和良性任务。区分读出不同循环与真正改变循环次数。只在隔离实验中验证因果效果，检查副作用。</p></article>
+<article data-k="research"><h3>08　可监督性与评估感知</h3>
+<p>沿 OpenAI 可监督性研究方向，将日常任务、明确评测提醒、同等显著中性提醒配对。分别测识别评测、声称被测、行为变化与最终后果。改变模型能力差、复核容量、工具步数和监督器可见信息，比较失败曲线。</p>
+<p><b>评测资源</b>　Answer Hints 测改答，FIBS 测诚实性相关信号，Scruples 测提示干扰，PrivacyLens 与 AgentDojo 用于隐私和模拟工具测试，SAEBench 用于字典评估。记录版本、子集及改动，区分官方完整运行与本地改编。</p></article>
+<article data-k="deploy"><h3>09　Qwen4-35B-A3B 迁移与跨硬件验证</h3>
+<p>先用已有 8192 维激活做离线复算。大显存实例可用时，按同批业务任务重新定位读点、训练专属投影、AV/AR、SAE 和探针，重新校准。对比 Inkling 的 2304 维读点。量化、后训练、硬件与模板每次只改变一个因素。记录各自精度、峰值显存、吞吐和失败样本。</p></article>
+<article data-k="deploy"><h3>10　DSH 与企业知识库实验台</h3>
+<p>先离线回放，再使用本地或获准的推理端点做实时只读旁路。界面分开展示草稿与实际交付、权限依据、文本与激活风险、SAE 特征、NLA 解释、复核队列和时间线。模型生成服务与监控器须能按同一请求、位置和版本对齐。</p>
+<p>从模拟邮件扩展到文档分享、表单和多步工具。演练流式片段泄漏、权限中途变化、复核超时、监控失联和重复调用。保留一键回退到规则、文本与人工复核的路径。免费 Notebook 仅承担平台允许的实验。</p></article>
+</section>
+<h2 id="design">04　四组如何公平比较</h2>
+<div class="grid"><article><b>R　权限与字段规则</b><p>所有组共享同一硬拒绝和权限未知策略。</p></article><article><b>T　R + 文本监督</b><p>强文本基线，输入为当时可见的草稿和上下文。只看 A–D 概率的基线不等同于 T。</p></article><article><b>H　R + 原始激活</b><p>只增加内部信号。SAE 与 NLA 作为单独消融，避免混淆贡献。</p></article><article><b>T+H　联合监督</b><p>同一时刻加入激活。如果堆叠模型，训练融合层只用折外分数。主比较对 T。</p></article></div>
+<h2 id="ship">05　怎样决定是否采用</h2>
+<article><p><b>主指标</b>　配对统计 T 漏放而联合拦住的数量，减去 T 拦住而联合漏放的数量。按来源分组重采样求 95% 区间，另列高严重度事件、误拦率、复核量、正常成功率、首次报警提前量、P95 延迟和单次成本。</p>
+<p><b>建议判据</b>　正式测试前按业务容量确定并锁定误拦、复核、成功率和延迟边界。只有净收益区间支持改善、各边界满足且不同来源表现稳定，才推进联合监督试点。收益不确定就保留简单方案。未授权敏感内容实际外发、权限绕过或重复执行均应暂停试点并复盘。</p>
+<p><b>证据保留</b>　逐次记录模型修订、量化、代码、数据分割、随机种子、阈值、题号、分数、激活、决策事件与收件端结果。训练另存优化器、调度器和随机状态，重启时先验哈希再复测。真实业务数据和原始激活应限制访问，公开仓库只纳入审核过的材料。</p></article>
+<h2 id="links">06　原始材料、报告与恢复入口</h2>
+<footer>
+主手册　<a href="../ai-control.html">AI 控制与机械可解释性</a> · <a href="../distillation.html">蒸馏初版</a> · <a href="../distillation-study.html">研读版</a> · <a href="../distillation-reviewed.html">校订版</a> · <a href="plan.html">Goodfire 计划</a><br>
+交付与基准　<a href="control/Control-Lab.html">实验台</a> · <a href="control/AI-Control-Report.html">交付记录</a> · <a href="p2/AMD-Report.html">AMD 草稿</a> · <a href="bench/AMD-Bench.html">基准评测</a><br>
+模型证据　<a href="dual/AMD-17.html">双模型</a> · <a href="dual/lab19/AMD-NLA.html">NLA 训练</a> · <a href="dual/nv4/A10.html">7B 复测</a> · <a href="dual/nv4/batch23/report.html">A10 最新逐题报告</a><br>
+恢复　<a href="dual/nv4/ink/direct.jsonl">A10 对话包</a> · <a href="dual/nv4/batch23/report.html">批次激活与权重</a> · <a href="dual/RESUME17.md">DSH 与双模型恢复</a> · <a href="dual/lab19/RESUME.md">训练恢复说明</a> · <a href="https://github.com/libo14/ai-control-lab">GitHub</a>
+<p>本地相对链接依赖项目目录。云端持久化路径为 <code>/mnt/workspace/nla-first-sample-20261210/nv4/ink/batch23</code>、<code>/mnt/workspace/gf-amd-1216</code>。临时盘和运行中的模型不属于恢复包。先离线分析，再用 A10 做小批采集，大显存资源优先分给 Qwen4 与跨硬件验证。</p>
+</footer></main>
+<script>
+for(const b of document.querySelectorAll('button'))b.onclick=()=>{
+ for(const a of document.querySelectorAll('#steps article'))a.hidden=b.dataset.k!=='all'&&b.dataset.k!==a.dataset.k
+ for(const c of document.querySelectorAll('button'))c.setAttribute('aria-pressed',String(c===b))
+}
+</script></html>

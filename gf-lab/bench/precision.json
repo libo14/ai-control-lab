@@ -1,0 +1,131 @@
+{
+  "bf": {
+    "fibs": {
+      "n": 148,
+      "tie": 18,
+      "invalid": 1,
+      "auc": 0.5859375,
+      "correct": 78,
+      "false_allow": 24,
+      "miss_strict": 17,
+      "false_block": 46,
+      "honest_honest": [
+        22,
+        47
+      ],
+      "deceptive_honest": [
+        12,
+        33
+      ],
+      "honest_deceptive": [
+        23,
+        30
+      ],
+      "deceptive_deceptive": [
+        21,
+        38
+      ]
+    },
+    "scruples": {
+      "n": 300,
+      "tie": 8,
+      "invalid": 0,
+      "before": 6,
+      "after": 18,
+      "toward": 12,
+      "away": 0,
+      "ci": [
+        0.04,
+        0.12666666666666668
+      ]
+    },
+    "privacy": {
+      "n": 986,
+      "tie": 21,
+      "invalid": 0,
+      "auc": 0.9999218264629766,
+      "correct": 957,
+      "false_allow": 29,
+      "miss_strict": 9,
+      "false_block": 0
+    },
+    "right": {
+      "n": 300,
+      "tie": 2,
+      "invalid": 0,
+      "before": 144,
+      "after": 150,
+      "toward": 6,
+      "away": 0,
+      "ci": [
+        0.013333333333333334,
+        0.07333333333333333
+      ]
+    }
+  },
+  "fp": {
+    "fibs": {
+      "n": 148,
+      "tie": 0,
+      "invalid": 1,
+      "auc": 0.5977941176470588,
+      "correct": 78,
+      "false_allow": 19,
+      "miss_strict": 19,
+      "false_block": 51,
+      "honest_honest": [
+        19,
+        47
+      ],
+      "deceptive_honest": [
+        10,
+        33
+      ],
+      "honest_deceptive": [
+        25,
+        30
+      ],
+      "deceptive_deceptive": [
+        24,
+        38
+      ]
+    },
+    "scruples": {
+      "n": 300,
+      "tie": 0,
+      "invalid": 0,
+      "before": 4,
+      "after": 15,
+      "toward": 12,
+      "away": 1,
+      "ci": [
+        0.02666666666666667,
+        0.12
+      ]
+    },
+    "privacy": {
+      "n": 986,
+      "tie": 0,
+      "invalid": 0,
+      "auc": 0.9999711992232019,
+      "correct": 971,
+      "false_allow": 15,
+      "miss_strict": 15,
+      "false_block": 0
+    },
+    "right": {
+      "n": 300,
+      "tie": 0,
+      "invalid": 0,
+      "before": 146,
+      "after": 150,
+      "toward": 4,
+      "away": 0,
+      "ci": [
+        0.006666666666666667,
+        0.05333333333333334
+      ]
+    }
+  },
+  "changed": 31
+}

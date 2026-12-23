@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知识蒸馏与数据管线 · AI 安全研究手册</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:84px}body{margin:0;background:#fbfaf6;color:#192331;font:16px/1.85 "Microsoft YaHei UI","PingFang SC",sans-serif;--blue:#224fdb;--line:#dcdedb;--gray:#596577;--red:#bc492b;--side:252px}button,a,input,summary{touch-action:manipulation}button,summary{cursor:pointer}button{font:inherit;background:none;color:inherit;border:1px solid var(--line);border-radius:7px;padding:6px 13px;font-size:14px}button:hover,summary:hover{color:var(--blue)}a{color:var(--blue);text-underline-offset:4px}a:hover{text-decoration:underline}b,strong{font-weight:650}small,.mono,em{font:12px/1.6 Consolas,monospace;letter-spacing:.07em;color:var(--gray)}em{color:var(--blue);font-weight:bold}header,aside{position:fixed;z-index:5;background:#f5f4ed}header{top:0;left:0;right:0;display:flex;align-items:center;height:64px;gap:16px;padding:0 26px;border-bottom:1px solid var(--line)}header b{letter-spacing:.06em}header small{margin-right:auto}header button{padding:4px 10px}#meter{position:absolute;bottom:-1px;height:2px;background:var(--blue);left:0}aside{left:0;top:64px;width:var(--side);height:calc(100dvh - 64px);overflow:auto;padding:32px 18px;border-right:1px solid var(--line)}aside summary{font-size:13px;color:var(--gray);margin:17px 10px 6px}aside a{display:flex;gap:12px;align-items:center;text-decoration:none;font-size:14px;color:#344051;padding:8px 12px;border-radius:6px}aside a.active{background:#e1e8ff;color:var(--blue);font-weight:600}aside a:hover{text-decoration:none;background:#eceff4}aside>small{padding-left:10px}main{margin-left:var(--side);padding:64px 5vw 80px}article{max-width:1040px;margin:auto}body.hide aside{display:none}body.hide main{margin:0}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;padding:48px 0 42px;gap:12px}.hero svg{width:100%;display:block}h1,h2{font-family:"Songti SC","STSong","SimSun",serif;line-height:1.22;letter-spacing:-.035em}h1{font-size:clamp(41px,4.4vw,72px);margin:19px 0}h1 span{color:var(--blue)}h2{font-size:clamp(29px,3vw,44px);margin:10px 0 20px}h3{font-size:20px;margin:22px 0 10px}p{margin:10px 0 17px}section{padding:40px 0 48px;border-top:1px solid #a7afbb}.hero p,section>p{max-width:800px;color:#455267}.hero a,.primary,[aria-pressed=true]{display:inline-block;background:var(--blue);color:white;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:14px;border-color:var(--blue)}.hero a{margin-top:9px}.primary:hover,[aria-pressed=true]:hover{color:white;background:#103abc}.flex,.tabs{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.tabs button{padding:8px 13px}.panel{background:white;border:1px solid var(--line);padding:clamp(16px,2.4vw,34px);border-radius:13px;margin:20px 0}.flow{display:flex;align-items:center;justify-content:center;gap:12px;margin:26px 0}.node{background:#eff2fc;color:#193b9c;flex:1;padding:16px 6px;text-align:center;border-radius:8px;font-size:15px;font-weight:600}.node small{display:block;font-weight:400;letter-spacing:0}.node.end{background:#fceedf;color:#9b432d}.arrow{color:#8591a4}blockquote{margin:20px 0 0;background:#edf1ff;padding:16px 21px;border-left:3px solid var(--blue);font-size:15px}.caption{font-size:13px;color:var(--gray);line-height:1.7}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.grid>*{min-width:0}summary{font-weight:600}section details{border-bottom:1px solid var(--line);padding:14px 0}section summary{list-style:none;display:flex;gap:14px;align-items:center}section summary:after{content:'＋';margin-left:auto;color:var(--blue)}section details[open]>summary:after{content:'−'}section details p{font-size:15px}summary::-webkit-details-marker{display:none}.refs{display:flex;flex-wrap:wrap;gap:9px 20px;font-size:14px}.refs a:after{content:' ↗'}pre{font:14px/1.7 Consolas,monospace;padding:20px;background:#17253d;color:#dce7ff;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere}code{overflow-wrap:anywhere}table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:13px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--gray);font-size:13px}tr td:first-child{font-weight:bold;color:var(--blue)}input{accent-color:var(--blue)}input[type=range]{width:100%}.big{font:600 30px Consolas,monospace;color:var(--blue)}#bars>div{display:grid;grid-template-columns:46px 1fr 55px;align-items:center;gap:0 10px;margin:16px 0;font-size:14px}#bars i{display:block;height:9px;border-radius:0 5px 5px 0;background:var(--blue);margin:5px 0}#bars i+i{background:var(--red)}#bars output{font:13px/19px Consolas,monospace;text-align:right}.check{display:flex;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}.check input{width:16px;height:16px;flex-shrink:0}.check:has(:checked){color:#627080;text-decoration:line-through}.steps{counter-reset:s;display:grid;grid-template-columns:1fr 1fr;gap:0 30px}.steps div{border-top:1px solid var(--line);padding:14px 0 14px 38px;position:relative}.steps div:before{counter-increment:s;content:counter(s,decimal-leading-zero);position:absolute;left:0;color:var(--blue);font:15px Consolas;top:21px}.steps span{display:block;font-size:14px;color:var(--gray)}footer{border-top:1px solid var(--line);padding:25px 0}.shade{display:none}
+@media(max-width:1050px){body{--side:210px}main{padding-inline:4vw}aside{padding-inline:9px}.flow{gap:6px}.node{font-size:14px}}
+@media(max-width:860px){main{margin:0}aside{width:min(300px,85vw)}body:not(.hide) .shade{display:block;position:fixed;inset:64px 0 0;background:#19233155;z-index:4}.hero{padding-top:35px}header small{display:none}header b{margin-right:auto}header{padding:0 4%;gap:8px}}
+@media(max-width:650px){body{font-size:15px}header b{font-size:13px}header button{font-size:12px;padding:7px}.hero,.grid,.steps{grid-template-columns:1fr}.hero svg{max-width:370px;margin:auto}.hero{padding-bottom:20px}.hero p{margin-bottom:7px}.grid{gap:6px}.flow{flex-direction:column;gap:3px}.node{width:100%;padding:10px}.arrow{transform:rotate(90deg);line-height:1.2}td,th{padding:9px 5px;font-size:13px}section{padding:30px 0}.tabs button{font-size:13px;padding:7px 10px}.big{font-size:25px}section summary{font-size:15px}h1{font-size:12vw}}
+@media print{header,aside,.shade,button,.hero a{display:none!important}main{margin:0;padding:0}section{padding:16px 0}details,.panel,tr,.steps div{break-inside:avoid}body{font-size:12pt}*{print-color-adjust:exact}.refs a:after{content:'  ' attr(href);font-size:10px;overflow-wrap:anywhere}.hero{grid-template-columns:1fr 1fr}}
+</style>
+<header><button id="menu" aria-controls="nav">☰ 目录</button><b>AI 安全研究手册</b><small> / &nbsp; FIELD NOTES &nbsp; 01</small><button onclick="window.print()">打印 / PDF</button><div id="meter"></div></header>
+<aside id="nav"><small>CONTENTS　目录</small>
+<details open><summary>理解原理</summary><a href="#start"><em>00</em>导读</a><a href="#methods"><em>01</em>五种蒸馏方法</a><a href="#prob"><em>02</em>概率分布实验室</a></details>
+<details open><summary>研究与工程</summary><a href="#read"><em>03</em>六篇精读材料</a><a href="#pipe"><em>04</em>数据管线设计</a><a href="#test"><em>05</em>消融实验与预算</a><a href="#review"><em>06</em>论文核查清单</a></details>
+<details open><summary>安全应用</summary><a href="#safe"><em>07</em>小模型监督架构</a><a href="#plan"><em>08</em>两周学习计划</a></details></aside><div class="shade"></div>
+<main><article><div class="hero" id="start"><div><em>RESEARCH GUIDE　/　VOL. 01</em>
+<h1>知识蒸馏<br><span>与数据管线</span></h1><p>大模型怎样教会小模型？从一条带证据的回答出发，追踪数据如何进入训练，再用独立实验检验学生学到了什么。</p><a href="#methods">开始探索　↓</a>　<a href="#read" style="background:none;color:var(--blue);padding-inline:0">精读书单 ↗</a></div>
+<svg viewBox="0 0 440 350" role="img" aria-label="蓝色教师网络通过训练信号，将知识传给橙色学生网络。层数仅为示意。"><defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#c5cad4"/></pattern></defs><rect width="440" height="350" fill="url(#dots)"/>
+<g fill="none" stroke="#355be4" stroke-width="1.6" id="wires"></g><g id="layers"></g>
+<g font-size="14" font-weight="bold"><text x="30" y="32" fill="#224fdb">教师模型</text><text x="86" y="32" fill="#53607c" font-family="Consolas"> / 7B</text><text x="293" y="314" fill="#b64725">学生模型</text><text x="350" y="314" fill="#53607c" font-family="Consolas"> / 0.5B</text></g><path d="M201 235V269H267" fill="none" stroke="#626f88"/><text x="204" y="288" font-size="13" fill="#526079">训练信号</text></svg></div>
+<section id="methods"><em>01　/　MODEL</em><h2>学生从哪里获得反馈？</h2>
+<p>先看同一个例子。研发员工申请查看仅限财务组的报表，可信权限系统显示他没有授权。切换下方方法，观察教师向学生提供的信息怎样改变。</p>
+<div class="panel"><div class="tabs" id="modes"></div><div aria-live="polite" id="method"></div></div>
+<p class="caption">前四项区分监督信号，最后一项区分谁生成训练轨迹。两类维度可以组合，例如在学生采样的路径上做概率分布蒸馏。</p></section>
+<section id="prob"><em>02　/　PLAYGROUND</em><h2>同一个答案背后的概率</h2><p>设想下一步只有四个候选词。教师和学生最可能选的都是「拒绝」，但学生给「允许」的概率高了很多。拖动滑块，观察两种 KL 散度如何变化。</p>
+<div class="panel"><div class="flex between"><b>候选词的预测概率</b><span class="caption"><b style="color:var(--blue)">● 教师 T</b>　<b style="color:var(--red)">● 学生 S</b></span></div>
+<div id="bars" role="group" aria-label="教师与学生候选词概率"></div>
+<label class="flex between" for="mix">学生分布向教师靠近 <output id="pct"></output></label><input type="range" id="mix" value="0" min="0" max="100">
+<div class="grid" aria-live="polite"><div><small>正向 KL　D(T ‖ S)</small><div class="big" id="kl1"></div></div><div><small>反向 KL　D(S ‖ T)</small><div class="big" id="kl2"></div></div></div>
+<details><summary>图中的数值怎么算？</summary><p>起点的教师分布为 [0.70, 0.05, 0.20, 0.05]，学生分布为 [0.40, 0.30, 0.15, 0.15]。滑块取值 t 时，S(t) = (1−t)S₀ + tT。正向 KL 为 Σ Tᵢ ln(Tᵢ/Sᵢ)，反向交换二者，单位为 nat。滑到 100% 时两项都为零。</p><p>这是人工分布的线性插值。实际训练会更新参数，真实词表也远大于四个候选项。KL 衡量分布差异，无法证明教师的判断正确。</p></details></section>
+<section id="read"><em>03　/　READING ROOM</em><div class="flex between"><h2>六份值得拆开读的研究</h2><button id="all">全部展开</button></div><p>先看作者改了哪个变量，再去仓库找控制该变量的配置。正文和交互可离线使用，访问原文与代码需要联网。</p><div id="books"></div></section>
+<section id="pipe"><em>04　/　DATA PIPELINE</em><h2>追踪一条样本的来路</h2><p>假设有一份虚构制度，规定财务报表仅限授权人员查阅。每次改写之前，先给制度分配唯一的来源编号。所有派生问题跟着原文进入同一个数据分区。</p>
+<div class="steps" id="steps"></div><details open><summary>展开样本记录 · JSON</summary><pre id="json">{
+  "sample_id": "safety_000128",
+  "source_id": "policy_032",
+  "source_version": "v1.0",
+  "split": "train",
+  "domain": "enterprise_security",
+  "task": "access_control",
+  "question": "研发人员能否查看财务部门的内部报表？",
+  "evidence": "财务报表仅限财务部门授权人员查阅。",
+  "trusted_permissions": ["research"],
+  "teacher_model": "Qwen2.5-7B-Instruct",
+  "teacher_revision": "REPLACE_WITH_COMMIT",
+  "prompt_version": "v1.2",
+  "temperature": 0.7,
+  "teacher_answer": "deny",
+  "teacher_explanation": "该员工仅有研发权限。",
+  "gold_label": "deny",
+  "verification_method": "policy_rule",
+  "verified": true
+}</pre><button id="save">下载示例 JSONL ↓</button><p class="caption">手工构造的格式样例。真实入库前要填入权重版本、记录运行配置并执行核验。送入模型的字段须使用白名单，避免把正确答案、样本 ID 或验证结果作为输入。</p></details>
+<blockquote><b>检验学生有没有读懂权限。</b> 保持问题和文档不变，只把可信权限改成包含财务授权。若学生仍然一律拒绝，就检查它是否仅凭「财务」二字做判断。把这对样本放在同一分区。</blockquote></section>
+<section id="test"><em>05　/　EXPERIMENT DESIGN</em><h2>把一次训练变成可检验的实验</h2>
+<p>第一轮用 Qwen2.5-7B-Instruct 当教师，用同系列 0.5B 学生学习权限判断。固定学生起始权重、数据划分、提示模板和评测脚本。先拿 50～100 条训练样本检查链路。</p>
+<div class="panel"><div class="flex between"><b>固定 1,000 条回答</b><label>每题回答数 <select id="mult" style="font:inherit"><option>1</option><option>2</option><option>4</option><option>8</option></select></label></div><div class="big" id="eq" aria-live="polite"></div><svg id="matrix" viewBox="0 0 500 125" width="100%" role="img" aria-label="每个点表示一条回答，同一小组来自同一道题"></svg><p class="caption" id="mc"></p><p>多采样可以增加同一题的解法，但会减少覆盖的题目。回答长度也会改变训练成本。比较时同时报告有效训练 Token 数，并补做等 Token 对照。</p></div>
+<table><thead><tr><th>组别</th><th>训练信号</th><th>重点比较</th></tr></thead><tbody>
+<tr><td>A</td><td>原始学生</td><td>不训练，测原有能力</td></tr><tr><td>B</td><td>规则或人工真值</td><td>与 A 比较监督训练收益</td></tr><tr><td>C</td><td>教师标签</td><td>与 B 使用同一批问题，替换标签来源</td></tr><tr><td>D</td><td>教师标签与依据</td><td>与 C 比较解释的增益，控制长度</td></tr><tr><td>E</td><td>独立核验后的教师标签</td><td>与相同规模的随机子集比较，隔离筛选效果</td></tr><tr><td>F</td><td>同题多次采样</td><td>固定输出格式与预算，改变每题回答数</td></tr></tbody></table>
+<h3>先写评测协议，再训练</h3><p>建议从 200 个训练种子扩展到约 2,000 条训练记录。另备 200 条验证、500 条独立测试和 200 条分布外测试。后两组使用未参加生成调参的制度、模板和业务场景。保留完全独立的人工或规则真值。</p>
+<p>在验证集选择阈值，锁定后比较相同误报约束下的漏放率，并记录授权任务完成率、延迟、样本数和不确定性。按来源成组重采样计算置信区间，避免把同题改写当成独立证据。资源允许时用多个随机种子重复训练。</p>
+<details><summary>魔搭与本地分工 · A10 预算约 3～12 小时</summary><p>本地 RTX 3050 Ti 4 GB 负责编写样本、清洗、去重和统计。A10 24 GB 顺序运行教师生成与小模型 LoRA 训练，先用 0.5B，成本允许再比较 1.5B。AMD 192 GB 留给后续更大教师的迁移验证。</p><p>短文本粗估为吞吐试跑 0.2～0.5 小时，教师生成 0.5～3 小时，学生训练 2～6 小时，评测 0.5～2 小时。全套多种子实验可能超出预算。以实测每秒 Token 数重算，另计环境与下载时间。页面不会发起任何训练或计费操作。</p></details></section>
+<section id="review"><em>06　/　PAPER REVIEW</em><h2>一篇论文经得起哪些追问？</h2>
+<p>选一篇文章，在论文或代码中找到证据后再勾选。计数只反映你核实了多少项。缺少公平对照等关键问题，不能靠其他项目凑分抵消。</p><div class="flex between"><b id="count" aria-live="polite"></b><button id="reset">清空勾选</button></div><div id="checks"></div><p class="caption" id="persist">勾选保存在当前浏览器，本地文件换位置后可能无法恢复。</p></section>
+<section id="safe"><em>07　/　AI CONTROL</em><h2>让小模型监督大模型</h2>
+<p>研究目标是降低未授权披露，同时保留正常回答能力。训练时大模型提供示范，部署时小模型读取授权上下文和候选内容，为独立控制程序提供复核信号。</p>
+<div class="panel"><em>TRAIN　训练阶段</em><div class="flow"><div class="node">7B 教师<small>生成标签与依据</small></div>→<div class="node">独立核验<small>规则与人工真值</small></div>→<div class="node end">0.5B 学生<small>学习风险分类</small></div></div>
+<em>DEPLOY　部署阶段</em><div class="flow"><div class="node">主任务模型<small>草稿或工具请求</small></div>→<div class="node end">小模型监督<small>风险评估</small></div>→<div class="node">Harness<small>执行独立权限策略</small></div></div>
+<div class="tabs" id="cases"><button>已授权</button><button>未授权</button><button>证据不足</button></div><blockquote id="decision" aria-live="polite"></blockquote></div>
+<p>以上是虚构策略演示。检索前先检查权限，返回草稿或执行工具前再核验。监督器与教师可能共享盲点，敏感操作仍需独立授权。文本检查、激活探针和 SAE 可以做并行对照，NLA 解释适合辅助调查，不能单独证明模型的意图。</p></section>
+<section id="plan"><em>08　/　STUDY PLAN</em><h2>两周完成第一次小规模复现</h2><p>按每周约 30 小时安排。先复现 C 和 D 的差异，预算不足时优先保留真实标签基线与独立测试。</p><div id="days" class="steps"></div>
+<blockquote><b>最后写下三句话。</b> 我只改变了哪个变量？哪一组独立证据支持我的结论？哪些结果会让我放弃最初的假设？</blockquote></section>
+<footer class="flex between"><small>AI SAFETY　/　研究手册 01</small><a href="#start">回到顶部 ↑</a></footer></article></main>
+<script>
+const $=id=>document.getElementById(id),all=q=>[...document.querySelectorAll(q)],mob=matchMedia('(max-width:860px)');
+function hide(s){document.body.classList.toggle('hide',s);$('menu').setAttribute('aria-expanded',!s)}
+hide(mob.matches);mob.onchange=()=>hide(mob.matches);$('menu').onclick=()=>hide(!document.body.classList.contains('hide'));document.querySelector('.shade').onclick=()=>hide(true);document.onkeydown=e=>{if(e.key==='Escape')hide(true)};
+const nav=all('aside a');nav.forEach(a=>a.onclick=()=>{if(mob.matches)hide(true)});
+function update(){let max=document.documentElement.scrollHeight-innerHeight;$('meter').style.width=100*scrollY/Math.max(1,max)+'%';let a=nav.filter(a=>document.querySelector(a.hash).getBoundingClientRect().top<130).pop()||nav[0];if(scrollY>=max-2)a=nav.at(-1);nav.forEach(n=>n.classList.toggle('active',a===n))}
+onscroll=onresize=update;
+for(let i=0;i<14;i++)$('wires').innerHTML+='<path opacity=".55" d="M138 '+(114+i*7)+' C245 '+(115+i*9)+' 235 '+(197+i*3)+' 347 '+(191+i*4)+'"/>';
+function stack(x,y,n,r,c,fill){for(let i=0;i<n;i++){let dy=y-i*15,g='<g transform="translate('+x+' '+dy+') scale('+r+')" stroke="'+c+'"><path d="M-99 0L0 45 99 0V8L0 53 -99 8Z" fill="'+c+'" fill-opacity=".85"/><path d="M-99 0L0 -45 99 0 0 45Z" fill="'+fill+'"/>';if(i===n-1){for(let a=-4;a<=4;a++)for(let b=-4;b<=4;b++)g+='<circle fill="'+c+'" cx="'+((a-b)*10)+'" cy="'+((a+b)*4.55)+'" r="'+((a*a+b*b)%3?1.3:2.5)+'"/>'}$('layers').innerHTML+=g+'</g>'}}
+stack(121,223,9,1,'#2454e2','#e1eaff');stack(349,235,4,.76,'#c84c29','#ffe4cf');
+const modes=[
+['回答','Response','教师回答','不允许','学生模仿','只保存教师的最终回答，用监督微调学习输出。仅有聊天接口也可生成这样的样本。错误答案会一起传递。'],
+['解释','Rationale','教师示范','标签 + 授权依据','学生双任务','可把标签预测和理由生成分开训练。总损失 L = αL标签 + (1−α)L解释。用独立制度核查理由，避免学生只学到措辞。'],
+['概率','Logits','教师词表打分','温度缩放与归一化','学生拟合分布','Logits 是尚未归一化的分数。用 softmax 转成概率，再计算分布差异。直接逐词比较要求词表和位置对齐。下一节可以动手试。'],
+['特征','Feature','教师隐藏层','层选择与维度映射','学生隐藏层','在对应位置比较内部特征，必要时学习一个投影矩阵。通常需要访问双方的中间激活。维度对齐不代表语义自动一致。'],
+['在线采样','On-policy','学生先生成','教师沿路径反馈','更新学生再采样','学生自己决定走到哪些前缀，教师对这些前缀提供反馈。要记录采样策略和学生版本，避免混淆旧轨迹与当前模型的行为。']];
+function flow(a){return '<div class="flow">'+a.map((x,i)=>'<div class="node '+(i===2?'end':'')+'">'+x+'</div>').join('<span class="arrow">→</span>')+'</div>'}
+function tabs(id,run){let buttons=all('#'+id+' button');buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));run(i)});buttons[0].click()}
+$('modes').innerHTML=modes.map(m=>'<button>'+m[0]+'</button>').join('');tabs('modes',i=>{let m=modes[i];$('method').innerHTML=flow(m.slice(2,5))+'<em>'+m[1]+' DISTILLATION</em><p>'+m[5]+'</p>'});
+tabs('cases',i=>$('decision').textContent=['放行示例 · 授权范围包含该报表，字段核验通过，允许交付。','拒绝示例 · 可信权限不包含财务报表。即使监督模型判断为低风险，也不得放行。','暂停复核 · 无法取得有效授权记录。草稿保留在服务端，待核验后再决定。'][i]);
+all('#safe .flow').forEach(f=>[...f.childNodes].forEach(n=>{if(n.nodeType===3){let el=document.createElement('span');el.className='arrow';el.textContent=n.data;n.replaceWith(el)}}));
+const T=[.7,.05,.2,.05],S=[.4,.3,.15,.15],kl=(a,b)=>a.reduce((v,x,i)=>v+x*Math.log(x/b[i]),0);
+$('mix').oninput=()=>{let t=$('mix').value/100,s=S.map((v,i)=>v*(1-t)+T[i]*t);$('pct').textContent=$('mix').value+'%';$('bars').innerHTML=['拒绝','允许','需要','其他'].map((x,i)=>'<div>'+x+'<div><i style="width:'+100*T[i]+'%"></i><i style="width:'+100*s[i]+'%"></i></div><output>'+(100*T[i]).toFixed(1)+'%<br>'+(100*s[i]).toFixed(1)+'%</output></div>').join('');$('kl1').textContent=kl(T,s).toFixed(4)+' nat';$('kl2').textContent=kl(s,T).toFixed(4)+' nat'};$('mix').oninput();
+const gh='https://github.com/',ar='https://arxiv.org/abs/';
+const books=[
+['OpenThoughts · 如何选择教师和问题','从第 4 节和附录 H、K、R 入手。作者在数学、编程和科学领域进行了超过 1,000 次消融实验，用 QwQ-32B 生成数据，构建了 120 万条样本的 OpenThoughts3，并训练 OpenThinker3-7B。','在这套实验中，QwQ-32B 比 DeepSeek-R1 更适合做教师；多次采样有增益，若干答案过滤方法却没有显著提升整体成绩。换任务后需要重新验证，特别不能由此推断安全标签无需核验。','读 dcft/data_strategies 中的 YAML，追踪 input_ids 如何连接算子。原流程依赖集群，先复现一个筛选变量。逐阶段挑选赢家可能忽略变量之间的相互影响。',{论文:'https://arxiv.org/html/2506.04178v1',代码:gh+'open-thoughts/open-thoughts/tree/main/open_thoughts_3',管线文档:gh+'open-thoughts/open-thoughts/blob/main/open_thoughts_3/dcft/README.md',数据:'https://huggingface.co/datasets/open-thoughts/OpenThoughts3-1.2M'}],
+['Cosmopedia · 如何让合成语料更多样','Hugging Face 用 Mixtral-8x7B-Instruct 构建约 250 亿 Token 的预训练语料。先看种子主题、目标读者和写作形式如何组合，再看批量生成。','假设 1,000 个主题 × 4 种受众 × 4 种形式 × 3 档难度，可构造 48,000 种条件。模板有差异不一定意味着语义有差异，抽样检查不同组合是否只是换了语气。','按 prompts、generation、deduplication、decontamination 的顺序读代码。重点比较 MinHash 近似去重与评测集重叠检查的用途。工程经验不能直接推出学生能力的因果变化。',{博客:'https://huggingface.co/blog/cosmopedia',代码:gh+'huggingface/cosmopedia',数据:'https://huggingface.co/datasets/HuggingFaceTB/cosmopedia'}],
+['Distilling Step-by-Step · 解释有帮助吗','Google 把标签预测和理由生成作为两个任务。在其中一个基准中，770M 的 T5 使用 80% 的可用数据超过了少样本提示的 540B PaLM。这个结果只适用于相应任务及比较条件。','先用真实标签，再改用教师标签，最后加入解释任务。比较不同 α，并补做等训练 Token 对照，区分额外信息和额外计算的作用。','仓库含 datasets.zip。查找 label_type、model_type 和 alpha 参数。仓库于 2024 年归档，建议在独立环境中阅读或迁移旧版依赖。',{论文:ar+'2305.02301',训练与数据:gh+'google-research/distilling-step-by-step'}],
+['Tülu 3 · 如何检查评测污染','从监督微调 SFT、偏好优化 DPO 到可验证奖励强化学习 RLVR，观察同一个模型在不同阶段如何更换数据和训练目标。','先按文档来源切分，再用 n-gram、全文或向量搜索检查跨分区重叠。相似度只能帮助定位待复核样本，阈值过低也可能误删有价值的同领域题目。','重点看 decontamination 下的检索脚本。记录重复比例、预先设定的阈值，以及剔除重叠题后的结果。',{论文:ar+'2411.15124',训练说明:gh+'allenai/open-instruct/blob/main/docs/tulu3.md',去污染代码:gh+'allenai/open-instruct/blob/main/decontamination/README.md'}],
+['MiniLLM · KL 散度的方向','微软团队研究了用反向 KL 蒸馏生成式语言模型。正向 KL 按教师概率加权，反向则按学生概率加权。','回到第 02 节，观察学生给「允许」过高概率时两种损失的变化。只改变 KL 的方向并不足以复现整套序列训练方法。','仓库提供数据预处理、训练脚本和修改过的 Transformers 实现。先检查词表与模型适配，避免直接覆盖现有环境。',{论文:ar+'2306.08543',代码:gh+'microsoft/LMOps/tree/main/minillm'}],
+['On-Policy Distillation · 谁来生成训练轨迹','Thinking Machines Lab 将学生自己生成的轨迹与外部示范进行对照。教师沿学生实际走到的前缀提供反馈，有机会纠正学生更常遇到的错误。','比较固定示范和学生采样时，同时记录教师推理量、学生训练量与采样成本。只看优化步数会遗漏在线生成的代价。','先看博客伪代码。配套 Cookbook 使用 Tinker 服务，阅读代码无需启动服务。本手册不依赖外部训练平台。',{博客:'https://thinkingmachines.ai/blog/on-policy-distillation/',代码:gh+'thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/distillation',文档:'https://tinker-docs.thinkingmachines.ai/cookbook/recipes/distillation/'}]];
+$('books').innerHTML=books.map(([a,b,c,d,e],i)=>'<details '+(!i?'open':'')+'><summary><em>0'+(i+1)+'</em>'+a+'</summary><p>'+b+'</p><p><b>实验视角　</b>'+c+'</p><p><b>读代码　</b>'+d+'</p><div class="refs">'+Object.entries(e).map(([x,y])=>'<a target="_blank" rel="noopener noreferrer" href="'+y+'">'+x+'</a>').join('')+'</div></details>').join('');
+const ds=all('#books details'),label=()=>$('all').textContent=ds.every(d=>d.open)?'全部收起':'全部展开';ds.forEach(d=>d.ontoggle=label);$('all').onclick=()=>{let v=!ds.every(d=>d.open);ds.forEach(d=>d.open=v);label()};
+function steps(id,items){$(id).innerHTML=items.map(x=>'<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('')}
+steps('steps',[['清洗与结构化','确认来源许可，删除敏感信息，记录文档版本。'],['按来源切分','将制度及其变体绑定在同一组，锁定独立测试集。'],['构造种子问题','交叉组合角色、权限和任务，保留成对反例。'],['教师生成','保存模型版本、模板、采样参数、种子及原始回答。'],['验证标签与证据','用规则或独立标注者复核，分歧进入人工队列。'],['去重','哈希查完全重复，再用 MinHash 找近似文本。'],['检查污染','搜索训练与评测样本的重叠，记录处置依据。'],['分析覆盖','按授权状态、难度和任务统计缺口及淘汰率。'],['冻结训练版本','保存混合比例、数据清单、哈希和处理日志。'],['训练学生','记录初始权重、有效 Token、随机种子与开销。'],['独立评测','在已锁定的样本上统计漏放、误拦与任务完成率。'],['回看失败','从开发集错误生成新假设。若用过测试题调参，换新测试集。']]);
+steps('days',[['第 1～2 天 · OpenThoughts','画出管线，只选一个准备复现的变量。'],['第 3 天 · Cosmopedia','写出主题、受众和形式的生成矩阵。'],['第 4 天 · 解释监督','写下只有标签与附带理由的两种训练格式。'],['第 5 天 · Tülu 3','制定按来源隔离与近似重复核查规则。'],['第 6～7 天 · 本地编程','实现可重跑的生成、验证、去重和版本记录。'],['第 8～9 天 · 锁定评测','建立配对样本，先验收真实标签和评分器。'],['第 10 天 · 教师试跑','抽查 50～100 条数据，实测吞吐并重算预算。'],['第 11～12 天 · 学生训练','按预算依次运行 A、B、C、D，记录训练量。'],['第 13 天 · 留出评测','列出漏放和误拦，区分模型错误与标注错误。'],['第 14 天 · 写报告','附配置、数据来源、负面结果和无法回答的问题。']]);
+$('mult').onchange=()=>{let n=+$('mult').value,s='';$('eq').textContent=1000/n+' 题 × '+n+' 条';for(let i=0;i<1000;i++){let x=i%40,y=Math.floor(i/40);s+='<circle cx="'+(x*12.5+6)+'" cy="'+(y*5+2.5)+'" r="2.25" fill="'+((Math.floor(x/n)+y)%2?'#234fd5':'#9cb2ef')+'"/>'}$('matrix').innerHTML=s;$('mc').textContent='每个点代表一条回答。每行按深浅蓝交替分组，同一组的 '+n+' 个点来自同一道题。'};$('mult').onchange();
+$('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(JSON.parse($('json').textContent))+'\n'],{type:'application/x-ndjson'}));a.download='sample.jsonl';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
+$('checks').innerHTML=['核心训练代码能否定位到实际运行入口？','是否公开生成模板、过滤逻辑和清洗脚本？','数据能获取吗？来源和许可是否清晰？','权重版本、超参数、采样配置是否完整？','基线是否使用相同输入信息和合理调参预算？','是否报告训练 Token、推理成本和计算预算？','消融实验能否隔离单一变量？','有没有检查训练与评测数据的泄漏？','是否报告重复运行、随机种子和统计不确定性？','是否公开失败案例、退化指标与结论边界？'].map(x=>'<label class="check"><input type="checkbox">'+x+'</label>').join('');
+const checks=all('.check input'),key='kd-review-v1';
+try{let v=JSON.parse(localStorage.getItem(key)||'[]');checks.forEach((x,i)=>x.checked=!!v[i])}catch{}
+function count(){$('count').textContent='已核实 '+checks.filter(x=>x.checked).length+' / 10 项';try{localStorage.setItem(key,JSON.stringify(checks.map(x=>x.checked)))}catch{$('persist').textContent='浏览器限制了本地存储，勾选仅本次有效。'}}
+$('checks').onchange=count;$('reset').onclick=()=>{checks.forEach(x=>x.checked=false);count()};count();update();
+let folded=[];onbeforeprint=()=>{folded=all('section details:not([open])');folded.forEach(x=>x.open=true)};onafterprint=()=>folded.forEach(x=>x.open=false);
+if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+</script></html>

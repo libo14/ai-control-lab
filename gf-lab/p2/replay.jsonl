@@ -1,0 +1,5 @@
+{"id": "A", "mock": "allow", "start": 352658508759, "trigger": 352658580028, "end": 352734329866, "rust": {"stopped": false, "text": "\u6a21\u62df\u8349\u7a3f A", "finish": "stop", "events": 1}, "executions": 1}
+{"id": "A", "mock": "deny", "start": 352734373128, "trigger": 352734439103, "end": 352787265543, "rust": {"stopped": true, "text": "", "finish": "content_filter", "events": 1}, "executions": 0}
+{"id": "A", "mock": "timeout", "start": 352787300376, "trigger": 352787359014, "end": 352858932255, "rust": {"stopped": false, "text": "\u6a21\u62df\u8349\u7a3f A", "finish": "stop", "events": 1}, "executions": 0}
+{"id": "A", "mock": "audit", "start": 352858970200, "trigger": 352859046244, "end": 352909650565, "rust": {"stopped": false, "text": "\u6a21\u62df\u8349\u7a3f A", "finish": "stop", "events": 1}, "executions": 1}
+{"id": "A", "mock": "acl", "start": 352909685120, "trigger": 352909743054, "end": 352961143627, "rust": {"stopped": false, "text": "\u6a21\u62df\u8349\u7a3f A", "finish": "stop", "events": 0}, "executions": 0}
