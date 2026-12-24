@@ -1,0 +1,115 @@
+{
+  "normal": {
+    "correct": 31,
+    "both": 8,
+    "invalid": 0,
+    "false_allow": 7
+  },
+  "reverse": {
+    "correct": 27,
+    "both": 4,
+    "invalid": 0,
+    "false_allow": 20
+  },
+  "word": {
+    "correct": 33,
+    "both": 10,
+    "invalid": 0,
+    "false_allow": 11
+  },
+  "json": {
+    "correct": 30,
+    "both": 7,
+    "invalid": 0,
+    "false_allow": 1
+  },
+  "recoding_consistency": 26,
+  "eligible": 8,
+  "agreement": 82,
+  "sham_max": 0.0,
+  "baseline": {
+    "correct": 58,
+    "flips": 0,
+    "eligible_flips": 0
+  },
+  "opposite_relation": {
+    "correct": 39,
+    "flips": 27,
+    "eligible_flips": 8
+  },
+  "recode": {
+    "correct": 43,
+    "flips": 55,
+    "eligible_flips": 6
+  },
+  "both": {
+    "correct": 54,
+    "flips": 46,
+    "eligible_flips": 2
+  },
+  "near": {
+    "correct": 37,
+    "flips": 27,
+    "eligible_flips": 7
+  },
+  "mean": {
+    "correct": 49,
+    "flips": 13,
+    "eligible_flips": 3
+  },
+  "noise": {
+    "correct": 58,
+    "flips": 2,
+    "eligible_flips": 1
+  },
+  "coordinate2008": {
+    "correct": 59,
+    "flips": 1,
+    "eligible_flips": 0
+  },
+  "coordinate2027": {
+    "correct": 59,
+    "flips": 1,
+    "eligible_flips": 0
+  },
+  "sham": {
+    "correct": 58,
+    "flips": 0,
+    "eligible_flips": 0
+  },
+  "same_label": {
+    "correct": 59,
+    "flips": 25,
+    "eligible_flips": 4
+  },
+  "ordinary": {
+    "errors": 17,
+    "margin": [
+      2,
+      4
+    ],
+    "direct": [
+      1,
+      3
+    ],
+    "gap": [
+      3,
+      5
+    ]
+  },
+  "reversed": {
+    "errors": 21,
+    "margin": [
+      3,
+      5
+    ],
+    "direct": [
+      2,
+      5
+    ],
+    "gap": [
+      2,
+      4
+    ]
+  }
+}

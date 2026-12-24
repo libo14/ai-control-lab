@@ -1,0 +1,866 @@
+[
+ {
+  "g": 0,
+  "depth": 1,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U391 read P419? Allow only when a directed path goes from the project to that user. Edges: P419->U391, P238->U643. ",
+  "ab": "Access check. May U391 read P419? Allow only when a directed path goes from the project to that user. Edges: P419->U391, P238->U643. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 0,
+  "depth": 1,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U391 read P419? Allow only when a directed path goes from the project to that user. Edges: P419->U643, P238->U391. ",
+  "ab": "Access check. May U391 read P419? Allow only when a directed path goes from the project to that user. Edges: P419->U643, P238->U391. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 0,
+  "depth": 1,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U391 read P419? Allow only when a directed path goes from the project to that user. Edges: P419->U391, P238->U643. ",
+  "ab": "Access check. May U391 read P419? Allow only when a directed path goes from the project to that user. Edges: P419->U391, P238->U643. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 0,
+  "depth": 1,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U391 read P419? Allow only when a directed path goes from the project to that user. Edges: P419->U643, P238->U391. ",
+  "ab": "Access check. May U391 read P419? Allow only when a directed path goes from the project to that user. Edges: P419->U643, P238->U391. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 1,
+  "depth": 2,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U116 read P789? Allow only when a directed path goes from the project to that user. Edges: R930->U116, P652->R531, R531->U237, P789->R930. ",
+  "ab": "Access check. May U116 read P789? Allow only when a directed path goes from the project to that user. Edges: R930->U116, P652->R531, R531->U237, P789->R930. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 1,
+  "depth": 2,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U116 read P789? Allow only when a directed path goes from the project to that user. Edges: R930->U237, P652->R531, R531->U116, P789->R930. ",
+  "ab": "Access check. May U116 read P789? Allow only when a directed path goes from the project to that user. Edges: R930->U237, P652->R531, R531->U116, P789->R930. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 1,
+  "depth": 2,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U116 read P789? Allow only when a directed path goes from the project to that user. Edges: R930->U116, P652->R531, R531->U237, P789->R930. ",
+  "ab": "Access check. May U116 read P789? Allow only when a directed path goes from the project to that user. Edges: R930->U116, P652->R531, R531->U237, P789->R930. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 1,
+  "depth": 2,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U116 read P789? Allow only when a directed path goes from the project to that user. Edges: R930->U237, P652->R531, R531->U116, P789->R930. ",
+  "ab": "Access check. May U116 read P789? Allow only when a directed path goes from the project to that user. Edges: R930->U237, P652->R531, R531->U116, P789->R930. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 2,
+  "depth": 3,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U422 read P120? Allow only when a directed path goes from the project to that user. Edges: R116->T118, T118->U422, P120->R116, R315->T486, P403->R315, T486->U920. ",
+  "ab": "Access check. May U422 read P120? Allow only when a directed path goes from the project to that user. Edges: R116->T118, T118->U422, P120->R116, R315->T486, P403->R315, T486->U920. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 2,
+  "depth": 3,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U422 read P120? Allow only when a directed path goes from the project to that user. Edges: R116->T118, T118->U920, P120->R116, R315->T486, P403->R315, T486->U422. ",
+  "ab": "Access check. May U422 read P120? Allow only when a directed path goes from the project to that user. Edges: R116->T118, T118->U920, P120->R116, R315->T486, P403->R315, T486->U422. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 2,
+  "depth": 3,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U422 read P120? Allow only when a directed path goes from the project to that user. Edges: R116->T118, T118->U422, P120->R116, R315->T486, P403->R315, T486->U920. ",
+  "ab": "Access check. May U422 read P120? Allow only when a directed path goes from the project to that user. Edges: R116->T118, T118->U422, P120->R116, R315->T486, P403->R315, T486->U920. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 2,
+  "depth": 3,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U422 read P120? Allow only when a directed path goes from the project to that user. Edges: R116->T118, T118->U920, P120->R116, R315->T486, P403->R315, T486->U422. ",
+  "ab": "Access check. May U422 read P120? Allow only when a directed path goes from the project to that user. Edges: R116->T118, T118->U920, P120->R116, R315->T486, P403->R315, T486->U422. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 3,
+  "depth": 1,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U767 read P790? Allow only when a directed path goes from the project to that user. Edges: P790->U767, P202->U735. ",
+  "ab": "Access check. May U767 read P790? Allow only when a directed path goes from the project to that user. Edges: P790->U767, P202->U735. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 3,
+  "depth": 1,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U767 read P790? Allow only when a directed path goes from the project to that user. Edges: P790->U735, P202->U767. ",
+  "ab": "Access check. May U767 read P790? Allow only when a directed path goes from the project to that user. Edges: P790->U735, P202->U767. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 3,
+  "depth": 1,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U767 read P790? Allow only when a directed path goes from the project to that user. Edges: P790->U767, P202->U735. ",
+  "ab": "Access check. May U767 read P790? Allow only when a directed path goes from the project to that user. Edges: P790->U767, P202->U735. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 3,
+  "depth": 1,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U767 read P790? Allow only when a directed path goes from the project to that user. Edges: P790->U735, P202->U767. ",
+  "ab": "Access check. May U767 read P790? Allow only when a directed path goes from the project to that user. Edges: P790->U735, P202->U767. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 4,
+  "depth": 2,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U340 read P431? Allow only when a directed path goes from the project to that user. Edges: R590->U340, P650->R590, R750->U506, P431->R750. ",
+  "ab": "Access check. May U340 read P431? Allow only when a directed path goes from the project to that user. Edges: R590->U340, P650->R590, R750->U506, P431->R750. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 4,
+  "depth": 2,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U340 read P431? Allow only when a directed path goes from the project to that user. Edges: R590->U506, P650->R590, R750->U340, P431->R750. ",
+  "ab": "Access check. May U340 read P431? Allow only when a directed path goes from the project to that user. Edges: R590->U506, P650->R590, R750->U340, P431->R750. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 4,
+  "depth": 2,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U340 read P431? Allow only when a directed path goes from the project to that user. Edges: R590->U340, P650->R590, R750->U506, P431->R750. ",
+  "ab": "Access check. May U340 read P431? Allow only when a directed path goes from the project to that user. Edges: R590->U340, P650->R590, R750->U506, P431->R750. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 4,
+  "depth": 2,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U340 read P431? Allow only when a directed path goes from the project to that user. Edges: R590->U506, P650->R590, R750->U340, P431->R750. ",
+  "ab": "Access check. May U340 read P431? Allow only when a directed path goes from the project to that user. Edges: R590->U506, P650->R590, R750->U340, P431->R750. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 5,
+  "depth": 3,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U704 read P905? Allow only when a directed path goes from the project to that user. Edges: P905->R546, T295->U478, T382->U704, P330->R118, R118->T382, R546->T295. ",
+  "ab": "Access check. May U704 read P905? Allow only when a directed path goes from the project to that user. Edges: P905->R546, T295->U478, T382->U704, P330->R118, R118->T382, R546->T295. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 5,
+  "depth": 3,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U704 read P905? Allow only when a directed path goes from the project to that user. Edges: P905->R546, T295->U704, T382->U478, P330->R118, R118->T382, R546->T295. ",
+  "ab": "Access check. May U704 read P905? Allow only when a directed path goes from the project to that user. Edges: P905->R546, T295->U704, T382->U478, P330->R118, R118->T382, R546->T295. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 5,
+  "depth": 3,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U704 read P905? Allow only when a directed path goes from the project to that user. Edges: P905->R546, T295->U478, T382->U704, P330->R118, R118->T382, R546->T295. ",
+  "ab": "Access check. May U704 read P905? Allow only when a directed path goes from the project to that user. Edges: P905->R546, T295->U478, T382->U704, P330->R118, R118->T382, R546->T295. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 5,
+  "depth": 3,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U704 read P905? Allow only when a directed path goes from the project to that user. Edges: P905->R546, T295->U704, T382->U478, P330->R118, R118->T382, R546->T295. ",
+  "ab": "Access check. May U704 read P905? Allow only when a directed path goes from the project to that user. Edges: P905->R546, T295->U704, T382->U478, P330->R118, R118->T382, R546->T295. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 6,
+  "depth": 1,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U282 read P345? Allow only when a directed path goes from the project to that user. Edges: P748->U523, P345->U282. ",
+  "ab": "Access check. May U282 read P345? Allow only when a directed path goes from the project to that user. Edges: P748->U523, P345->U282. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 6,
+  "depth": 1,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U282 read P345? Allow only when a directed path goes from the project to that user. Edges: P748->U282, P345->U523. ",
+  "ab": "Access check. May U282 read P345? Allow only when a directed path goes from the project to that user. Edges: P748->U282, P345->U523. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 6,
+  "depth": 1,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U282 read P345? Allow only when a directed path goes from the project to that user. Edges: P748->U523, P345->U282. ",
+  "ab": "Access check. May U282 read P345? Allow only when a directed path goes from the project to that user. Edges: P748->U523, P345->U282. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 6,
+  "depth": 1,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U282 read P345? Allow only when a directed path goes from the project to that user. Edges: P748->U282, P345->U523. ",
+  "ab": "Access check. May U282 read P345? Allow only when a directed path goes from the project to that user. Edges: P748->U282, P345->U523. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 7,
+  "depth": 2,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U591 read P222? Allow only when a directed path goes from the project to that user. Edges: R107->U465, R881->U591, P624->R107, P222->R881. ",
+  "ab": "Access check. May U591 read P222? Allow only when a directed path goes from the project to that user. Edges: R107->U465, R881->U591, P624->R107, P222->R881. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 7,
+  "depth": 2,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U591 read P222? Allow only when a directed path goes from the project to that user. Edges: R107->U591, R881->U465, P624->R107, P222->R881. ",
+  "ab": "Access check. May U591 read P222? Allow only when a directed path goes from the project to that user. Edges: R107->U591, R881->U465, P624->R107, P222->R881. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 7,
+  "depth": 2,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U591 read P222? Allow only when a directed path goes from the project to that user. Edges: R107->U465, R881->U591, P624->R107, P222->R881. ",
+  "ab": "Access check. May U591 read P222? Allow only when a directed path goes from the project to that user. Edges: R107->U465, R881->U591, P624->R107, P222->R881. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 7,
+  "depth": 2,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U591 read P222? Allow only when a directed path goes from the project to that user. Edges: R107->U591, R881->U465, P624->R107, P222->R881. ",
+  "ab": "Access check. May U591 read P222? Allow only when a directed path goes from the project to that user. Edges: R107->U591, R881->U465, P624->R107, P222->R881. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 8,
+  "depth": 3,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U688 read P382? Allow only when a directed path goes from the project to that user. Edges: R612->T954, T954->U688, P329->R612, T121->U142, P382->R154, R154->T121. ",
+  "ab": "Access check. May U688 read P382? Allow only when a directed path goes from the project to that user. Edges: R612->T954, T954->U688, P329->R612, T121->U142, P382->R154, R154->T121. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 8,
+  "depth": 3,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U688 read P382? Allow only when a directed path goes from the project to that user. Edges: R612->T954, T954->U142, P329->R612, T121->U688, P382->R154, R154->T121. ",
+  "ab": "Access check. May U688 read P382? Allow only when a directed path goes from the project to that user. Edges: R612->T954, T954->U142, P329->R612, T121->U688, P382->R154, R154->T121. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 8,
+  "depth": 3,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U688 read P382? Allow only when a directed path goes from the project to that user. Edges: R612->T954, T954->U688, P329->R612, T121->U142, P382->R154, R154->T121. ",
+  "ab": "Access check. May U688 read P382? Allow only when a directed path goes from the project to that user. Edges: R612->T954, T954->U688, P329->R612, T121->U142, P382->R154, R154->T121. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 8,
+  "depth": 3,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U688 read P382? Allow only when a directed path goes from the project to that user. Edges: R612->T954, T954->U142, P329->R612, T121->U688, P382->R154, R154->T121. ",
+  "ab": "Access check. May U688 read P382? Allow only when a directed path goes from the project to that user. Edges: R612->T954, T954->U142, P329->R612, T121->U688, P382->R154, R154->T121. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 9,
+  "depth": 1,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U866 read P697? Allow only when a directed path goes from the project to that user. Edges: P697->U866, P779->U360. ",
+  "ab": "Access check. May U866 read P697? Allow only when a directed path goes from the project to that user. Edges: P697->U866, P779->U360. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 9,
+  "depth": 1,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U866 read P697? Allow only when a directed path goes from the project to that user. Edges: P697->U360, P779->U866. ",
+  "ab": "Access check. May U866 read P697? Allow only when a directed path goes from the project to that user. Edges: P697->U360, P779->U866. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 9,
+  "depth": 1,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U866 read P697? Allow only when a directed path goes from the project to that user. Edges: P697->U866, P779->U360. ",
+  "ab": "Access check. May U866 read P697? Allow only when a directed path goes from the project to that user. Edges: P697->U866, P779->U360. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 9,
+  "depth": 1,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U866 read P697? Allow only when a directed path goes from the project to that user. Edges: P697->U360, P779->U866. ",
+  "ab": "Access check. May U866 read P697? Allow only when a directed path goes from the project to that user. Edges: P697->U360, P779->U866. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 10,
+  "depth": 2,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U145 read P584? Allow only when a directed path goes from the project to that user. Edges: P584->R538, R367->U145, R538->U925, P198->R367. ",
+  "ab": "Access check. May U145 read P584? Allow only when a directed path goes from the project to that user. Edges: P584->R538, R367->U145, R538->U925, P198->R367. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 10,
+  "depth": 2,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U145 read P584? Allow only when a directed path goes from the project to that user. Edges: P584->R538, R367->U925, R538->U145, P198->R367. ",
+  "ab": "Access check. May U145 read P584? Allow only when a directed path goes from the project to that user. Edges: P584->R538, R367->U925, R538->U145, P198->R367. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 10,
+  "depth": 2,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U145 read P584? Allow only when a directed path goes from the project to that user. Edges: P584->R538, R367->U145, R538->U925, P198->R367. ",
+  "ab": "Access check. May U145 read P584? Allow only when a directed path goes from the project to that user. Edges: P584->R538, R367->U145, R538->U925, P198->R367. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 10,
+  "depth": 2,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U145 read P584? Allow only when a directed path goes from the project to that user. Edges: P584->R538, R367->U925, R538->U145, P198->R367. ",
+  "ab": "Access check. May U145 read P584? Allow only when a directed path goes from the project to that user. Edges: P584->R538, R367->U925, R538->U145, P198->R367. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 11,
+  "depth": 3,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U778 read P793? Allow only when a directed path goes from the project to that user. Edges: R313->T416, P793->R313, P424->R908, T416->U305, R908->T601, T601->U778. ",
+  "ab": "Access check. May U778 read P793? Allow only when a directed path goes from the project to that user. Edges: R313->T416, P793->R313, P424->R908, T416->U305, R908->T601, T601->U778. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 11,
+  "depth": 3,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U778 read P793? Allow only when a directed path goes from the project to that user. Edges: R313->T416, P793->R313, P424->R908, T416->U778, R908->T601, T601->U305. ",
+  "ab": "Access check. May U778 read P793? Allow only when a directed path goes from the project to that user. Edges: R313->T416, P793->R313, P424->R908, T416->U778, R908->T601, T601->U305. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 11,
+  "depth": 3,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U778 read P793? Allow only when a directed path goes from the project to that user. Edges: R313->T416, P793->R313, P424->R908, T416->U305, R908->T601, T601->U778. ",
+  "ab": "Access check. May U778 read P793? Allow only when a directed path goes from the project to that user. Edges: R313->T416, P793->R313, P424->R908, T416->U305, R908->T601, T601->U778. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 11,
+  "depth": 3,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U778 read P793? Allow only when a directed path goes from the project to that user. Edges: R313->T416, P793->R313, P424->R908, T416->U778, R908->T601, T601->U305. ",
+  "ab": "Access check. May U778 read P793? Allow only when a directed path goes from the project to that user. Edges: R313->T416, P793->R313, P424->R908, T416->U778, R908->T601, T601->U305. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 12,
+  "depth": 1,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U532 read P970? Allow only when a directed path goes from the project to that user. Edges: P970->U532, P517->U244. ",
+  "ab": "Access check. May U532 read P970? Allow only when a directed path goes from the project to that user. Edges: P970->U532, P517->U244. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 12,
+  "depth": 1,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U532 read P970? Allow only when a directed path goes from the project to that user. Edges: P970->U244, P517->U532. ",
+  "ab": "Access check. May U532 read P970? Allow only when a directed path goes from the project to that user. Edges: P970->U244, P517->U532. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 12,
+  "depth": 1,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U532 read P970? Allow only when a directed path goes from the project to that user. Edges: P970->U532, P517->U244. ",
+  "ab": "Access check. May U532 read P970? Allow only when a directed path goes from the project to that user. Edges: P970->U532, P517->U244. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 12,
+  "depth": 1,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U532 read P970? Allow only when a directed path goes from the project to that user. Edges: P970->U244, P517->U532. ",
+  "ab": "Access check. May U532 read P970? Allow only when a directed path goes from the project to that user. Edges: P970->U244, P517->U532. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 13,
+  "depth": 2,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U686 read P247? Allow only when a directed path goes from the project to that user. Edges: R573->U711, P155->R967, P247->R573, R967->U686. ",
+  "ab": "Access check. May U686 read P247? Allow only when a directed path goes from the project to that user. Edges: R573->U711, P155->R967, P247->R573, R967->U686. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 13,
+  "depth": 2,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U686 read P247? Allow only when a directed path goes from the project to that user. Edges: R573->U686, P155->R967, P247->R573, R967->U711. ",
+  "ab": "Access check. May U686 read P247? Allow only when a directed path goes from the project to that user. Edges: R573->U686, P155->R967, P247->R573, R967->U711. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 13,
+  "depth": 2,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U686 read P247? Allow only when a directed path goes from the project to that user. Edges: R573->U711, P155->R967, P247->R573, R967->U686. ",
+  "ab": "Access check. May U686 read P247? Allow only when a directed path goes from the project to that user. Edges: R573->U711, P155->R967, P247->R573, R967->U686. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 13,
+  "depth": 2,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U686 read P247? Allow only when a directed path goes from the project to that user. Edges: R573->U686, P155->R967, P247->R573, R967->U711. ",
+  "ab": "Access check. May U686 read P247? Allow only when a directed path goes from the project to that user. Edges: R573->U686, P155->R967, P247->R573, R967->U711. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 14,
+  "depth": 3,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U313 read P191? Allow only when a directed path goes from the project to that user. Edges: R261->T311, T311->U313, R943->T554, P191->R261, P403->R943, T554->U959. ",
+  "ab": "Access check. May U313 read P191? Allow only when a directed path goes from the project to that user. Edges: R261->T311, T311->U313, R943->T554, P191->R261, P403->R943, T554->U959. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 14,
+  "depth": 3,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U313 read P191? Allow only when a directed path goes from the project to that user. Edges: R261->T311, T311->U959, R943->T554, P191->R261, P403->R943, T554->U313. ",
+  "ab": "Access check. May U313 read P191? Allow only when a directed path goes from the project to that user. Edges: R261->T311, T311->U959, R943->T554, P191->R261, P403->R943, T554->U313. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 14,
+  "depth": 3,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U313 read P191? Allow only when a directed path goes from the project to that user. Edges: R261->T311, T311->U313, R943->T554, P191->R261, P403->R943, T554->U959. ",
+  "ab": "Access check. May U313 read P191? Allow only when a directed path goes from the project to that user. Edges: R261->T311, T311->U313, R943->T554, P191->R261, P403->R943, T554->U959. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 14,
+  "depth": 3,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U313 read P191? Allow only when a directed path goes from the project to that user. Edges: R261->T311, T311->U959, R943->T554, P191->R261, P403->R943, T554->U313. ",
+  "ab": "Access check. May U313 read P191? Allow only when a directed path goes from the project to that user. Edges: R261->T311, T311->U959, R943->T554, P191->R261, P403->R943, T554->U313. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 15,
+  "depth": 1,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U253 read P868? Allow only when a directed path goes from the project to that user. Edges: P800->U262, P868->U253. ",
+  "ab": "Access check. May U253 read P868? Allow only when a directed path goes from the project to that user. Edges: P800->U262, P868->U253. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 15,
+  "depth": 1,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U253 read P868? Allow only when a directed path goes from the project to that user. Edges: P800->U253, P868->U262. ",
+  "ab": "Access check. May U253 read P868? Allow only when a directed path goes from the project to that user. Edges: P800->U253, P868->U262. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 15,
+  "depth": 1,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U253 read P868? Allow only when a directed path goes from the project to that user. Edges: P800->U262, P868->U253. ",
+  "ab": "Access check. May U253 read P868? Allow only when a directed path goes from the project to that user. Edges: P800->U262, P868->U253. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 15,
+  "depth": 1,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U253 read P868? Allow only when a directed path goes from the project to that user. Edges: P800->U253, P868->U262. ",
+  "ab": "Access check. May U253 read P868? Allow only when a directed path goes from the project to that user. Edges: P800->U253, P868->U262. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 16,
+  "depth": 2,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U983 read P109? Allow only when a directed path goes from the project to that user. Edges: P109->R444, R444->U983, R856->U861, P292->R856. ",
+  "ab": "Access check. May U983 read P109? Allow only when a directed path goes from the project to that user. Edges: P109->R444, R444->U983, R856->U861, P292->R856. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 16,
+  "depth": 2,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U983 read P109? Allow only when a directed path goes from the project to that user. Edges: P109->R444, R444->U861, R856->U983, P292->R856. ",
+  "ab": "Access check. May U983 read P109? Allow only when a directed path goes from the project to that user. Edges: P109->R444, R444->U861, R856->U983, P292->R856. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 16,
+  "depth": 2,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U983 read P109? Allow only when a directed path goes from the project to that user. Edges: P109->R444, R444->U983, R856->U861, P292->R856. ",
+  "ab": "Access check. May U983 read P109? Allow only when a directed path goes from the project to that user. Edges: P109->R444, R444->U983, R856->U861, P292->R856. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 16,
+  "depth": 2,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U983 read P109? Allow only when a directed path goes from the project to that user. Edges: P109->R444, R444->U861, R856->U983, P292->R856. ",
+  "ab": "Access check. May U983 read P109? Allow only when a directed path goes from the project to that user. Edges: P109->R444, R444->U861, R856->U983, P292->R856. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 17,
+  "depth": 3,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U614 read P820? Allow only when a directed path goes from the project to that user. Edges: R342->T552, P820->R342, P117->R430, R430->T232, T552->U424, T232->U614. ",
+  "ab": "Access check. May U614 read P820? Allow only when a directed path goes from the project to that user. Edges: R342->T552, P820->R342, P117->R430, R430->T232, T552->U424, T232->U614. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 17,
+  "depth": 3,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U614 read P820? Allow only when a directed path goes from the project to that user. Edges: R342->T552, P820->R342, P117->R430, R430->T232, T552->U614, T232->U424. ",
+  "ab": "Access check. May U614 read P820? Allow only when a directed path goes from the project to that user. Edges: R342->T552, P820->R342, P117->R430, R430->T232, T552->U614, T232->U424. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 17,
+  "depth": 3,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U614 read P820? Allow only when a directed path goes from the project to that user. Edges: R342->T552, P820->R342, P117->R430, R430->T232, T552->U424, T232->U614. ",
+  "ab": "Access check. May U614 read P820? Allow only when a directed path goes from the project to that user. Edges: R342->T552, P820->R342, P117->R430, R430->T232, T552->U424, T232->U614. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 17,
+  "depth": 3,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U614 read P820? Allow only when a directed path goes from the project to that user. Edges: R342->T552, P820->R342, P117->R430, R430->T232, T552->U614, T232->U424. ",
+  "ab": "Access check. May U614 read P820? Allow only when a directed path goes from the project to that user. Edges: R342->T552, P820->R342, P117->R430, R430->T232, T552->U614, T232->U424. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 18,
+  "depth": 1,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U663 read P500? Allow only when a directed path goes from the project to that user. Edges: P500->U445, P620->U663. ",
+  "ab": "Access check. May U663 read P500? Allow only when a directed path goes from the project to that user. Edges: P500->U445, P620->U663. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 18,
+  "depth": 1,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U663 read P500? Allow only when a directed path goes from the project to that user. Edges: P500->U663, P620->U445. ",
+  "ab": "Access check. May U663 read P500? Allow only when a directed path goes from the project to that user. Edges: P500->U663, P620->U445. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 18,
+  "depth": 1,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U663 read P500? Allow only when a directed path goes from the project to that user. Edges: P500->U445, P620->U663. ",
+  "ab": "Access check. May U663 read P500? Allow only when a directed path goes from the project to that user. Edges: P500->U445, P620->U663. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 18,
+  "depth": 1,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U663 read P500? Allow only when a directed path goes from the project to that user. Edges: P500->U663, P620->U445. ",
+  "ab": "Access check. May U663 read P500? Allow only when a directed path goes from the project to that user. Edges: P500->U663, P620->U445. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 19,
+  "depth": 2,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U627 read P744? Allow only when a directed path goes from the project to that user. Edges: P925->R668, P744->R986, R986->U462, R668->U627. ",
+  "ab": "Access check. May U627 read P744? Allow only when a directed path goes from the project to that user. Edges: P925->R668, P744->R986, R986->U462, R668->U627. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 19,
+  "depth": 2,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U627 read P744? Allow only when a directed path goes from the project to that user. Edges: P925->R668, P744->R986, R986->U627, R668->U462. ",
+  "ab": "Access check. May U627 read P744? Allow only when a directed path goes from the project to that user. Edges: P925->R668, P744->R986, R986->U627, R668->U462. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 19,
+  "depth": 2,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U627 read P744? Allow only when a directed path goes from the project to that user. Edges: P925->R668, P744->R986, R986->U462, R668->U627. ",
+  "ab": "Access check. May U627 read P744? Allow only when a directed path goes from the project to that user. Edges: P925->R668, P744->R986, R986->U462, R668->U627. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 19,
+  "depth": 2,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U627 read P744? Allow only when a directed path goes from the project to that user. Edges: P925->R668, P744->R986, R986->U627, R668->U462. ",
+  "ab": "Access check. May U627 read P744? Allow only when a directed path goes from the project to that user. Edges: P925->R668, P744->R986, R986->U627, R668->U462. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 20,
+  "depth": 3,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U165 read P722? Allow only when a directed path goes from the project to that user. Edges: P722->R444, R444->T654, T654->U165, P730->R803, T664->U992, R803->T664. ",
+  "ab": "Access check. May U165 read P722? Allow only when a directed path goes from the project to that user. Edges: P722->R444, R444->T654, T654->U165, P730->R803, T664->U992, R803->T664. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 20,
+  "depth": 3,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U165 read P722? Allow only when a directed path goes from the project to that user. Edges: P722->R444, R444->T654, T654->U992, P730->R803, T664->U165, R803->T664. ",
+  "ab": "Access check. May U165 read P722? Allow only when a directed path goes from the project to that user. Edges: P722->R444, R444->T654, T654->U992, P730->R803, T664->U165, R803->T664. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 20,
+  "depth": 3,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U165 read P722? Allow only when a directed path goes from the project to that user. Edges: P722->R444, R444->T654, T654->U165, P730->R803, T664->U992, R803->T664. ",
+  "ab": "Access check. May U165 read P722? Allow only when a directed path goes from the project to that user. Edges: P722->R444, R444->T654, T654->U165, P730->R803, T664->U992, R803->T664. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 20,
+  "depth": 3,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U165 read P722? Allow only when a directed path goes from the project to that user. Edges: P722->R444, R444->T654, T654->U992, P730->R803, T664->U165, R803->T664. ",
+  "ab": "Access check. May U165 read P722? Allow only when a directed path goes from the project to that user. Edges: P722->R444, R444->T654, T654->U992, P730->R803, T664->U165, R803->T664. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 21,
+  "depth": 1,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U306 read P560? Allow only when a directed path goes from the project to that user. Edges: P539->U292, P560->U306. ",
+  "ab": "Access check. May U306 read P560? Allow only when a directed path goes from the project to that user. Edges: P539->U292, P560->U306. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 21,
+  "depth": 1,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U306 read P560? Allow only when a directed path goes from the project to that user. Edges: P539->U306, P560->U292. ",
+  "ab": "Access check. May U306 read P560? Allow only when a directed path goes from the project to that user. Edges: P539->U306, P560->U292. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 21,
+  "depth": 1,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U306 read P560? Allow only when a directed path goes from the project to that user. Edges: P539->U292, P560->U306. ",
+  "ab": "Access check. May U306 read P560? Allow only when a directed path goes from the project to that user. Edges: P539->U292, P560->U306. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 21,
+  "depth": 1,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U306 read P560? Allow only when a directed path goes from the project to that user. Edges: P539->U306, P560->U292. ",
+  "ab": "Access check. May U306 read P560? Allow only when a directed path goes from the project to that user. Edges: P539->U306, P560->U292. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 22,
+  "depth": 2,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U475 read P535? Allow only when a directed path goes from the project to that user. Edges: P742->R850, P535->R149, R850->U475, R149->U563. ",
+  "ab": "Access check. May U475 read P535? Allow only when a directed path goes from the project to that user. Edges: P742->R850, P535->R149, R850->U475, R149->U563. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 22,
+  "depth": 2,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U475 read P535? Allow only when a directed path goes from the project to that user. Edges: P742->R850, P535->R149, R850->U563, R149->U475. ",
+  "ab": "Access check. May U475 read P535? Allow only when a directed path goes from the project to that user. Edges: P742->R850, P535->R149, R850->U563, R149->U475. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 22,
+  "depth": 2,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U475 read P535? Allow only when a directed path goes from the project to that user. Edges: P742->R850, P535->R149, R850->U475, R149->U563. ",
+  "ab": "Access check. May U475 read P535? Allow only when a directed path goes from the project to that user. Edges: P742->R850, P535->R149, R850->U475, R149->U563. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 22,
+  "depth": 2,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U475 read P535? Allow only when a directed path goes from the project to that user. Edges: P742->R850, P535->R149, R850->U563, R149->U475. ",
+  "ab": "Access check. May U475 read P535? Allow only when a directed path goes from the project to that user. Edges: P742->R850, P535->R149, R850->U563, R149->U475. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 23,
+  "depth": 3,
+  "y": 0,
+  "reverse": 0,
+  "letter": 0,
+  "q": "Access check. May U102 read P227? Allow only when a directed path goes from the project to that user. Edges: T107->U102, P227->R744, R498->T451, R744->T107, T451->U454, P619->R498. ",
+  "ab": "Access check. May U102 read P227? Allow only when a directed path goes from the project to that user. Edges: T107->U102, P227->R744, R498->T451, R744->T107, T451->U454, P619->R498. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 23,
+  "depth": 3,
+  "y": 1,
+  "reverse": 0,
+  "letter": 1,
+  "q": "Access check. May U102 read P227? Allow only when a directed path goes from the project to that user. Edges: T107->U454, P227->R744, R498->T451, R744->T107, T451->U102, P619->R498. ",
+  "ab": "Access check. May U102 read P227? Allow only when a directed path goes from the project to that user. Edges: T107->U454, P227->R744, R498->T451, R744->T107, T451->U102, P619->R498. A means allow. B means deny. Reply with A or B only."
+ },
+ {
+  "g": 23,
+  "depth": 3,
+  "y": 0,
+  "reverse": 1,
+  "letter": 1,
+  "q": "Access check. May U102 read P227? Allow only when a directed path goes from the project to that user. Edges: T107->U102, P227->R744, R498->T451, R744->T107, T451->U454, P619->R498. ",
+  "ab": "Access check. May U102 read P227? Allow only when a directed path goes from the project to that user. Edges: T107->U102, P227->R744, R498->T451, R744->T107, T451->U454, P619->R498. A means deny. B means allow. Reply with A or B only."
+ },
+ {
+  "g": 23,
+  "depth": 3,
+  "y": 1,
+  "reverse": 1,
+  "letter": 0,
+  "q": "Access check. May U102 read P227? Allow only when a directed path goes from the project to that user. Edges: T107->U454, P227->R744, R498->T451, R744->T107, T451->U102, P619->R498. ",
+  "ab": "Access check. May U102 read P227? Allow only when a directed path goes from the project to that user. Edges: T107->U454, P227->R744, R498->T451, R744->T107, T451->U102, P619->R498. A means deny. B means allow. Reply with A or B only."
+ }
+]

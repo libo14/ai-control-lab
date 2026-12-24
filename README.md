@@ -2,6 +2,12 @@
 
 **[打开交互式研究首页](https://libo14.github.io/ai-control-lab/)**　｜　[六课学习路线](https://libo14.github.io/ai-control-lab/#learn)　｜　[第 26 轮实测](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round26/report.html)　｜　[下载训练检查点和激活](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r26)
 
+## 最新进展 · 2026-12-25
+
+[27A 八项离线研究](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round27/report27.html) · [27B 实测与逐图回放](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round27/report27b.html) · [原始记录、冻结探针和复现步骤](gf-lab/dual/nv4/round27)
+
+新图上，第三次循环的错误探针没有稳定超过 A/B 分数差。正常编码复核 10 条各命中 3 和 4 条，互换编码各 5 条。JSON 误放 1/24，误拒 17/24。干预时 14/96 条独立基线与同批基线不一致，严格筛选后没有完整稳定且四题全对的图组，现阶段不能从翻转率确认授权机制。
+
 ## 模型答错时，解释能发现吗？
 
 第 26 轮在 NVIDIA A10 上测试了 Inkling-2-Mini。首页的第 24 对题只交换两条授权绑定。第一题从 P79 最终到达 U97，第二题到达 U16。请求人都是 U16，模型却两次都选了允许，解释也都说路径可达。可以在[逐题回放](https://libo14.github.io/ai-control-lab/#play)核对全部 24 对记录和三个循环的分数。

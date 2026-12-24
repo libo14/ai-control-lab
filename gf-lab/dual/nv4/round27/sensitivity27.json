@@ -1,0 +1,39 @@
+{
+  "depth": {
+    "1": {
+      "n": 32,
+      "changes": 4,
+      "activation_shift_median": 0.08943345523376177
+    },
+    "2": {
+      "n": 32,
+      "changes": 6,
+      "activation_shift_median": 0.11102984940576086
+    },
+    "3": {
+      "n": 32,
+      "changes": 4,
+      "activation_shift_median": 0.09819126275127485
+    }
+  },
+  "median_gap_changed": 0.41108036041259766,
+  "median_gap_unchanged": 2.5515966415405273,
+  "all_four_independent": 1,
+  "arms": {
+    "opposite_relation": {
+      "different_donor_choice": 28,
+      "followed_different": 27,
+      "flip_when_same": 0
+    },
+    "recode": {
+      "different_donor_choice": 64,
+      "followed_different": 51,
+      "flip_when_same": 4
+    },
+    "both": {
+      "different_donor_choice": 56,
+      "followed_different": 42,
+      "flip_when_same": 4
+    }
+  }
+}
