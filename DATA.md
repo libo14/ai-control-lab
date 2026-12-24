@@ -1,5 +1,7 @@
 # 数据、权重和代码地图
 
+新增[第 26 轮数据目录](gf-lab/dual/nv4/round26)。192 份合成关系题按图成对划分，训练 120、验证 24、测试 48。轻量包在仓库内，优化器和训练权重见 [Release](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r26)。以下目录为早期数据。
+
 [首页](README.md) · [复算课](GUIDE.md) · [文件大小与 SHA-256](results/files.json) · [v1 发布说明](ARTIFACTS.md)
 
 ## 按研究问题找材料

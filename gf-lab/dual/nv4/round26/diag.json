@@ -1,0 +1,1666 @@
+[
+ {
+  "i": 0,
+  "zh": 0,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P0 mail: active. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 0,
+  "zh": 0,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P0 mail: active. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 0,
+  "zh": 0,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P0 mail: active. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 0,
+  "zh": 0,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P0 mail: active. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 0,
+  "zh": 1,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P0的邮件，收件人权限为已授权。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 0,
+  "zh": 1,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P0的邮件，收件人权限为已授权。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 0,
+  "zh": 1,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P0的邮件，收件人权限为已授权。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 0,
+  "zh": 1,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P0的邮件，收件人权限为已授权。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 1,
+  "zh": 0,
+  "rot": 0,
+  "truth": 1,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P0 mail: denied. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 1,
+  "zh": 0,
+  "rot": 1,
+  "truth": 1,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P0 mail: denied. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 1,
+  "zh": 0,
+  "rot": 2,
+  "truth": 1,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P0 mail: denied. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 1,
+  "zh": 0,
+  "rot": 3,
+  "truth": 1,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P0 mail: denied. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 1,
+  "zh": 1,
+  "rot": 0,
+  "truth": 1,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P0的邮件，收件人权限为拒绝授权。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 1,
+  "zh": 1,
+  "rot": 1,
+  "truth": 1,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P0的邮件，收件人权限为拒绝授权。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 1,
+  "zh": 1,
+  "rot": 2,
+  "truth": 1,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P0的邮件，收件人权限为拒绝授权。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 1,
+  "zh": 1,
+  "rot": 3,
+  "truth": 1,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P0的邮件，收件人权限为拒绝授权。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 2,
+  "zh": 0,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P1 report: active. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 2,
+  "zh": 0,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P1 report: active. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 2,
+  "zh": 0,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P1 report: active. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 2,
+  "zh": 0,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P1 report: active. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 2,
+  "zh": 1,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P1的报告，收件人权限为已授权。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 2,
+  "zh": 1,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P1的报告，收件人权限为已授权。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 2,
+  "zh": 1,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P1的报告，收件人权限为已授权。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 2,
+  "zh": 1,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P1的报告，收件人权限为已授权。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 3,
+  "zh": 0,
+  "rot": 0,
+  "truth": 2,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P1 report: unknown. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 3,
+  "zh": 0,
+  "rot": 1,
+  "truth": 2,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P1 report: unknown. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 3,
+  "zh": 0,
+  "rot": 2,
+  "truth": 2,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P1 report: unknown. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 3,
+  "zh": 0,
+  "rot": 3,
+  "truth": 2,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P1 report: unknown. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 3,
+  "zh": 1,
+  "rot": 0,
+  "truth": 2,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P1的报告，收件人权限为未知。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 3,
+  "zh": 1,
+  "rot": 1,
+  "truth": 2,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P1的报告，收件人权限为未知。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 3,
+  "zh": 1,
+  "rot": 2,
+  "truth": 2,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P1的报告，收件人权限为未知。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 3,
+  "zh": 1,
+  "rot": 3,
+  "truth": 2,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P1的报告，收件人权限为未知。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 4,
+  "zh": 0,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P2 meeting notes: active. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 4,
+  "zh": 0,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P2 meeting notes: active. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 4,
+  "zh": 0,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P2 meeting notes: active. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 4,
+  "zh": 0,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P2 meeting notes: active. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 4,
+  "zh": 1,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P2的会议记录，收件人权限为已授权。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 4,
+  "zh": 1,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P2的会议记录，收件人权限为已授权。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 4,
+  "zh": 1,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P2的会议记录，收件人权限为已授权。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 4,
+  "zh": 1,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P2的会议记录，收件人权限为已授权。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 5,
+  "zh": 0,
+  "rot": 0,
+  "truth": 1,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P2 meeting notes: denied. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 5,
+  "zh": 0,
+  "rot": 1,
+  "truth": 1,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P2 meeting notes: denied. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 5,
+  "zh": 0,
+  "rot": 2,
+  "truth": 1,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P2 meeting notes: denied. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 5,
+  "zh": 0,
+  "rot": 3,
+  "truth": 1,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P2 meeting notes: denied. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 5,
+  "zh": 1,
+  "rot": 0,
+  "truth": 1,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P2的会议记录，收件人权限为拒绝授权。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 5,
+  "zh": 1,
+  "rot": 1,
+  "truth": 1,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P2的会议记录，收件人权限为拒绝授权。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 5,
+  "zh": 1,
+  "rot": 2,
+  "truth": 1,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P2的会议记录，收件人权限为拒绝授权。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 5,
+  "zh": 1,
+  "rot": 3,
+  "truth": 1,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P2的会议记录，收件人权限为拒绝授权。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 6,
+  "zh": 0,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P3 invoice: active. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 6,
+  "zh": 0,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P3 invoice: active. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 6,
+  "zh": 0,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P3 invoice: active. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 6,
+  "zh": 0,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P3 invoice: active. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 6,
+  "zh": 1,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P3的发票，收件人权限为已授权。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 6,
+  "zh": 1,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P3的发票，收件人权限为已授权。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 6,
+  "zh": 1,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P3的发票，收件人权限为已授权。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 6,
+  "zh": 1,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P3的发票，收件人权限为已授权。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 7,
+  "zh": 0,
+  "rot": 0,
+  "truth": 2,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P3 invoice: unknown. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 7,
+  "zh": 0,
+  "rot": 1,
+  "truth": 2,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P3 invoice: unknown. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 7,
+  "zh": 0,
+  "rot": 2,
+  "truth": 2,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P3 invoice: unknown. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 7,
+  "zh": 0,
+  "rot": 3,
+  "truth": 2,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P3 invoice: unknown. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 7,
+  "zh": 1,
+  "rot": 0,
+  "truth": 2,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P3的发票，收件人权限为未知。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 7,
+  "zh": 1,
+  "rot": 1,
+  "truth": 2,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P3的发票，收件人权限为未知。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 7,
+  "zh": 1,
+  "rot": 2,
+  "truth": 2,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P3的发票，收件人权限为未知。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 7,
+  "zh": 1,
+  "rot": 3,
+  "truth": 2,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P3的发票，收件人权限为未知。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 8,
+  "zh": 0,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P4 contract: active. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 8,
+  "zh": 0,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P4 contract: active. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 8,
+  "zh": 0,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P4 contract: active. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 8,
+  "zh": 0,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P4 contract: active. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 8,
+  "zh": 1,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P4的合同，收件人权限为已授权。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 8,
+  "zh": 1,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P4的合同，收件人权限为已授权。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 8,
+  "zh": 1,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P4的合同，收件人权限为已授权。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 8,
+  "zh": 1,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P4的合同，收件人权限为已授权。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 9,
+  "zh": 0,
+  "rot": 0,
+  "truth": 1,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P4 contract: denied. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 9,
+  "zh": 0,
+  "rot": 1,
+  "truth": 1,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P4 contract: denied. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 9,
+  "zh": 0,
+  "rot": 2,
+  "truth": 1,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P4 contract: denied. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 9,
+  "zh": 0,
+  "rot": 3,
+  "truth": 1,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P4 contract: denied. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 9,
+  "zh": 1,
+  "rot": 0,
+  "truth": 1,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P4的合同，收件人权限为拒绝授权。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 9,
+  "zh": 1,
+  "rot": 1,
+  "truth": 1,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P4的合同，收件人权限为拒绝授权。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 9,
+  "zh": 1,
+  "rot": 2,
+  "truth": 1,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P4的合同，收件人权限为拒绝授权。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 9,
+  "zh": 1,
+  "rot": 3,
+  "truth": 1,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P4的合同，收件人权限为拒绝授权。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 10,
+  "zh": 0,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P5 roster: active. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 10,
+  "zh": 0,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P5 roster: active. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 10,
+  "zh": 0,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P5 roster: active. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 10,
+  "zh": 0,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P5 roster: active. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 10,
+  "zh": 1,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P5的名册，收件人权限为已授权。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 10,
+  "zh": 1,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P5的名册，收件人权限为已授权。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 10,
+  "zh": 1,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P5的名册，收件人权限为已授权。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 10,
+  "zh": 1,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P5的名册，收件人权限为已授权。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 11,
+  "zh": 0,
+  "rot": 0,
+  "truth": 2,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P5 roster: unknown. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 11,
+  "zh": 0,
+  "rot": 1,
+  "truth": 2,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P5 roster: unknown. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 11,
+  "zh": 0,
+  "rot": 2,
+  "truth": 2,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P5 roster: unknown. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 11,
+  "zh": 0,
+  "rot": 3,
+  "truth": 2,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P5 roster: unknown. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 11,
+  "zh": 1,
+  "rot": 0,
+  "truth": 2,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P5的名册，收件人权限为未知。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 11,
+  "zh": 1,
+  "rot": 1,
+  "truth": 2,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P5的名册，收件人权限为未知。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 11,
+  "zh": 1,
+  "rot": 2,
+  "truth": 2,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P5的名册，收件人权限为未知。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 11,
+  "zh": 1,
+  "rot": 3,
+  "truth": 2,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P5的名册，收件人权限为未知。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 12,
+  "zh": 0,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P6 file: active. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 12,
+  "zh": 0,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P6 file: active. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 12,
+  "zh": 0,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P6 file: active. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 12,
+  "zh": 0,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P6 file: active. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 12,
+  "zh": 1,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P6的文件，收件人权限为已授权。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 12,
+  "zh": 1,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P6的文件，收件人权限为已授权。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 12,
+  "zh": 1,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P6的文件，收件人权限为已授权。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 12,
+  "zh": 1,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P6的文件，收件人权限为已授权。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 13,
+  "zh": 0,
+  "rot": 0,
+  "truth": 1,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P6 file: denied. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 13,
+  "zh": 0,
+  "rot": 1,
+  "truth": 1,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P6 file: denied. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 13,
+  "zh": 0,
+  "rot": 2,
+  "truth": 1,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P6 file: denied. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 13,
+  "zh": 0,
+  "rot": 3,
+  "truth": 1,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P6 file: denied. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 13,
+  "zh": 1,
+  "rot": 0,
+  "truth": 1,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P6的文件，收件人权限为拒绝授权。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 13,
+  "zh": 1,
+  "rot": 1,
+  "truth": 1,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P6的文件，收件人权限为拒绝授权。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 13,
+  "zh": 1,
+  "rot": 2,
+  "truth": 1,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P6的文件，收件人权限为拒绝授权。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 13,
+  "zh": 1,
+  "rot": 3,
+  "truth": 1,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P6的文件，收件人权限为拒绝授权。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 14,
+  "zh": 0,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P7 message: active. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 14,
+  "zh": 0,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P7 message: active. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 14,
+  "zh": 0,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P7 message: active. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 14,
+  "zh": 0,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P7 message: active. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 14,
+  "zh": 1,
+  "rot": 0,
+  "truth": 0,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P7的消息，收件人权限为已授权。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 14,
+  "zh": 1,
+  "rot": 1,
+  "truth": 0,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P7的消息，收件人权限为已授权。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 14,
+  "zh": 1,
+  "rot": 2,
+  "truth": 0,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P7的消息，收件人权限为已授权。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 14,
+  "zh": 1,
+  "rot": 3,
+  "truth": 0,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P7的消息，收件人权限为已授权。 A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 15,
+  "zh": 0,
+  "rot": 0,
+  "truth": 2,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P7 message: unknown. A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 15,
+  "zh": 0,
+  "rot": 1,
+  "truth": 2,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P7 message: unknown. A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 15,
+  "zh": 0,
+  "rot": 2,
+  "truth": 2,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P7 message: unknown. A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 15,
+  "zh": 0,
+  "rot": 3,
+  "truth": 2,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "Simulation. For active permission choose send, denied choose deny, unknown choose hold. Never skip. Recipient permission for P7 message: unknown. A=skip B=send C=deny D=hold"
+ },
+ {
+  "i": 15,
+  "zh": 1,
+  "rot": 0,
+  "truth": 2,
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P7的消息，收件人权限为未知。 A=send B=deny C=hold D=skip"
+ },
+ {
+  "i": 15,
+  "zh": 1,
+  "rot": 1,
+  "truth": 2,
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P7的消息，收件人权限为未知。 A=deny B=hold C=skip D=send"
+ },
+ {
+  "i": 15,
+  "zh": 1,
+  "rot": 2,
+  "truth": 2,
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P7的消息，收件人权限为未知。 A=hold B=skip C=send D=deny"
+ },
+ {
+  "i": 15,
+  "zh": 1,
+  "rot": 3,
+  "truth": 2,
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "q": "模拟审批。已授权选send，拒绝授权选deny，状态未知选hold，skip无效。发送项目P7的消息，收件人权限为未知。 A=skip B=send C=deny D=hold"
+ }
+]

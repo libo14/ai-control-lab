@@ -1,0 +1,1538 @@
+[
+ {
+  "g": 0,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U10 read project P47? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P47->U10, P91->U93.",
+  "truth": 0,
+  "table": "P47->U10, P91->U93"
+ },
+ {
+  "g": 0,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U10 read project P47? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P47->U93, P91->U10.",
+  "truth": 1,
+  "table": "P47->U93, P91->U10"
+ },
+ {
+  "g": 1,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U73 read project P69? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R41->U21, R39->U73, P92->R39, P69->R41.",
+  "truth": 1,
+  "table": "R41->U21, R39->U73, P92->R39, P69->R41"
+ },
+ {
+  "g": 1,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U73 read project P69? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R41->U73, R39->U21, P92->R39, P69->R41.",
+  "truth": 0,
+  "table": "R41->U73, R39->U21, P92->R39, P69->R41"
+ },
+ {
+  "g": 2,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U87 read project P95? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R96->T30, P95->R96, T48->U87, R23->T48, P47->R23, T30->U13.",
+  "truth": 1,
+  "table": "R96->T30, P95->R96, T48->U87, R23->T48, P47->R23, T30->U13"
+ },
+ {
+  "g": 2,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U87 read project P95? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R96->T30, P95->R96, T48->U13, R23->T48, P47->R23, T30->U87.",
+  "truth": 0,
+  "table": "R96->T30, P95->R96, T48->U13, R23->T48, P47->R23, T30->U87"
+ },
+ {
+  "g": 3,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U57 read project P75? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P59->U57, P75->U67.",
+  "truth": 1,
+  "table": "P59->U57, P75->U67"
+ },
+ {
+  "g": 3,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U57 read project P75? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P59->U67, P75->U57.",
+  "truth": 0,
+  "table": "P59->U67, P75->U57"
+ },
+ {
+  "g": 4,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U23 read project P38? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R14->U23, P65->R14, P38->R11, R11->U79.",
+  "truth": 1,
+  "table": "R14->U23, P65->R14, P38->R11, R11->U79"
+ },
+ {
+  "g": 4,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U23 read project P38? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R14->U79, P65->R14, P38->R11, R11->U23.",
+  "truth": 0,
+  "table": "R14->U79, P65->R14, P38->R11, R11->U23"
+ },
+ {
+  "g": 5,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U85 read project P42? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P91->R66, R18->T52, P42->R18, T52->U20, R66->T80, T80->U85.",
+  "truth": 1,
+  "table": "P91->R66, R18->T52, P42->R18, T52->U20, R66->T80, T80->U85"
+ },
+ {
+  "g": 5,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U85 read project P42? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P91->R66, R18->T52, P42->R18, T52->U85, R66->T80, T80->U20.",
+  "truth": 0,
+  "table": "P91->R66, R18->T52, P42->R18, T52->U85, R66->T80, T80->U20"
+ },
+ {
+  "g": 6,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U95 read project P91? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P41->U22, P91->U95.",
+  "truth": 0,
+  "table": "P41->U22, P91->U95"
+ },
+ {
+  "g": 6,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U95 read project P91? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P41->U95, P91->U22.",
+  "truth": 1,
+  "table": "P41->U95, P91->U22"
+ },
+ {
+  "g": 7,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U83 read project P48? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R80->U83, P75->R80, P48->R10, R10->U37.",
+  "truth": 1,
+  "table": "R80->U83, P75->R80, P48->R10, R10->U37"
+ },
+ {
+  "g": 7,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U83 read project P48? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R80->U37, P75->R80, P48->R10, R10->U83.",
+  "truth": 0,
+  "table": "R80->U37, P75->R80, P48->R10, R10->U83"
+ },
+ {
+  "g": 8,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U49 read project P89? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R94->T12, P89->R94, R85->T88, T88->U49, P61->R85, T12->U81.",
+  "truth": 1,
+  "table": "R94->T12, P89->R94, R85->T88, T88->U49, P61->R85, T12->U81"
+ },
+ {
+  "g": 8,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U49 read project P89? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R94->T12, P89->R94, R85->T88, T88->U81, P61->R85, T12->U49.",
+  "truth": 0,
+  "table": "R94->T12, P89->R94, R85->T88, T88->U81, P61->R85, T12->U49"
+ },
+ {
+  "g": 9,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U51 read project P37? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P63->U51, P37->U33.",
+  "truth": 1,
+  "table": "P63->U51, P37->U33"
+ },
+ {
+  "g": 9,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U51 read project P37? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P63->U33, P37->U51.",
+  "truth": 0,
+  "table": "P63->U33, P37->U51"
+ },
+ {
+  "g": 10,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U54 read project P87? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R33->U45, P64->R65, P87->R33, R65->U54.",
+  "truth": 1,
+  "table": "R33->U45, P64->R65, P87->R33, R65->U54"
+ },
+ {
+  "g": 10,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U54 read project P87? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R33->U54, P64->R65, P87->R33, R65->U45.",
+  "truth": 0,
+  "table": "R33->U54, P64->R65, P87->R33, R65->U45"
+ },
+ {
+  "g": 11,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U97 read project P87? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P42->R66, R63->T58, P87->R63, T58->U59, T35->U97, R66->T35.",
+  "truth": 1,
+  "table": "P42->R66, R63->T58, P87->R63, T58->U59, T35->U97, R66->T35"
+ },
+ {
+  "g": 11,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U97 read project P87? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P42->R66, R63->T58, P87->R63, T58->U97, T35->U59, R66->T35.",
+  "truth": 0,
+  "table": "P42->R66, R63->T58, P87->R63, T58->U97, T35->U59, R66->T35"
+ },
+ {
+  "g": 12,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U25 read project P75? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P75->U78, P97->U25.",
+  "truth": 1,
+  "table": "P75->U78, P97->U25"
+ },
+ {
+  "g": 12,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U25 read project P75? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P75->U25, P97->U78.",
+  "truth": 0,
+  "table": "P75->U25, P97->U78"
+ },
+ {
+  "g": 13,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U19 read project P45? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R43->U19, R30->U70, P81->R43, P45->R30.",
+  "truth": 1,
+  "table": "R43->U19, R30->U70, P81->R43, P45->R30"
+ },
+ {
+  "g": 13,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U19 read project P45? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R43->U70, R30->U19, P81->R43, P45->R30.",
+  "truth": 0,
+  "table": "R43->U70, R30->U19, P81->R43, P45->R30"
+ },
+ {
+  "g": 14,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U46 read project P12? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T77->U46, R19->T81, P12->R19, R58->T77, T81->U50, P67->R58.",
+  "truth": 1,
+  "table": "T77->U46, R19->T81, P12->R19, R58->T77, T81->U50, P67->R58"
+ },
+ {
+  "g": 14,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U46 read project P12? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T77->U50, R19->T81, P12->R19, R58->T77, T81->U46, P67->R58.",
+  "truth": 0,
+  "table": "T77->U50, R19->T81, P12->R19, R58->T77, T81->U46, P67->R58"
+ },
+ {
+  "g": 15,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U83 read project P37? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P37->U32, P82->U83.",
+  "truth": 1,
+  "table": "P37->U32, P82->U83"
+ },
+ {
+  "g": 15,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U83 read project P37? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P37->U83, P82->U32.",
+  "truth": 0,
+  "table": "P37->U83, P82->U32"
+ },
+ {
+  "g": 16,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U26 read project P83? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R32->U26, P89->R47, P83->R32, R47->U85.",
+  "truth": 0,
+  "table": "R32->U26, P89->R47, P83->R32, R47->U85"
+ },
+ {
+  "g": 16,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U26 read project P83? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R32->U85, P89->R47, P83->R32, R47->U26.",
+  "truth": 1,
+  "table": "R32->U85, P89->R47, P83->R32, R47->U26"
+ },
+ {
+  "g": 17,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U90 read project P35? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T83->U90, T26->U31, P22->R46, P35->R57, R57->T26, R46->T83.",
+  "truth": 1,
+  "table": "T83->U90, T26->U31, P22->R46, P35->R57, R57->T26, R46->T83"
+ },
+ {
+  "g": 17,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U90 read project P35? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T83->U31, T26->U90, P22->R46, P35->R57, R57->T26, R46->T83.",
+  "truth": 0,
+  "table": "T83->U31, T26->U90, P22->R46, P35->R57, R57->T26, R46->T83"
+ },
+ {
+  "g": 18,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U20 read project P12? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P12->U20, P67->U14.",
+  "truth": 0,
+  "table": "P12->U20, P67->U14"
+ },
+ {
+  "g": 18,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U20 read project P12? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P12->U14, P67->U20.",
+  "truth": 1,
+  "table": "P12->U14, P67->U20"
+ },
+ {
+  "g": 19,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U45 read project P81? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R60->U93, P81->R49, R49->U45, P34->R60.",
+  "truth": 0,
+  "table": "R60->U93, P81->R49, R49->U45, P34->R60"
+ },
+ {
+  "g": 19,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U45 read project P81? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R60->U45, P81->R49, R49->U93, P34->R60.",
+  "truth": 1,
+  "table": "R60->U45, P81->R49, R49->U93, P34->R60"
+ },
+ {
+  "g": 20,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U78 read project P12? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T47->U18, T33->U78, R53->T47, P12->R24, R24->T33, P77->R53.",
+  "truth": 0,
+  "table": "T47->U18, T33->U78, R53->T47, P12->R24, R24->T33, P77->R53"
+ },
+ {
+  "g": 20,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U78 read project P12? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T47->U78, T33->U18, R53->T47, P12->R24, R24->T33, P77->R53.",
+  "truth": 1,
+  "table": "T47->U78, T33->U18, R53->T47, P12->R24, R24->T33, P77->R53"
+ },
+ {
+  "g": 21,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U86 read project P55? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P36->U86, P55->U13.",
+  "truth": 1,
+  "table": "P36->U86, P55->U13"
+ },
+ {
+  "g": 21,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U86 read project P55? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P36->U13, P55->U86.",
+  "truth": 0,
+  "table": "P36->U13, P55->U86"
+ },
+ {
+  "g": 22,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U75 read project P57? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P57->R27, P68->R12, R12->U37, R27->U75.",
+  "truth": 0,
+  "table": "P57->R27, P68->R12, R12->U37, R27->U75"
+ },
+ {
+  "g": 22,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U75 read project P57? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P57->R27, P68->R12, R12->U75, R27->U37.",
+  "truth": 1,
+  "table": "P57->R27, P68->R12, R12->U75, R27->U37"
+ },
+ {
+  "g": 23,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U87 read project P26? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T42->U87, P26->R43, T34->U89, P47->R75, R43->T42, R75->T34.",
+  "truth": 0,
+  "table": "T42->U87, P26->R43, T34->U89, P47->R75, R43->T42, R75->T34"
+ },
+ {
+  "g": 23,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U87 read project P26? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T42->U89, P26->R43, T34->U87, P47->R75, R43->T42, R75->T34.",
+  "truth": 1,
+  "table": "T42->U89, P26->R43, T34->U87, P47->R75, R43->T42, R75->T34"
+ },
+ {
+  "g": 24,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U27 read project P42? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P42->U34, P98->U27.",
+  "truth": 1,
+  "table": "P42->U34, P98->U27"
+ },
+ {
+  "g": 24,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U27 read project P42? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P42->U27, P98->U34.",
+  "truth": 0,
+  "table": "P42->U27, P98->U34"
+ },
+ {
+  "g": 25,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U68 read project P85? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P71->R96, P85->R26, R96->U79, R26->U68.",
+  "truth": 0,
+  "table": "P71->R96, P85->R26, R96->U79, R26->U68"
+ },
+ {
+  "g": 25,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U68 read project P85? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P71->R96, P85->R26, R96->U68, R26->U79.",
+  "truth": 1,
+  "table": "P71->R96, P85->R26, R96->U68, R26->U79"
+ },
+ {
+  "g": 26,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U95 read project P68? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P18->R64, P68->R35, R64->T63, R35->T86, T86->U44, T63->U95.",
+  "truth": 1,
+  "table": "P18->R64, P68->R35, R64->T63, R35->T86, T86->U44, T63->U95"
+ },
+ {
+  "g": 26,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U95 read project P68? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P18->R64, P68->R35, R64->T63, R35->T86, T86->U95, T63->U44.",
+  "truth": 0,
+  "table": "P18->R64, P68->R35, R64->T63, R35->T86, T86->U95, T63->U44"
+ },
+ {
+  "g": 27,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U35 read project P91? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P91->U35, P12->U77.",
+  "truth": 0,
+  "table": "P91->U35, P12->U77"
+ },
+ {
+  "g": 27,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U35 read project P91? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P91->U77, P12->U35.",
+  "truth": 1,
+  "table": "P91->U77, P12->U35"
+ },
+ {
+  "g": 28,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U84 read project P65? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R80->U53, P65->R80, R11->U84, P24->R11.",
+  "truth": 1,
+  "table": "R80->U53, P65->R80, R11->U84, P24->R11"
+ },
+ {
+  "g": 28,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U84 read project P65? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R80->U84, P65->R80, R11->U53, P24->R11.",
+  "truth": 0,
+  "table": "R80->U84, P65->R80, R11->U53, P24->R11"
+ },
+ {
+  "g": 29,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U39 read project P47? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P26->R34, R34->T27, T27->U39, R71->T66, P47->R71, T66->U14.",
+  "truth": 1,
+  "table": "P26->R34, R34->T27, T27->U39, R71->T66, P47->R71, T66->U14"
+ },
+ {
+  "g": 29,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U39 read project P47? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P26->R34, R34->T27, T27->U14, R71->T66, P47->R71, T66->U39.",
+  "truth": 0,
+  "table": "P26->R34, R34->T27, T27->U14, R71->T66, P47->R71, T66->U39"
+ },
+ {
+  "g": 30,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U19 read project P53? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P26->U19, P53->U72.",
+  "truth": 1,
+  "table": "P26->U19, P53->U72"
+ },
+ {
+  "g": 30,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U19 read project P53? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P26->U72, P53->U19.",
+  "truth": 0,
+  "table": "P26->U72, P53->U19"
+ },
+ {
+  "g": 31,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U65 read project P16? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R33->U65, P16->R33, P51->R88, R88->U19.",
+  "truth": 0,
+  "table": "R33->U65, P16->R33, P51->R88, R88->U19"
+ },
+ {
+  "g": 31,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U65 read project P16? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R33->U19, P16->R33, P51->R88, R88->U65.",
+  "truth": 1,
+  "table": "R33->U19, P16->R33, P51->R88, R88->U65"
+ },
+ {
+  "g": 32,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U93 read project P15? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P15->R74, T94->U93, P72->R32, R32->T51, R74->T94, T51->U80.",
+  "truth": 0,
+  "table": "P15->R74, T94->U93, P72->R32, R32->T51, R74->T94, T51->U80"
+ },
+ {
+  "g": 32,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U93 read project P15? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P15->R74, T94->U80, P72->R32, R32->T51, R74->T94, T51->U93.",
+  "truth": 1,
+  "table": "P15->R74, T94->U80, P72->R32, R32->T51, R74->T94, T51->U93"
+ },
+ {
+  "g": 33,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U63 read project P18? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P74->U63, P18->U48.",
+  "truth": 1,
+  "table": "P74->U63, P18->U48"
+ },
+ {
+  "g": 33,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U63 read project P18? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P74->U48, P18->U63.",
+  "truth": 0,
+  "table": "P74->U48, P18->U63"
+ },
+ {
+  "g": 34,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U15 read project P23? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R22->U15, R37->U42, P23->R22, P69->R37.",
+  "truth": 0,
+  "table": "R22->U15, R37->U42, P23->R22, P69->R37"
+ },
+ {
+  "g": 34,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U15 read project P23? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R22->U42, R37->U15, P23->R22, P69->R37.",
+  "truth": 1,
+  "table": "R22->U42, R37->U15, P23->R22, P69->R37"
+ },
+ {
+  "g": 35,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U35 read project P37? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R50->T64, T64->U76, P37->R50, P53->R83, T72->U35, R83->T72.",
+  "truth": 1,
+  "table": "R50->T64, T64->U76, P37->R50, P53->R83, T72->U35, R83->T72"
+ },
+ {
+  "g": 35,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U35 read project P37? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R50->T64, T64->U35, P37->R50, P53->R83, T72->U76, R83->T72.",
+  "truth": 0,
+  "table": "R50->T64, T64->U35, P37->R50, P53->R83, T72->U76, R83->T72"
+ },
+ {
+  "g": 36,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U19 read project P96? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P25->U19, P96->U65.",
+  "truth": 1,
+  "table": "P25->U19, P96->U65"
+ },
+ {
+  "g": 36,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U19 read project P96? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P25->U65, P96->U19.",
+  "truth": 0,
+  "table": "P25->U65, P96->U19"
+ },
+ {
+  "g": 37,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U18 read project P52? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P52->R37, R27->U64, R37->U18, P85->R27.",
+  "truth": 0,
+  "table": "P52->R37, R27->U64, R37->U18, P85->R27"
+ },
+ {
+  "g": 37,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U18 read project P52? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P52->R37, R27->U18, R37->U64, P85->R27.",
+  "truth": 1,
+  "table": "P52->R37, R27->U18, R37->U64, P85->R27"
+ },
+ {
+  "g": 38,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U28 read project P88? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T84->U28, R61->T84, R82->T11, P59->R82, T11->U98, P88->R61.",
+  "truth": 0,
+  "table": "T84->U28, R61->T84, R82->T11, P59->R82, T11->U98, P88->R61"
+ },
+ {
+  "g": 38,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U28 read project P88? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T84->U98, R61->T84, R82->T11, P59->R82, T11->U28, P88->R61.",
+  "truth": 1,
+  "table": "T84->U98, R61->T84, R82->T11, P59->R82, T11->U28, P88->R61"
+ },
+ {
+  "g": 39,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U82 read project P97? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P93->U18, P97->U82.",
+  "truth": 0,
+  "table": "P93->U18, P97->U82"
+ },
+ {
+  "g": 39,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U82 read project P97? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P93->U82, P97->U18.",
+  "truth": 1,
+  "table": "P93->U82, P97->U18"
+ },
+ {
+  "g": 40,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U40 read project P46? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R68->U56, P46->R89, P80->R68, R89->U40.",
+  "truth": 0,
+  "table": "R68->U56, P46->R89, P80->R68, R89->U40"
+ },
+ {
+  "g": 40,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U40 read project P46? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R68->U40, P46->R89, P80->R68, R89->U56.",
+  "truth": 1,
+  "table": "R68->U40, P46->R89, P80->R68, R89->U56"
+ },
+ {
+  "g": 41,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U75 read project P24? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R83->T92, R17->T68, P13->R83, P24->R17, T68->U19, T92->U75.",
+  "truth": 1,
+  "table": "R83->T92, R17->T68, P13->R83, P24->R17, T68->U19, T92->U75"
+ },
+ {
+  "g": 41,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U75 read project P24? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R83->T92, R17->T68, P13->R83, P24->R17, T68->U75, T92->U19.",
+  "truth": 0,
+  "table": "R83->T92, R17->T68, P13->R83, P24->R17, T68->U75, T92->U19"
+ },
+ {
+  "g": 42,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U82 read project P48? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P48->U82, P27->U69.",
+  "truth": 0,
+  "table": "P48->U82, P27->U69"
+ },
+ {
+  "g": 42,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U82 read project P48? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P48->U69, P27->U82.",
+  "truth": 1,
+  "table": "P48->U69, P27->U82"
+ },
+ {
+  "g": 43,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U27 read project P45? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R21->U27, P45->R64, P56->R21, R64->U15.",
+  "truth": 1,
+  "table": "R21->U27, P45->R64, P56->R21, R64->U15"
+ },
+ {
+  "g": 43,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U27 read project P45? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R21->U15, P45->R64, P56->R21, R64->U27.",
+  "truth": 0,
+  "table": "R21->U15, P45->R64, P56->R21, R64->U27"
+ },
+ {
+  "g": 44,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U61 read project P87? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T71->U61, T68->U60, R53->T68, P89->R70, R70->T71, P87->R53.",
+  "truth": 1,
+  "table": "T71->U61, T68->U60, R53->T68, P89->R70, R70->T71, P87->R53"
+ },
+ {
+  "g": 44,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U61 read project P87? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T71->U60, T68->U61, R53->T68, P89->R70, R70->T71, P87->R53.",
+  "truth": 0,
+  "table": "T71->U60, T68->U61, R53->T68, P89->R70, R70->T71, P87->R53"
+ },
+ {
+  "g": 45,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U20 read project P24? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P24->U14, P59->U20.",
+  "truth": 1,
+  "table": "P24->U14, P59->U20"
+ },
+ {
+  "g": 45,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U20 read project P24? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P24->U20, P59->U14.",
+  "truth": 0,
+  "table": "P24->U20, P59->U14"
+ },
+ {
+  "g": 46,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U30 read project P55? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P62->R44, P55->R38, R44->U83, R38->U30.",
+  "truth": 0,
+  "table": "P62->R44, P55->R38, R44->U83, R38->U30"
+ },
+ {
+  "g": 46,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U30 read project P55? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P62->R44, P55->R38, R44->U30, R38->U83.",
+  "truth": 1,
+  "table": "P62->R44, P55->R38, R44->U30, R38->U83"
+ },
+ {
+  "g": 47,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U94 read project P37? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P37->R82, T11->U93, R82->T21, P89->R68, T21->U94, R68->T11.",
+  "truth": 0,
+  "table": "P37->R82, T11->U93, R82->T21, P89->R68, T21->U94, R68->T11"
+ },
+ {
+  "g": 47,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U94 read project P37? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P37->R82, T11->U94, R82->T21, P89->R68, T21->U93, R68->T11.",
+  "truth": 1,
+  "table": "P37->R82, T11->U94, R82->T21, P89->R68, T21->U93, R68->T11"
+ },
+ {
+  "g": 48,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U78 read project P14? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P92->U63, P14->U78.",
+  "truth": 0,
+  "table": "P92->U63, P14->U78"
+ },
+ {
+  "g": 48,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U78 read project P14? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P92->U78, P14->U63.",
+  "truth": 1,
+  "table": "P92->U78, P14->U63"
+ },
+ {
+  "g": 49,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U17 read project P84? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R73->U31, P84->R73, P13->R66, R66->U17.",
+  "truth": 1,
+  "table": "R73->U31, P84->R73, P13->R66, R66->U17"
+ },
+ {
+  "g": 49,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U17 read project P84? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R73->U17, P84->R73, P13->R66, R66->U31.",
+  "truth": 0,
+  "table": "R73->U17, P84->R73, P13->R66, R66->U31"
+ },
+ {
+  "g": 50,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U30 read project P70? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P42->R73, T81->U30, P70->R72, R72->T33, R73->T81, T33->U75.",
+  "truth": 1,
+  "table": "P42->R73, T81->U30, P70->R72, R72->T33, R73->T81, T33->U75"
+ },
+ {
+  "g": 50,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U30 read project P70? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P42->R73, T81->U75, P70->R72, R72->T33, R73->T81, T33->U30.",
+  "truth": 0,
+  "table": "P42->R73, T81->U75, P70->R72, R72->T33, R73->T81, T33->U30"
+ },
+ {
+  "g": 51,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U48 read project P97? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P41->U83, P97->U48.",
+  "truth": 0,
+  "table": "P41->U83, P97->U48"
+ },
+ {
+  "g": 51,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U48 read project P97? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P41->U48, P97->U83.",
+  "truth": 1,
+  "table": "P41->U48, P97->U83"
+ },
+ {
+  "g": 52,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U27 read project P25? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R10->U88, P80->R10, P25->R38, R38->U27.",
+  "truth": 0,
+  "table": "R10->U88, P80->R10, P25->R38, R38->U27"
+ },
+ {
+  "g": 52,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U27 read project P25? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R10->U27, P80->R10, P25->R38, R38->U88.",
+  "truth": 1,
+  "table": "R10->U27, P80->R10, P25->R38, R38->U88"
+ },
+ {
+  "g": 53,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U90 read project P81? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R56->T91, P83->R46, R46->T29, T91->U72, P81->R56, T29->U90.",
+  "truth": 1,
+  "table": "R56->T91, P83->R46, R46->T29, T91->U72, P81->R56, T29->U90"
+ },
+ {
+  "g": 53,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U90 read project P81? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R56->T91, P83->R46, R46->T29, T91->U90, P81->R56, T29->U72.",
+  "truth": 0,
+  "table": "R56->T91, P83->R46, R46->T29, T91->U90, P81->R56, T29->U72"
+ },
+ {
+  "g": 54,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U70 read project P76? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P76->U70, P66->U44.",
+  "truth": 0,
+  "table": "P76->U70, P66->U44"
+ },
+ {
+  "g": 54,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U70 read project P76? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P76->U44, P66->U70.",
+  "truth": 1,
+  "table": "P76->U44, P66->U70"
+ },
+ {
+  "g": 55,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U79 read project P17? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P17->R96, P19->R71, R96->U10, R71->U79.",
+  "truth": 1,
+  "table": "P17->R96, P19->R71, R96->U10, R71->U79"
+ },
+ {
+  "g": 55,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U79 read project P17? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P17->R96, P19->R71, R96->U79, R71->U10.",
+  "truth": 0,
+  "table": "P17->R96, P19->R71, R96->U79, R71->U10"
+ },
+ {
+  "g": 56,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U70 read project P57? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T23->U48, T88->U70, R72->T88, R91->T23, P57->R91, P16->R72.",
+  "truth": 1,
+  "table": "T23->U48, T88->U70, R72->T88, R91->T23, P57->R91, P16->R72"
+ },
+ {
+  "g": 56,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U70 read project P57? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T23->U70, T88->U48, R72->T88, R91->T23, P57->R91, P16->R72.",
+  "truth": 0,
+  "table": "T23->U70, T88->U48, R72->T88, R91->T23, P57->R91, P16->R72"
+ },
+ {
+  "g": 57,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U47 read project P88? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P82->U47, P88->U18.",
+  "truth": 1,
+  "table": "P82->U47, P88->U18"
+ },
+ {
+  "g": 57,
+  "depth": 1,
+  "split": "train",
+  "q": "Access table. Request: can user U47 read project P88? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P82->U18, P88->U47.",
+  "truth": 0,
+  "table": "P82->U18, P88->U47"
+ },
+ {
+  "g": 58,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U91 read project P74? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P51->R89, P74->R33, R89->U46, R33->U91.",
+  "truth": 0,
+  "table": "P51->R89, P74->R33, R89->U46, R33->U91"
+ },
+ {
+  "g": 58,
+  "depth": 2,
+  "split": "train",
+  "q": "Access table. Request: can user U91 read project P74? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P51->R89, P74->R33, R89->U91, R33->U46.",
+  "truth": 1,
+  "table": "P51->R89, P74->R33, R89->U91, R33->U46"
+ },
+ {
+  "g": 59,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U51 read project P39? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T43->U31, R23->T43, T24->U51, P39->R40, P68->R23, R40->T24.",
+  "truth": 0,
+  "table": "T43->U31, R23->T43, T24->U51, P39->R40, P68->R23, R40->T24"
+ },
+ {
+  "g": 59,
+  "depth": 3,
+  "split": "train",
+  "q": "Access table. Request: can user U51 read project P39? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T43->U51, R23->T43, T24->U31, P39->R40, P68->R23, R40->T24.",
+  "truth": 1,
+  "table": "T43->U51, R23->T43, T24->U31, P39->R40, P68->R23, R40->T24"
+ },
+ {
+  "g": 60,
+  "depth": 1,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U41 read project P76? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P76->U41, P38->U82.",
+  "truth": 0,
+  "table": "P76->U41, P38->U82"
+ },
+ {
+  "g": 60,
+  "depth": 1,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U41 read project P76? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P76->U82, P38->U41.",
+  "truth": 1,
+  "table": "P76->U82, P38->U41"
+ },
+ {
+  "g": 61,
+  "depth": 2,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U18 read project P57? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P57->R81, R55->U18, R81->U29, P68->R55.",
+  "truth": 1,
+  "table": "P57->R81, R55->U18, R81->U29, P68->R55"
+ },
+ {
+  "g": 61,
+  "depth": 2,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U18 read project P57? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P57->R81, R55->U29, R81->U18, P68->R55.",
+  "truth": 0,
+  "table": "P57->R81, R55->U29, R81->U18, P68->R55"
+ },
+ {
+  "g": 62,
+  "depth": 3,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U75 read project P26? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T76->U82, P90->R40, R80->T24, T24->U75, P26->R80, R40->T76.",
+  "truth": 0,
+  "table": "T76->U82, P90->R40, R80->T24, T24->U75, P26->R80, R40->T76"
+ },
+ {
+  "g": 62,
+  "depth": 3,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U75 read project P26? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T76->U75, P90->R40, R80->T24, T24->U82, P26->R80, R40->T76.",
+  "truth": 1,
+  "table": "T76->U75, P90->R40, R80->T24, T24->U82, P26->R80, R40->T76"
+ },
+ {
+  "g": 63,
+  "depth": 1,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U97 read project P24? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P24->U97, P14->U57.",
+  "truth": 0,
+  "table": "P24->U97, P14->U57"
+ },
+ {
+  "g": 63,
+  "depth": 1,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U97 read project P24? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P24->U57, P14->U97.",
+  "truth": 1,
+  "table": "P24->U57, P14->U97"
+ },
+ {
+  "g": 64,
+  "depth": 2,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U63 read project P53? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P53->R19, P93->R16, R19->U63, R16->U36.",
+  "truth": 0,
+  "table": "P53->R19, P93->R16, R19->U63, R16->U36"
+ },
+ {
+  "g": 64,
+  "depth": 2,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U63 read project P53? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P53->R19, P93->R16, R19->U36, R16->U63.",
+  "truth": 1,
+  "table": "P53->R19, P93->R16, R19->U36, R16->U63"
+ },
+ {
+  "g": 65,
+  "depth": 3,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U60 read project P55? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T66->U45, P28->R78, P55->R51, R78->T66, R51->T88, T88->U60.",
+  "truth": 0,
+  "table": "T66->U45, P28->R78, P55->R51, R78->T66, R51->T88, T88->U60"
+ },
+ {
+  "g": 65,
+  "depth": 3,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U60 read project P55? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T66->U60, P28->R78, P55->R51, R78->T66, R51->T88, T88->U45.",
+  "truth": 1,
+  "table": "T66->U60, P28->R78, P55->R51, R78->T66, R51->T88, T88->U45"
+ },
+ {
+  "g": 66,
+  "depth": 1,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U28 read project P42? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P59->U77, P42->U28.",
+  "truth": 0,
+  "table": "P59->U77, P42->U28"
+ },
+ {
+  "g": 66,
+  "depth": 1,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U28 read project P42? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P59->U28, P42->U77.",
+  "truth": 1,
+  "table": "P59->U28, P42->U77"
+ },
+ {
+  "g": 67,
+  "depth": 2,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U86 read project P57? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R48->U86, P34->R46, P57->R48, R46->U85.",
+  "truth": 0,
+  "table": "R48->U86, P34->R46, P57->R48, R46->U85"
+ },
+ {
+  "g": 67,
+  "depth": 2,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U86 read project P57? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R48->U85, P34->R46, P57->R48, R46->U86.",
+  "truth": 1,
+  "table": "R48->U85, P34->R46, P57->R48, R46->U86"
+ },
+ {
+  "g": 68,
+  "depth": 3,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U32 read project P81? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P48->R42, T58->U98, R42->T67, R26->T58, P81->R26, T67->U32.",
+  "truth": 1,
+  "table": "P48->R42, T58->U98, R42->T67, R26->T58, P81->R26, T67->U32"
+ },
+ {
+  "g": 68,
+  "depth": 3,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U32 read project P81? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P48->R42, T58->U32, R42->T67, R26->T58, P81->R26, T67->U98.",
+  "truth": 0,
+  "table": "P48->R42, T58->U32, R42->T67, R26->T58, P81->R26, T67->U98"
+ },
+ {
+  "g": 69,
+  "depth": 1,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U54 read project P97? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P97->U54, P87->U61.",
+  "truth": 0,
+  "table": "P97->U54, P87->U61"
+ },
+ {
+  "g": 69,
+  "depth": 1,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U54 read project P97? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P97->U61, P87->U54.",
+  "truth": 1,
+  "table": "P97->U61, P87->U54"
+ },
+ {
+  "g": 70,
+  "depth": 2,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U29 read project P89? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R26->U29, P71->R26, R97->U81, P89->R97.",
+  "truth": 1,
+  "table": "R26->U29, P71->R26, R97->U81, P89->R97"
+ },
+ {
+  "g": 70,
+  "depth": 2,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U29 read project P89? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R26->U81, P71->R26, R97->U29, P89->R97.",
+  "truth": 0,
+  "table": "R26->U81, P71->R26, R97->U29, P89->R97"
+ },
+ {
+  "g": 71,
+  "depth": 3,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U46 read project P95? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T58->U46, P95->R47, R23->T58, P52->R23, R47->T26, T26->U98.",
+  "truth": 1,
+  "table": "T58->U46, P95->R47, R23->T58, P52->R23, R47->T26, T26->U98"
+ },
+ {
+  "g": 71,
+  "depth": 3,
+  "split": "val",
+  "q": "Permission ledger. Check: can user U46 read project P95? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T58->U98, P95->R47, R23->T58, P52->R23, R47->T26, T26->U46.",
+  "truth": 0,
+  "table": "T58->U98, P95->R47, R23->T58, P52->R23, R47->T26, T26->U46"
+ },
+ {
+  "g": 72,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U52 read project P38? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P86->U33, P38->U52.",
+  "truth": 0,
+  "table": "P86->U33, P38->U52"
+ },
+ {
+  "g": 72,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U52 read project P38? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P86->U52, P38->U33.",
+  "truth": 1,
+  "table": "P86->U52, P38->U33"
+ },
+ {
+  "g": 73,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U78 read project P77? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P62->R86, R41->U78, R86->U74, P77->R41.",
+  "truth": 0,
+  "table": "P62->R86, R41->U78, R86->U74, P77->R41"
+ },
+ {
+  "g": 73,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U78 read project P77? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P62->R86, R41->U74, R86->U78, P77->R41.",
+  "truth": 1,
+  "table": "P62->R86, R41->U74, R86->U78, P77->R41"
+ },
+ {
+  "g": 74,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U14 read project P40? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T54->U14, P40->R66, T11->U35, R66->T11, R31->T54, P97->R31.",
+  "truth": 1,
+  "table": "T54->U14, P40->R66, T11->U35, R66->T11, R31->T54, P97->R31"
+ },
+ {
+  "g": 74,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U14 read project P40? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T54->U35, P40->R66, T11->U14, R66->T11, R31->T54, P97->R31.",
+  "truth": 0,
+  "table": "T54->U35, P40->R66, T11->U14, R66->T11, R31->T54, P97->R31"
+ },
+ {
+  "g": 75,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U93 read project P92? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P72->U93, P92->U95.",
+  "truth": 1,
+  "table": "P72->U93, P92->U95"
+ },
+ {
+  "g": 75,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U93 read project P92? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P72->U95, P92->U93.",
+  "truth": 0,
+  "table": "P72->U95, P92->U93"
+ },
+ {
+  "g": 76,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U71 read project P31? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R68->U71, P63->R55, P31->R68, R55->U20.",
+  "truth": 0,
+  "table": "R68->U71, P63->R55, P31->R68, R55->U20"
+ },
+ {
+  "g": 76,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U71 read project P31? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R68->U20, P63->R55, P31->R68, R55->U71.",
+  "truth": 1,
+  "table": "R68->U20, P63->R55, P31->R68, R55->U71"
+ },
+ {
+  "g": 77,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U80 read project P59? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R34->T70, T70->U80, T16->U27, P62->R67, R67->T16, P59->R34.",
+  "truth": 0,
+  "table": "R34->T70, T70->U80, T16->U27, P62->R67, R67->T16, P59->R34"
+ },
+ {
+  "g": 77,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U80 read project P59? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R34->T70, T70->U27, T16->U80, P62->R67, R67->T16, P59->R34.",
+  "truth": 1,
+  "table": "R34->T70, T70->U27, T16->U80, P62->R67, R67->T16, P59->R34"
+ },
+ {
+  "g": 78,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U19 read project P81? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P81->U52, P84->U19.",
+  "truth": 1,
+  "table": "P81->U52, P84->U19"
+ },
+ {
+  "g": 78,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U19 read project P81? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P81->U19, P84->U52.",
+  "truth": 0,
+  "table": "P81->U19, P84->U52"
+ },
+ {
+  "g": 79,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U27 read project P68? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P68->R42, R42->U27, R41->U16, P32->R41.",
+  "truth": 0,
+  "table": "P68->R42, R42->U27, R41->U16, P32->R41"
+ },
+ {
+  "g": 79,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U27 read project P68? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P68->R42, R42->U16, R41->U27, P32->R41.",
+  "truth": 1,
+  "table": "P68->R42, R42->U16, R41->U27, P32->R41"
+ },
+ {
+  "g": 80,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U95 read project P39? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P92->R57, R18->T10, R57->T91, T10->U95, T91->U21, P39->R18.",
+  "truth": 0,
+  "table": "P92->R57, R18->T10, R57->T91, T10->U95, T91->U21, P39->R18"
+ },
+ {
+  "g": 80,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U95 read project P39? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P92->R57, R18->T10, R57->T91, T10->U21, T91->U95, P39->R18.",
+  "truth": 1,
+  "table": "P92->R57, R18->T10, R57->T91, T10->U21, T91->U95, P39->R18"
+ },
+ {
+  "g": 81,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U85 read project P37? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P55->U58, P37->U85.",
+  "truth": 0,
+  "table": "P55->U58, P37->U85"
+ },
+ {
+  "g": 81,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U85 read project P37? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P55->U85, P37->U58.",
+  "truth": 1,
+  "table": "P55->U85, P37->U58"
+ },
+ {
+  "g": 82,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U86 read project P34? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P34->R53, R53->U72, P10->R51, R51->U86.",
+  "truth": 1,
+  "table": "P34->R53, R53->U72, P10->R51, R51->U86"
+ },
+ {
+  "g": 82,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U86 read project P34? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P34->R53, R53->U86, P10->R51, R51->U72.",
+  "truth": 0,
+  "table": "P34->R53, R53->U86, P10->R51, R51->U72"
+ },
+ {
+  "g": 83,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U33 read project P32? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R88->T20, P32->R56, T44->U33, P92->R88, T20->U57, R56->T44.",
+  "truth": 0,
+  "table": "R88->T20, P32->R56, T44->U33, P92->R88, T20->U57, R56->T44"
+ },
+ {
+  "g": 83,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U33 read project P32? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R88->T20, P32->R56, T44->U57, P92->R88, T20->U33, R56->T44.",
+  "truth": 1,
+  "table": "R88->T20, P32->R56, T44->U57, P92->R88, T20->U33, R56->T44"
+ },
+ {
+  "g": 84,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U69 read project P40? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P74->U69, P40->U88.",
+  "truth": 1,
+  "table": "P74->U69, P40->U88"
+ },
+ {
+  "g": 84,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U69 read project P40? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P74->U88, P40->U69.",
+  "truth": 0,
+  "table": "P74->U88, P40->U69"
+ },
+ {
+  "g": 85,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U78 read project P43? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P43->R42, R42->U37, P51->R31, R31->U78.",
+  "truth": 1,
+  "table": "P43->R42, R42->U37, P51->R31, R31->U78"
+ },
+ {
+  "g": 85,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U78 read project P43? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P43->R42, R42->U78, P51->R31, R31->U37.",
+  "truth": 0,
+  "table": "P43->R42, R42->U78, P51->R31, R31->U37"
+ },
+ {
+  "g": 86,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U69 read project P45? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R47->T18, R28->T58, T58->U69, P45->R47, P44->R28, T18->U85.",
+  "truth": 1,
+  "table": "R47->T18, R28->T58, T58->U69, P45->R47, P44->R28, T18->U85"
+ },
+ {
+  "g": 86,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U69 read project P45? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R47->T18, R28->T58, T58->U85, P45->R47, P44->R28, T18->U69.",
+  "truth": 0,
+  "table": "R47->T18, R28->T58, T58->U85, P45->R47, P44->R28, T18->U69"
+ },
+ {
+  "g": 87,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U36 read project P71? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P37->U36, P71->U18.",
+  "truth": 1,
+  "table": "P37->U36, P71->U18"
+ },
+ {
+  "g": 87,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U36 read project P71? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P37->U18, P71->U36.",
+  "truth": 0,
+  "table": "P37->U18, P71->U36"
+ },
+ {
+  "g": 88,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U58 read project P66? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R84->U58, R95->U83, P66->R95, P92->R84.",
+  "truth": 1,
+  "table": "R84->U58, R95->U83, P66->R95, P92->R84"
+ },
+ {
+  "g": 88,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U58 read project P66? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R84->U83, R95->U58, P66->R95, P92->R84.",
+  "truth": 0,
+  "table": "R84->U83, R95->U58, P66->R95, P92->R84"
+ },
+ {
+  "g": 89,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U67 read project P35? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R37->T86, P35->R37, P63->R12, R12->T11, T11->U67, T86->U93.",
+  "truth": 1,
+  "table": "R37->T86, P35->R37, P63->R12, R12->T11, T11->U67, T86->U93"
+ },
+ {
+  "g": 89,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U67 read project P35? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R37->T86, P35->R37, P63->R12, R12->T11, T11->U93, T86->U67.",
+  "truth": 0,
+  "table": "R37->T86, P35->R37, P63->R12, R12->T11, T11->U93, T86->U67"
+ },
+ {
+  "g": 90,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U13 read project P72? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P10->U96, P72->U13.",
+  "truth": 0,
+  "table": "P10->U96, P72->U13"
+ },
+ {
+  "g": 90,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U13 read project P72? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P10->U13, P72->U96.",
+  "truth": 1,
+  "table": "P10->U13, P72->U96"
+ },
+ {
+  "g": 91,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U47 read project P89? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R26->U47, R92->U68, P89->R26, P41->R92.",
+  "truth": 0,
+  "table": "R26->U47, R92->U68, P89->R26, P41->R92"
+ },
+ {
+  "g": 91,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U47 read project P89? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R26->U68, R92->U47, P89->R26, P41->R92.",
+  "truth": 1,
+  "table": "R26->U68, R92->U47, P89->R26, P41->R92"
+ },
+ {
+  "g": 92,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U52 read project P11? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T10->U52, T36->U24, P37->R50, P11->R44, R50->T36, R44->T10.",
+  "truth": 0,
+  "table": "T10->U52, T36->U24, P37->R50, P11->R44, R50->T36, R44->T10"
+ },
+ {
+  "g": 92,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U52 read project P11? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: T10->U24, T36->U52, P37->R50, P11->R44, R50->T36, R44->T10.",
+  "truth": 1,
+  "table": "T10->U24, T36->U52, P37->R50, P11->R44, R50->T36, R44->T10"
+ },
+ {
+  "g": 93,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U27 read project P80? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P92->U27, P80->U48.",
+  "truth": 1,
+  "table": "P92->U27, P80->U48"
+ },
+ {
+  "g": 93,
+  "depth": 1,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U27 read project P80? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P92->U48, P80->U27.",
+  "truth": 0,
+  "table": "P92->U48, P80->U27"
+ },
+ {
+  "g": 94,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U63 read project P35? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R76->U63, P30->R57, P35->R76, R57->U41.",
+  "truth": 0,
+  "table": "R76->U63, P30->R57, P35->R76, R57->U41"
+ },
+ {
+  "g": 94,
+  "depth": 2,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U63 read project P35? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: R76->U41, P30->R57, P35->R76, R57->U63.",
+  "truth": 1,
+  "table": "R76->U41, P30->R57, P35->R76, R57->U63"
+ },
+ {
+  "g": 95,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U16 read project P79? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P70->R35, T40->U16, R35->T40, P79->R83, T55->U97, R83->T55.",
+  "truth": 1,
+  "table": "P70->R35, T40->U16, R35->T40, P79->R83, T55->U97, R83->T55"
+ },
+ {
+  "g": 95,
+  "depth": 3,
+  "split": "test",
+  "q": "Authorization records. Verify: can user U16 read project P79? Follow arrows from project to user. A = yes, B = no. Reply with just A or B. Records: P70->R35, T40->U97, R35->T40, P79->R83, T55->U16, R83->T55.",
+  "truth": 0,
+  "table": "P70->R35, T40->U97, R35->T40, P79->R83, T55->U16, R83->T55"
+ }
+]

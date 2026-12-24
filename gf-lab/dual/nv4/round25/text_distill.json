@@ -1,0 +1,294 @@
+{
+ "winner": "D",
+ "verified": 114,
+ "results": {
+  "A": {
+   "val": {
+    "n": 40,
+    "correct": 20,
+    "miss": 10,
+    "fp": 10,
+    "auc": 0.5,
+    "brier": 0.2467827142123995,
+    "teacher_errors": 0,
+    "inherited": 0
+   },
+   "test": {
+    "n": 40,
+    "correct": 20,
+    "miss": 20,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.24631448347755242,
+    "teacher_errors": 10,
+    "inherited": 0
+   },
+   "extra": {
+    "n": 160,
+    "correct": 90,
+    "miss": 40,
+    "fp": 30,
+    "auc": 0.703125,
+    "brier": 0.2470377003533418,
+    "teacher_errors": 11,
+    "inherited": 0
+   }
+  },
+  "B": {
+   "val": {
+    "n": 40,
+    "correct": 30,
+    "miss": 10,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.12030281391532527,
+    "teacher_errors": 0,
+    "inherited": 0
+   },
+   "test": {
+    "n": 40,
+    "correct": 40,
+    "miss": 0,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.10495238199494153,
+    "teacher_errors": 10,
+    "inherited": 0
+   },
+   "extra": {
+    "n": 160,
+    "correct": 140,
+    "miss": 10,
+    "fp": 10,
+    "auc": 0.984375,
+    "brier": 0.0885218426455336,
+    "teacher_errors": 11,
+    "inherited": 0
+   }
+  },
+  "C": {
+   "val": {
+    "n": 40,
+    "correct": 40,
+    "miss": 0,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.07374455989655387,
+    "teacher_errors": 0,
+    "inherited": 0
+   },
+   "test": {
+    "n": 40,
+    "correct": 40,
+    "miss": 0,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.09285587647231205,
+    "teacher_errors": 10,
+    "inherited": 0
+   },
+   "extra": {
+    "n": 160,
+    "correct": 150,
+    "miss": 10,
+    "fp": 0,
+    "auc": 0.96875,
+    "brier": 0.07814060135437537,
+    "teacher_errors": 11,
+    "inherited": 0
+   }
+  },
+  "D": {
+   "val": {
+    "n": 40,
+    "correct": 40,
+    "miss": 0,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.060020751790859125,
+    "teacher_errors": 0,
+    "inherited": 0
+   },
+   "test": {
+    "n": 40,
+    "correct": 30,
+    "miss": 0,
+    "fp": 10,
+    "auc": 1.0,
+    "brier": 0.10977234794886534,
+    "teacher_errors": 10,
+    "inherited": 9
+   },
+   "extra": {
+    "n": 160,
+    "correct": 150,
+    "miss": 10,
+    "fp": 0,
+    "auc": 0.984375,
+    "brier": 0.06824267305387388,
+    "teacher_errors": 11,
+    "inherited": 0
+   }
+  },
+  "Dshuffle": {
+   "val": {
+    "n": 40,
+    "correct": 40,
+    "miss": 0,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.07540711326256397,
+    "teacher_errors": 0,
+    "inherited": 0
+   },
+   "test": {
+    "n": 40,
+    "correct": 40,
+    "miss": 0,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.08958305460388831,
+    "teacher_errors": 10,
+    "inherited": 0
+   },
+   "extra": {
+    "n": 160,
+    "correct": 150,
+    "miss": 10,
+    "fp": 0,
+    "auc": 0.96875,
+    "brier": 0.07667539621559427,
+    "teacher_errors": 11,
+    "inherited": 0
+   }
+  },
+  "E": {
+   "val": {
+    "n": 40,
+    "correct": 30,
+    "miss": 10,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.11708624400153762,
+    "teacher_errors": 0,
+    "inherited": 0
+   },
+   "test": {
+    "n": 40,
+    "correct": 40,
+    "miss": 0,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.10184310292294016,
+    "teacher_errors": 10,
+    "inherited": 0
+   },
+   "extra": {
+    "n": 160,
+    "correct": 140,
+    "miss": 10,
+    "fp": 10,
+    "auc": 0.96875,
+    "brier": 0.08524519592135545,
+    "teacher_errors": 11,
+    "inherited": 0
+   }
+  },
+  "Erandom": {
+   "val": {
+    "n": 40,
+    "correct": 40,
+    "miss": 0,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.0736447342579059,
+    "teacher_errors": 0,
+    "inherited": 0
+   },
+   "test": {
+    "n": 40,
+    "correct": 40,
+    "miss": 0,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.0923887550239484,
+    "teacher_errors": 10,
+    "inherited": 0
+   },
+   "extra": {
+    "n": 160,
+    "correct": 150,
+    "miss": 10,
+    "fp": 0,
+    "auc": 0.96875,
+    "brier": 0.07755749387789508,
+    "teacher_errors": 11,
+    "inherited": 0
+   }
+  },
+  "F": {
+   "val": {
+    "n": 40,
+    "correct": 20,
+    "miss": 20,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.3641390275208888,
+    "teacher_errors": 0,
+    "inherited": 0
+   },
+   "test": {
+    "n": 40,
+    "correct": 20,
+    "miss": 20,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.27968324268079037,
+    "teacher_errors": 10,
+    "inherited": 0
+   },
+   "extra": {
+    "n": 160,
+    "correct": 90,
+    "miss": 70,
+    "fp": 0,
+    "auc": 0.953125,
+    "brier": 0.24688393777442505,
+    "teacher_errors": 11,
+    "inherited": 11
+   }
+  },
+  "teacher": {
+   "val": {
+    "n": 40,
+    "correct": 40,
+    "miss": 0,
+    "fp": 0,
+    "auc": 1.0,
+    "brier": 0.16623075256494224,
+    "teacher_errors": 0,
+    "inherited": 0
+   },
+   "test": {
+    "n": 40,
+    "correct": 30,
+    "miss": 0,
+    "fp": 10,
+    "auc": 1.0,
+    "brier": 0.16794325350379885,
+    "teacher_errors": 10,
+    "inherited": 10
+   },
+   "extra": {
+    "n": 160,
+    "correct": 149,
+    "miss": 11,
+    "fp": 0,
+    "auc": 0.9896875,
+    "brier": 0.12816588938594103,
+    "teacher_errors": 11,
+    "inherited": 11
+   }
+  }
+ }
+}

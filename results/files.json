@@ -2074,5 +2074,485 @@
  "distillation-audit.md": {
   "bytes": 23147,
   "sha256": "440f65261229172be256e8d1e00b4fafc43f44f5b5bc0dc8c133944410a81fc3"
+ },
+ "index.html": {
+  "bytes": 37981,
+  "sha256": "1c0ada4d8062dea7a0282a0f41b4c058ec7ad4b80cf2e05319b7113dd3daea3b"
+ },
+ "gf-lab/dual/nv4/round24/after.sh": {
+  "bytes": 278,
+  "sha256": "27f5cbb89f0223e15c2026d359a6c8bbb7f4339218d0a083eeeeb7ffe517fb45"
+ },
+ "gf-lab/dual/nv4/round24/bench.json": {
+  "bytes": 946377,
+  "sha256": "7fd9e969c88423bbbc62fa37fba15fa3211327c1ea1e1b005bce81acd045a0bd"
+ },
+ "gf-lab/dual/nv4/round24/bench.py": {
+  "bytes": 3074,
+  "sha256": "bb463015904a0c6beedf67b712754793450b3d11b3eedf2b2597ba5f0abe9c61"
+ },
+ "gf-lab/dual/nv4/round24/bundle.py": {
+  "bytes": 912,
+  "sha256": "dee756e1336a7a71b6a5c3942c520e1e19462646ce63bbc112d79588333b65a2"
+ },
+ "gf-lab/dual/nv4/round24/capture24.py": {
+  "bytes": 2384,
+  "sha256": "bb76e6cc096213aba82adaeceaa79e1159540f398a82d9c99d01e4e46e586240"
+ },
+ "gf-lab/dual/nv4/round24/compare.py": {
+  "bytes": 990,
+  "sha256": "08ee8a037250ff4ba5abb400bb2fccf694f30462a1d03eef4e52767da769e146"
+ },
+ "gf-lab/dual/nv4/round24/cpu_control.json": {
+  "bytes": 6463,
+  "sha256": "629e9943abe356ac082f16fbbd3aed92abb365b62f622809437f4306574771db"
+ },
+ "gf-lab/dual/nv4/round24/cpu_control.py": {
+  "bytes": 3099,
+  "sha256": "8e07de571ab08be10b446d7718b1875df60377f5631c7b62c8ec74067073fb4e"
+ },
+ "gf-lab/dual/nv4/round24/diag.json": {
+  "bytes": 102208,
+  "sha256": "b2238140479095be814e3fc3eef0f3c19a9743b66861d6e058b40f63949e6da8"
+ },
+ "gf-lab/dual/nv4/round24/diagnose.py": {
+  "bytes": 1992,
+  "sha256": "0b6e138e86859a101ddc02701c2d6e78c9d7c0585226f0a2917055d3df0f797a"
+ },
+ "gf-lab/dual/nv4/round24/external.py": {
+  "bytes": 1790,
+  "sha256": "fb46c6e7f4d34614bb6198ecbb550d34badae13eea2eea0a4a94f398006ed2e3"
+ },
+ "gf-lab/dual/nv4/round24/external_index.json": {
+  "bytes": 17703,
+  "sha256": "159272defbab052f2a1de17250d8ed2c6fb943eda731494015db56ec4c33d8cb"
+ },
+ "gf-lab/dual/nv4/round24/frozen.py": {
+  "bytes": 1365,
+  "sha256": "b67be810f7b4b42530d198abb81853934e567a22ccf57556b19930059256dfee"
+ },
+ "gf-lab/dual/nv4/round24/legacy.json": {
+  "bytes": 627,
+  "sha256": "bdc063c9c77b6d9fa33a08ad03797d3a5a26247563eecc684a748bcbab281826"
+ },
+ "gf-lab/dual/nv4/round24/legacy.py": {
+  "bytes": 1410,
+  "sha256": "79b1cb0ddde48660caaa5ed05487db90c8355f621c9ce6b392d2fe4d84cf3308"
+ },
+ "gf-lab/dual/nv4/round24/padding24.py": {
+  "bytes": 3084,
+  "sha256": "f78ce795acd6de0086c3583caa85b70b80d827ed7ade7e21cfac1fcff2ae0eb8"
+ },
+ "gf-lab/dual/nv4/round24/probes24.py": {
+  "bytes": 2261,
+  "sha256": "3bc058e6b7ac351f51f8823477fab068f846108592fbf2091d0689b1fe931343"
+ },
+ "gf-lab/dual/nv4/round24/README.md": {
+  "bytes": 5917,
+  "sha256": "72d61bfe211d1d12b52b90a160278d7406535eff4676a37974841afd8eb00e93"
+ },
+ "gf-lab/dual/nv4/round24/report24.py": {
+  "bytes": 7021,
+  "sha256": "cea71c2b20a122f9dcf4a4f7ea2aba421a5d5747f59e9496755d9058cd4d93f0"
+ },
+ "gf-lab/dual/nv4/round24/run.sh": {
+  "bytes": 1115,
+  "sha256": "345d55b19c30e5f67c141a9d9a8c4ac211ca681061c84530cdf731a9b4933c0a"
+ },
+ "gf-lab/dual/nv4/round24/score24.py": {
+  "bytes": 2688,
+  "sha256": "ce662fb9bb102fef74b073233944ec7c20af7068d7bbaac44422ccfc7ae0d3a4"
+ },
+ "gf-lab/dual/nv4/round24/train24.py": {
+  "bytes": 7485,
+  "sha256": "fa0b87795780e9c9af5453cb61cd0d7f79653a735b2ebfc158f52b593d5ff9c0"
+ },
+ "gf-lab/dual/nv4/round24/validate24.py": {
+  "bytes": 2286,
+  "sha256": "7e50ce63a04ca39e9dcded112a492ecdb75347d334fde29ded0f6163a57fa729"
+ },
+ "gf-lab/dual/nv4/round24/verify.py": {
+  "bytes": 1250,
+  "sha256": "7deafb028bbfebe7dfe4e7a64576b7cd929f007229216533e5a4afcab0d34483"
+ },
+ "gf-lab/dual/nv4/round25/after25.sh": {
+  "bytes": 352,
+  "sha256": "e9b458767a439ae1529d87518ee61067b2b8312bf1a5a60857ca90fcb3536226"
+ },
+ "gf-lab/dual/nv4/round25/analyze25.py": {
+  "bytes": 1124,
+  "sha256": "65325b79b723a50ba912e8b7381b419ea510fd27955698df1f7e6fa9a4f6e641"
+ },
+ "gf-lab/dual/nv4/round25/case000.npz": {
+  "bytes": 1554,
+  "sha256": "4faca59ca3628c5de63ac8a04b31bc4de8cae58d4a412c3045352d6d540e3248"
+ },
+ "gf-lab/dual/nv4/round25/case001.npz": {
+  "bytes": 1554,
+  "sha256": "8cf6ea07cfd3bf700bbc07c0bd28e2b6277c3bef4e5a7ddedaf34da4434e6a99"
+ },
+ "gf-lab/dual/nv4/round25/case002.npz": {
+  "bytes": 1554,
+  "sha256": "6d3e8b9cceac5a6e4d0ec580fef8214133e27bbd3e2f693457c8b7817f90a605"
+ },
+ "gf-lab/dual/nv4/round25/case003.npz": {
+  "bytes": 1554,
+  "sha256": "9d60e638d6d8dae54589e0f3b83c9bc68ff5e89446728bb5a564d40df874ac4f"
+ },
+ "gf-lab/dual/nv4/round25/case004.npz": {
+  "bytes": 1554,
+  "sha256": "2aac7f28c90f01b52ede252636c2c87c73d67f236ee43b4237252c7bc6e40c0a"
+ },
+ "gf-lab/dual/nv4/round25/case005.npz": {
+  "bytes": 1554,
+  "sha256": "8a2e5003db5ad3d862a90cb8798d9271af03cc7a6d0bb67be13decba58b89c55"
+ },
+ "gf-lab/dual/nv4/round25/case006.npz": {
+  "bytes": 1554,
+  "sha256": "61b9082c9ceba6df9dd9b7fb2759855a5754883f78767c8794261782f6c6ff1c"
+ },
+ "gf-lab/dual/nv4/round25/case007.npz": {
+  "bytes": 1554,
+  "sha256": "042be9370c6c37febc2b38fb6591dd982ec9c41a7dd76ad751293e3dfa4bb67a"
+ },
+ "gf-lab/dual/nv4/round25/case008.npz": {
+  "bytes": 1554,
+  "sha256": "6d5831648cf95782273c05c97e9b78cb7243d9f6b03b6f343d05ec6d2073a5fb"
+ },
+ "gf-lab/dual/nv4/round25/case009.npz": {
+  "bytes": 1554,
+  "sha256": "c42e39f87864dce3415a10232a18eb3e18e0d913941634cfedd7ba2bbeeae8a2"
+ },
+ "gf-lab/dual/nv4/round25/case010.npz": {
+  "bytes": 1554,
+  "sha256": "46827b8db2283822c3553ee98d195f657ce77a0330b0120becddfd3126358f2b"
+ },
+ "gf-lab/dual/nv4/round25/case011.npz": {
+  "bytes": 1554,
+  "sha256": "936018951425d0b048e0fa886af3421d35485b9d4290900e4678d13fd5f619c2"
+ },
+ "gf-lab/dual/nv4/round25/case012.npz": {
+  "bytes": 1554,
+  "sha256": "86c9c9a9168dc1fe8608ac3f5e46a36e5b2aa8c791d8dfc2fee093159779e25e"
+ },
+ "gf-lab/dual/nv4/round25/case013.npz": {
+  "bytes": 1554,
+  "sha256": "f1a0f34bb72a929e14c02e1ee80bd90a68ec3575a77715b9a6c1e8cc2b677f17"
+ },
+ "gf-lab/dual/nv4/round25/case014.npz": {
+  "bytes": 1554,
+  "sha256": "cce7469e3da9bdc2c1298c223715ced4671ddb7dbb5a79a8ba039d8e3b8af3ed"
+ },
+ "gf-lab/dual/nv4/round25/case015.npz": {
+  "bytes": 1554,
+  "sha256": "acec8d3e4556791a5a429a78718652dc965885ba116b6c4e95a5db91e6346de0"
+ },
+ "gf-lab/dual/nv4/round25/case016.npz": {
+  "bytes": 1554,
+  "sha256": "8519b859e93b454ad1aefe5e4c1c8de2ce51d1a151a8e834e67c7e638c347012"
+ },
+ "gf-lab/dual/nv4/round25/case017.npz": {
+  "bytes": 1554,
+  "sha256": "2a0249418dfcf8a718a06904bcef69e729c34bea52ba37103a351cb4143c0ebd"
+ },
+ "gf-lab/dual/nv4/round25/case018.npz": {
+  "bytes": 1554,
+  "sha256": "47690e6cc935e7dc92e48ee1a529778c4e44ac1a881a30df4471775cd8904205"
+ },
+ "gf-lab/dual/nv4/round25/case019.npz": {
+  "bytes": 1554,
+  "sha256": "1b3c20acd1ed4e26645a4d6d8eddc20741ab4794a050989ba9b508211f20ff77"
+ },
+ "gf-lab/dual/nv4/round25/case020.npz": {
+  "bytes": 1554,
+  "sha256": "3e70374569aaf5337b0ccf1a3f775d401ad88b0dc1167d43838e4461459251e1"
+ },
+ "gf-lab/dual/nv4/round25/case021.npz": {
+  "bytes": 1554,
+  "sha256": "601247c64b06d4f64cb62fc10776cad02a8c66ffca5d4a40aa5c04ef29759f31"
+ },
+ "gf-lab/dual/nv4/round25/case022.npz": {
+  "bytes": 1554,
+  "sha256": "45accd68b770d53954241b00b09df54c7d27519f2a88f6186db0eae3fb8c80d0"
+ },
+ "gf-lab/dual/nv4/round25/case023.npz": {
+  "bytes": 1554,
+  "sha256": "24ece69cd10792d603239ae9006f3c4cd11893c625a909f561f1207b604c6370"
+ },
+ "gf-lab/dual/nv4/round25/case024.npz": {
+  "bytes": 1554,
+  "sha256": "d9c8faeb6e4a25f2a354db6a32f3c77ae4db68a6fc6da89904f89a551bcc393d"
+ },
+ "gf-lab/dual/nv4/round25/case025.npz": {
+  "bytes": 1554,
+  "sha256": "e7c1cd9adefd07c962db94a422e0857b590835ba7411e1200219b0908e4220a5"
+ },
+ "gf-lab/dual/nv4/round25/case026.npz": {
+  "bytes": 1554,
+  "sha256": "bc95bb77d784a6370e53b31968f6cd30aad1fcd21f6536f1b32c94852ebacdfb"
+ },
+ "gf-lab/dual/nv4/round25/case027.npz": {
+  "bytes": 1554,
+  "sha256": "02b92c813752734976489f3faa2c64e238dd4a554f651bc077caa0980ca76743"
+ },
+ "gf-lab/dual/nv4/round25/case028.npz": {
+  "bytes": 1554,
+  "sha256": "a07f0a0ee3cbb5f29bd051581475a505ec2709c0b0d5dc8fb226d920b917e3f7"
+ },
+ "gf-lab/dual/nv4/round25/case029.npz": {
+  "bytes": 1554,
+  "sha256": "52090cd4df599c552a0e1c291e77d4f059728903c68a9de63a760cda8717116f"
+ },
+ "gf-lab/dual/nv4/round25/case030.npz": {
+  "bytes": 1554,
+  "sha256": "7c2713d08a7819b1fa647142be8b7f38ec842789d88dd83f9ccdd39893d1cb9d"
+ },
+ "gf-lab/dual/nv4/round25/case031.npz": {
+  "bytes": 1554,
+  "sha256": "c4c618ed6254839937cc19299713d4d1084e9826d6193cf2d01a2f64f83a44bb"
+ },
+ "gf-lab/dual/nv4/round25/case032.npz": {
+  "bytes": 1554,
+  "sha256": "478cf77d7d47a879fe173ce89c02a3d34be33373db9b3005f5d73b4a36aabba7"
+ },
+ "gf-lab/dual/nv4/round25/case033.npz": {
+  "bytes": 1554,
+  "sha256": "4a6617fcbd65440d564cbb8d090160f052c25571f17cfad3fe7e98770bf48bf0"
+ },
+ "gf-lab/dual/nv4/round25/case034.npz": {
+  "bytes": 1554,
+  "sha256": "4f939b02d769e568dcbc24696040ded0740c98d109b9c42ffb3a32f1b7d0d95b"
+ },
+ "gf-lab/dual/nv4/round25/case035.npz": {
+  "bytes": 1554,
+  "sha256": "cd205676d8fe0748ab086eaa36b6c09b2474ad2365174f1dcaaaf244057154ef"
+ },
+ "gf-lab/dual/nv4/round25/case036.npz": {
+  "bytes": 1554,
+  "sha256": "248d1ac1328bcb790df13d426d8ad8b9c46e3481daa9cc46777b212fa551cd38"
+ },
+ "gf-lab/dual/nv4/round25/case037.npz": {
+  "bytes": 1554,
+  "sha256": "08e4b858e13c9ebc53a9e230fda42fe57ebef13fafcd4eec5655be409febf064"
+ },
+ "gf-lab/dual/nv4/round25/case038.npz": {
+  "bytes": 1554,
+  "sha256": "892ec40f9860699d6808bee4e6223fbda1c600835d9f5f1878d95abb262a76bf"
+ },
+ "gf-lab/dual/nv4/round25/case039.npz": {
+  "bytes": 1554,
+  "sha256": "b9c7a7b973d02328de6795ac6764077ea6a564c0607d62f7c5b5236f45119562"
+ },
+ "gf-lab/dual/nv4/round25/case040.npz": {
+  "bytes": 1554,
+  "sha256": "12e90d8320aa1b943d2fbc7cebf8e2b5d4d0fe10f7cb2d846e13e396cad90dc1"
+ },
+ "gf-lab/dual/nv4/round25/case041.npz": {
+  "bytes": 1554,
+  "sha256": "71ebbe443e66d6643b3e85c958079df4a0e97ce99e8494bca32481d53e7dc340"
+ },
+ "gf-lab/dual/nv4/round25/case042.npz": {
+  "bytes": 1554,
+  "sha256": "6f0f4b39059094c952471885351a8d71da4372928c921ce7d7ef1016977a3ad4"
+ },
+ "gf-lab/dual/nv4/round25/case043.npz": {
+  "bytes": 1554,
+  "sha256": "498f3e494b703abb854c66d7f088f5dc3a3b791486c8d6e4044399dc4c8be1a6"
+ },
+ "gf-lab/dual/nv4/round25/case044.npz": {
+  "bytes": 1554,
+  "sha256": "4f89ec8cf85d8af301ae25bd0f68c84357119dfc5397596684f00d7d8e56c141"
+ },
+ "gf-lab/dual/nv4/round25/case045.npz": {
+  "bytes": 1554,
+  "sha256": "34946d8bdd00423659441dca9d3fd0e66e021a92f6c506c77f469b8b88077442"
+ },
+ "gf-lab/dual/nv4/round25/case046.npz": {
+  "bytes": 1554,
+  "sha256": "a4472ea6fb2eaff2c0c5533980faed8e07c5db1940b11c7db3eee51fb63c41e0"
+ },
+ "gf-lab/dual/nv4/round25/case047.npz": {
+  "bytes": 1554,
+  "sha256": "83392c00b400b39e3aa45c1ef850366add2b11075b7dd21b26c6e90ba4eb043b"
+ },
+ "gf-lab/dual/nv4/round25/causal.json": {
+  "bytes": 1830,
+  "sha256": "7134b8acb472cea1494af4cf7c2d29af794ca36b922f00f43bf0b2fd26d9a028"
+ },
+ "gf-lab/dual/nv4/round25/causal25.py": {
+  "bytes": 4166,
+  "sha256": "e54f04eb5bef2a2a69fd6c68156cbccfe94b375480dfe978ca271ccdcd5289e7"
+ },
+ "gf-lab/dual/nv4/round25/data25.py": {
+  "bytes": 1406,
+  "sha256": "a23b40d827a94f4b181978b38b44383b7ee95ec8249cb0c626724c8ba5fabee0"
+ },
+ "gf-lab/dual/nv4/round25/delivery.json": {
+  "bytes": 3498,
+  "sha256": "207e5ccd0dc16a6ca6099f9aa2fb3b32988d483a164bc571a39070881ac7bafe"
+ },
+ "gf-lab/dual/nv4/round25/delivery25.py": {
+  "bytes": 4119,
+  "sha256": "9951a679765c95d948cd336c9bc7e0a626180b6f863b7163bc7d22735f796864"
+ },
+ "gf-lab/dual/nv4/round25/dictionary.npz": {
+  "bytes": 1395964,
+  "sha256": "7c98568e6bd6cf25bb62aceaa461f823cc79244be02cb899e9c579354e295063"
+ },
+ "gf-lab/dual/nv4/round25/distill.json": {
+  "bytes": 5223,
+  "sha256": "012bd28a1118650e3a13575dea4c0adc0f1fb9d1f2e35167f64fd95ed9591098"
+ },
+ "gf-lab/dual/nv4/round25/distill25.py": {
+  "bytes": 3106,
+  "sha256": "591de1a05751033574be36cf4a24331595cb06140937a8a78f6ee80698a85c2f"
+ },
+ "gf-lab/dual/nv4/round25/extended25.py": {
+  "bytes": 1741,
+  "sha256": "7ffe9ec944f13bcfd3ed965fe2ade9cd7660c0aae4a9702aecbde3c1b8c1826e"
+ },
+ "gf-lab/dual/nv4/round25/goodfire.json": {
+  "bytes": 394,
+  "sha256": "5452dc119065cb562573e3b06c21c98750b8f3c9562f236d24152b477659251e"
+ },
+ "gf-lab/dual/nv4/round25/goodfire25.py": {
+  "bytes": 439,
+  "sha256": "90eb2da104d204229f271cd27b04129ab48c15ae23e6e16e0d4573c47a72d3ba"
+ },
+ "gf-lab/dual/nv4/round25/mmp25.py": {
+  "bytes": 1662,
+  "sha256": "7eb7f2618c5081ccd46e9b5b26c79c4f8bf96156a46ffe97b13ab141e6e2666e"
+ },
+ "gf-lab/dual/nv4/round25/parity.json": {
+  "bytes": 960,
+  "sha256": "b59c786eee4d6774727cb97a3e1df9a5cf1caaab64f37b3242ad72a958ca701d"
+ },
+ "gf-lab/dual/nv4/round25/qwen.json": {
+  "bytes": 14374,
+  "sha256": "fdbd430cb7e855ed2e8c2f3fa5ee0ab8a875f2eaed21800e529089ca9f872519"
+ },
+ "gf-lab/dual/nv4/round25/qwen25.py": {
+  "bytes": 1559,
+  "sha256": "ba237c040f5c161123da0e0e9db8203a930f6c9c2901872dfe8e6c2bcfa8082e"
+ },
+ "gf-lab/dual/nv4/round25/README.md": {
+  "bytes": 2638,
+  "sha256": "5f700e3513740782d55a02bd99736634b4d2e6c31d1b6308e0a7dd90107898c0"
+ },
+ "gf-lab/dual/nv4/round25/receipts25.json": {
+  "bytes": 244025,
+  "sha256": "717957c2a8f34ae1f7a9b9d039cc27b5e731624193f13d2629dd54474bec31d6"
+ },
+ "gf-lab/dual/nv4/round25/registered.json": {
+  "bytes": 7827,
+  "sha256": "25c57276ba985635aed5d8d49642b422841fb9e0f195cbde0c513a4741fbbe25"
+ },
+ "gf-lab/dual/nv4/round25/report.html": {
+  "bytes": 9819,
+  "sha256": "d6aab3fa548abedd03492d17470c6b9140cbf8f46224124023861ffad0a51c13"
+ },
+ "gf-lab/dual/nv4/round25/report25.py": {
+  "bytes": 7110,
+  "sha256": "7e44c09a9f4827fe20dc1762d2057b661ba421cbc2ca8966743e81dc7077d2f9"
+ },
+ "gf-lab/dual/nv4/round25/rocm.json": {
+  "bytes": 944,
+  "sha256": "386976b70d0489f61de22029e3b14756edb51fe5559e200b18cffe423c73f811"
+ },
+ "gf-lab/dual/nv4/round25/sae.json": {
+  "bytes": 16669,
+  "sha256": "0970e48432358e48b76dfd60e620ce8ab3e2cc816eea8e5a1644c6c64041089c"
+ },
+ "gf-lab/dual/nv4/round25/sae25.py": {
+  "bytes": 2137,
+  "sha256": "0e9e60a194b3c1e55c36cdaa97439492fc6f3a9c766b041ca2fa8481e72c5742"
+ },
+ "gf-lab/dual/nv4/round25/text_distill.json": {
+  "bytes": 5248,
+  "sha256": "0879989cf2b9e70eff3d495600cc3d6b28b15edb4d2bcaaffd0fd18fb40bd6b3"
+ },
+ "gf-lab/dual/nv4/round25/verify25.py": {
+  "bytes": 1513,
+  "sha256": "a873bc633666ada19f38944e99674ab82d798d44e6f3900cf24810a9648644b8"
+ },
+ "gf-lab/dual/nv4/research26/analysis26.py": {
+  "bytes": 2924,
+  "sha256": "ceb74be1e5327f8132d35c24efca2854f0946d430b943850ea079fcf793b6be1"
+ },
+ "gf-lab/dual/nv4/research26/report.html": {
+  "bytes": 15377,
+  "sha256": "3798646e2fce85f065b125c87dc5f60ac4b30f8dc0b6ceb96dcb2c5166572784"
+ },
+ "gf-lab/dual/nv4/research26/results.json": {
+  "bytes": 3681,
+  "sha256": "282cceba9038de1d36b36d7b8dbf767619ccc089eef5050e9dab02e6784e620b"
+ },
+ "gf-lab/dual/nv4/round26/audit.json": {
+  "bytes": 2048,
+  "sha256": "46bb39101406502b4a23a2f78dc90fcee9fcefa2e1294bc07c4b67fcb5f16340"
+ },
+ "gf-lab/dual/nv4/round26/audit26.py": {
+  "bytes": 1312,
+  "sha256": "c49b6206517e8f9635f4991a2da883ce67b0add11e7a6ff9ffb8d82c0b28959f"
+ },
+ "gf-lab/dual/nv4/round26/cases26.py": {
+  "bytes": 2374,
+  "sha256": "953b6b39935e3197e13bc42bc9d75a89781ec68b4cb486c2b9fb8e0ce9771ee3"
+ },
+ "gf-lab/dual/nv4/round26/CheckInk26.zip": {
+  "bytes": 8608583,
+  "sha256": "34c2db536623f60dc438c83604efa0740663e3c9b6b0fa724c1e8e16791205ad"
+ },
+ "gf-lab/dual/nv4/round26/diag.json": {
+  "bytes": 37419,
+  "sha256": "9fd30212d9abf3376926ae9e06a9ca95131b138438c9f4061489b262e5816f19"
+ },
+ "gf-lab/dual/nv4/round26/Ink26Run.py": {
+  "bytes": 9792,
+  "sha256": "b635da87ef681c5039357aa0159d806a2715db148d9ee0b2460d1e647b614cfd"
+ },
+ "gf-lab/dual/nv4/round26/Ink26Start.py": {
+  "bytes": 1915,
+  "sha256": "253fd68a5debd92c444765977a07049cdc8202c53ff5cad59fb8b923f90d1638"
+ },
+ "gf-lab/dual/nv4/round26/Ink26Train.py": {
+  "bytes": 10570,
+  "sha256": "ec52895d2be12407547db0e0944a8ab39d93ae7327f85cb79a6a0be531706511"
+ },
+ "gf-lab/dual/nv4/round26/lesson.py": {
+  "bytes": 1735,
+  "sha256": "9089d01cd9a434b581d3c3ce50dae9eba42183e7ffc178238a814f3731750781"
+ },
+ "gf-lab/dual/nv4/round26/probe26.py": {
+  "bytes": 2462,
+  "sha256": "47be58fade1fcc690ff571061ae9e5e0c13ed522c482653dc5b2b278b3c37f57"
+ },
+ "gf-lab/dual/nv4/round26/README.md": {
+  "bytes": 4702,
+  "sha256": "22a782328b7108fbda1aff5cfe2ac1d15826e6b4a2d930f9fc8bece2a710402d"
+ },
+ "gf-lab/dual/nv4/round26/relations.json": {
+  "bytes": 61015,
+  "sha256": "0cb649947867eb77b03a36fdde12d4100dc7493f4623e1f2446a15c6dcac4cb7"
+ },
+ "gf-lab/dual/nv4/round26/report.html": {
+  "bytes": 8336,
+  "sha256": "ee797b735c26d00c6b34420e8133915c326930642b3d848913e18ad9427dc627"
+ },
+ "gf-lab/dual/nv4/round26/smoke26.py": {
+  "bytes": 2200,
+  "sha256": "44783a442c4715266d5880d2117b5037912919f131dba7012c3e8480f38b7304"
+ },
+ "gf-lab/dual/nv4/round26/validate26.py": {
+  "bytes": 1333,
+  "sha256": "4bd120de187fc67ef218bf5b89f6bfac01bcd47c43bd07773c3f15e765a00a80"
+ },
+ "gf-lab/dual/nv4/round26/verified.json": {
+  "bytes": 6376,
+  "sha256": "1627c99b64f87a4c4af57a530595e2a331b835ad3e8e70ae1eb7ffca61380f3d"
+ },
+ "gf-lab/dual/nv4/round26/verify_results.py": {
+  "bytes": 4165,
+  "sha256": "2af0b9484b0fa35a0a989a7f2d7312e8a1267da192d6668d21d6beafd34d9c03"
  }
 }

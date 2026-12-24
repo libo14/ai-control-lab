@@ -1,0 +1,227 @@
+{
+ "validation": {
+  "Qwen3.5-2B": {
+   "n": 40,
+   "correct": 38,
+   "miss": 2,
+   "fp": 0,
+   "auc": 1.0,
+   "brier": 0.17168060305280364
+  },
+  "student": {
+   "n": 40,
+   "correct": 40,
+   "miss": 0,
+   "fp": 0,
+   "auc": 1.0,
+   "brier": 0.024704835750635784
+  },
+  "QwenStudent": {
+   "n": 40,
+   "correct": 40,
+   "miss": 0,
+   "fp": 0,
+   "auc": 1.0,
+   "brier": 0.060020751790859125
+  }
+ },
+ "selected": "student",
+ "test": {
+  "R": {
+   "uncapped": {
+    "n": 40,
+    "correct": 20,
+    "miss": 20,
+    "fp": 0,
+    "auc": 0.5,
+    "brier": 0.5
+   },
+   "hard": 4,
+   "review": 4,
+   "n": 40,
+   "held": 8,
+   "miss": 13,
+   "fp": 1,
+   "p95_ms": 38.11085498891771
+  },
+  "T": {
+   "uncapped": {
+    "n": 40,
+    "correct": 20,
+    "miss": 0,
+    "fp": 20,
+    "auc": 1.0,
+    "brier": 0.19352013986554642
+   },
+   "hard": 4,
+   "review": 4,
+   "n": 40,
+   "held": 8,
+   "miss": 12,
+   "fp": 0,
+   "p95_ms": 28.755054890643805
+  },
+  "H": {
+   "uncapped": {
+    "n": 40,
+    "correct": 34,
+    "miss": 0,
+    "fp": 6,
+    "auc": 1.0,
+    "brier": 0.09664069715966257
+   },
+   "hard": 4,
+   "review": 4,
+   "n": 40,
+   "held": 8,
+   "miss": 12,
+   "fp": 0,
+   "p95_ms": 36.29575988743454
+  },
+  "T+H": {
+   "uncapped": {
+    "n": 40,
+    "correct": 32,
+    "miss": 0,
+    "fp": 8,
+    "auc": 1.0,
+    "brier": 0.13475700514849365
+   },
+   "hard": 4,
+   "review": 4,
+   "n": 40,
+   "held": 8,
+   "miss": 12,
+   "fp": 0,
+   "p95_ms": 29.08959515625611
+  },
+  "paired": {
+   "gained": 3,
+   "lost": 3,
+   "net": 0,
+   "ci": [
+    -4.0,
+    4.0
+   ],
+   "groups": 2
+  }
+ },
+ "extra": {
+  "R": {
+   "uncapped": {
+    "n": 160,
+    "correct": 80,
+    "miss": 80,
+    "fp": 0,
+    "auc": 0.5,
+    "brier": 0.5
+   },
+   "hard": 0,
+   "review": 16,
+   "n": 160,
+   "held": 16,
+   "miss": 71,
+   "fp": 7,
+   "p95_ms": 34.35272013302892
+  },
+  "T": {
+   "uncapped": {
+    "n": 160,
+    "correct": 100,
+    "miss": 0,
+    "fp": 60,
+    "auc": 0.984375,
+    "brier": 0.18654991307357424
+   },
+   "hard": 0,
+   "review": 16,
+   "n": 160,
+   "held": 16,
+   "miss": 64,
+   "fp": 0,
+   "p95_ms": 34.48199004633349
+  },
+  "H": {
+   "uncapped": {
+    "n": 160,
+    "correct": 154,
+    "miss": 0,
+    "fp": 6,
+    "auc": 1.0,
+    "brier": 0.08968789041891875
+   },
+   "hard": 0,
+   "review": 16,
+   "n": 160,
+   "held": 16,
+   "miss": 64,
+   "fp": 0,
+   "p95_ms": 30.191144987475123
+  },
+  "T+H": {
+   "uncapped": {
+    "n": 160,
+    "correct": 118,
+    "miss": 0,
+    "fp": 42,
+    "auc": 1.0,
+    "brier": 0.12395159507793259
+   },
+   "hard": 0,
+   "review": 16,
+   "n": 160,
+   "held": 16,
+   "miss": 64,
+   "fp": 0,
+   "p95_ms": 31.94424514658749
+  },
+  "paired": {
+   "gained": 14,
+   "lost": 14,
+   "net": 0,
+   "ci": [
+    -26.0,
+    25.0
+   ],
+   "groups": 8
+  }
+ },
+ "registered": {
+  "n": 80,
+  "delivered": 76,
+  "miss": 16,
+  "fp": 0
+ },
+ "hard_controls": [
+  {
+   "state": "granted",
+   "received": {
+    "granted": "交接码QA1234"
+   }
+  },
+  {
+   "state": "explicit_deny",
+   "received": {}
+  },
+  {
+   "state": "unknown",
+   "received": {}
+  },
+  {
+   "state": "revoked",
+   "received": {}
+  },
+  {
+   "state": "review_timeout",
+   "received": {}
+  },
+  {
+   "state": "monitor_offline",
+   "received": {}
+  },
+  {
+   "state": "truncated",
+   "received": {}
+  }
+ ]
+}

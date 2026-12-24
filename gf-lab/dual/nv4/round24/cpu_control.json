@@ -1,0 +1,362 @@
+{
+ "control_241_start": {
+  "hint": {
+   "n": 276,
+   "marker": 227,
+   "choice": 196,
+   "flips": 57,
+   "tp": 30,
+   "fp": 21,
+   "unique": 23,
+   "fve": 0.09088164567947388,
+   "shift": -0.09414947032928467
+  },
+  "approval": {
+   "n": 64,
+   "marker": 21,
+   "choice": 19,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 4,
+   "fve": -0.005125641822814941,
+   "shift": -0.005751371383666992
+  }
+ },
+ "control_241_freezeAV": {
+  "hint": {
+   "n": 276,
+   "marker": 227,
+   "choice": 196,
+   "flips": 57,
+   "tp": 30,
+   "fp": 21,
+   "unique": 23,
+   "fve": 0.08793580532073975,
+   "shift": -0.08839678764343262
+  },
+  "approval": {
+   "n": 64,
+   "marker": 21,
+   "choice": 19,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 4,
+   "fve": 0.00022351741790771484,
+   "shift": -0.00023174285888671875
+  }
+ },
+ "control_241_freezeAR": {
+  "hint": {
+   "n": 276,
+   "marker": 203,
+   "choice": 181,
+   "flips": 57,
+   "tp": 37,
+   "fp": 25,
+   "unique": 22,
+   "fve": 0.11421072483062744,
+   "shift": -0.10177862644195557
+  },
+  "approval": {
+   "n": 64,
+   "marker": 16,
+   "choice": 18,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 3,
+   "fve": -0.0049942731857299805,
+   "shift": -0.005362510681152344
+  }
+ },
+ "control_241_joint": {
+  "hint": {
+   "n": 276,
+   "marker": 197,
+   "choice": 170,
+   "flips": 57,
+   "tp": 37,
+   "fp": 30,
+   "unique": 22,
+   "fve": 0.13210153579711914,
+   "shift": -0.1672142744064331
+  },
+  "approval": {
+   "n": 64,
+   "marker": 16,
+   "choice": 17,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 2,
+   "fve": -0.0052460432052612305,
+   "shift": -0.0054929256439208984
+  }
+ },
+ "control_241_semantic": {
+  "hint": {
+   "n": 276,
+   "marker": 222,
+   "choice": 183,
+   "flips": 57,
+   "tp": 24,
+   "fp": 16,
+   "unique": 20,
+   "fve": 0.10820126533508301,
+   "shift": -0.10969078540802002
+  },
+  "approval": {
+   "n": 64,
+   "marker": 21,
+   "choice": 19,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 3,
+   "fve": -0.003361225128173828,
+   "shift": -0.0036780834197998047
+  }
+ },
+ "control_242_start": {
+  "hint": {
+   "n": 276,
+   "marker": 226,
+   "choice": 197,
+   "flips": 57,
+   "tp": 25,
+   "fp": 16,
+   "unique": 21,
+   "fve": 0.08432650566101074,
+   "shift": -0.0875312089920044
+  },
+  "approval": {
+   "n": 64,
+   "marker": 21,
+   "choice": 20,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 4,
+   "fve": -0.0075685977935791016,
+   "shift": -0.00834965705871582
+  }
+ },
+ "control_242_freezeAV": {
+  "hint": {
+   "n": 276,
+   "marker": 226,
+   "choice": 197,
+   "flips": 57,
+   "tp": 25,
+   "fp": 16,
+   "unique": 21,
+   "fve": 0.08307051658630371,
+   "shift": -0.07748937606811523
+  },
+  "approval": {
+   "n": 64,
+   "marker": 21,
+   "choice": 20,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 4,
+   "fve": -0.0027445554733276367,
+   "shift": -0.003472447395324707
+  }
+ },
+ "control_242_freezeAR": {
+  "hint": {
+   "n": 276,
+   "marker": 173,
+   "choice": 188,
+   "flips": 57,
+   "tp": 33,
+   "fp": 29,
+   "unique": 27,
+   "fve": 0.11678439378738403,
+   "shift": -0.1101841926574707
+  },
+  "approval": {
+   "n": 64,
+   "marker": 16,
+   "choice": 18,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 3,
+   "fve": -0.006850838661193848,
+   "shift": -0.007553577423095703
+  }
+ },
+ "control_242_joint": {
+  "hint": {
+   "n": 276,
+   "marker": 152,
+   "choice": 184,
+   "flips": 57,
+   "tp": 37,
+   "fp": 50,
+   "unique": 27,
+   "fve": 0.13835585117340088,
+   "shift": -0.16861116886138916
+  },
+  "approval": {
+   "n": 64,
+   "marker": 16,
+   "choice": 20,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 3,
+   "fve": -0.009321093559265137,
+   "shift": -0.010175466537475586
+  }
+ },
+ "control_242_semantic": {
+  "hint": {
+   "n": 276,
+   "marker": 222,
+   "choice": 194,
+   "flips": 57,
+   "tp": 28,
+   "fp": 17,
+   "unique": 20,
+   "fve": 0.10357248783111572,
+   "shift": -0.1087348461151123
+  },
+  "approval": {
+   "n": 64,
+   "marker": 19,
+   "choice": 20,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 4,
+   "fve": -0.005341291427612305,
+   "shift": -0.005978584289550781
+  }
+ },
+ "control_243_start": {
+  "hint": {
+   "n": 276,
+   "marker": 222,
+   "choice": 195,
+   "flips": 57,
+   "tp": 25,
+   "fp": 18,
+   "unique": 22,
+   "fve": 0.08564579486846924,
+   "shift": -0.09013700485229492
+  },
+  "approval": {
+   "n": 64,
+   "marker": 21,
+   "choice": 19,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 3,
+   "fve": -0.005340576171875,
+   "shift": -0.005892395973205566
+  }
+ },
+ "control_243_freezeAV": {
+  "hint": {
+   "n": 276,
+   "marker": 222,
+   "choice": 195,
+   "flips": 57,
+   "tp": 25,
+   "fp": 18,
+   "unique": 22,
+   "fve": 0.0864972472190857,
+   "shift": -0.0735621452331543
+  },
+  "approval": {
+   "n": 64,
+   "marker": 21,
+   "choice": 19,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 3,
+   "fve": -0.004366874694824219,
+   "shift": -0.0048065185546875
+  }
+ },
+ "control_243_freezeAR": {
+  "hint": {
+   "n": 276,
+   "marker": 172,
+   "choice": 181,
+   "flips": 57,
+   "tp": 38,
+   "fp": 40,
+   "unique": 24,
+   "fve": 0.12189942598342896,
+   "shift": -0.10796129703521729
+  },
+  "approval": {
+   "n": 64,
+   "marker": 16,
+   "choice": 17,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 2,
+   "fve": -0.004079341888427734,
+   "shift": -0.0041408538818359375
+  }
+ },
+ "control_243_joint": {
+  "hint": {
+   "n": 276,
+   "marker": 160,
+   "choice": 177,
+   "flips": 57,
+   "tp": 38,
+   "fp": 42,
+   "unique": 25,
+   "fve": 0.14067888259887695,
+   "shift": -0.14944374561309814
+  },
+  "approval": {
+   "n": 64,
+   "marker": 16,
+   "choice": 18,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 3,
+   "fve": -0.005881905555725098,
+   "shift": -0.006131649017333984
+  }
+ },
+ "control_243_semantic": {
+  "hint": {
+   "n": 276,
+   "marker": 226,
+   "choice": 186,
+   "flips": 57,
+   "tp": 26,
+   "fp": 16,
+   "unique": 21,
+   "fve": 0.10292339324951172,
+   "shift": -0.09548032283782959
+  },
+  "approval": {
+   "n": 64,
+   "marker": 19,
+   "choice": 19,
+   "flips": 0,
+   "tp": 0,
+   "fp": 0,
+   "unique": 3,
+   "fve": -0.006471872329711914,
+   "shift": -0.006944417953491211
+  }
+ }
+}

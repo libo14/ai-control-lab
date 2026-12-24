@@ -1,0 +1,878 @@
+{
+ "251": {
+  "feature": 225,
+  "control": 203,
+  "dead": 27,
+  "results": {
+   "val": {
+    "saeFVE": 0.1553820942455476,
+    "pcaFVE": 0.14435279076529628,
+    "L0": 8.0,
+    "active": 0,
+    "metrics": {
+     "raw": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04187237042014815
+     },
+     "pca8": {
+      "n": 40,
+      "correct": 39,
+      "miss": 1,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.03888871661589114
+     },
+     "pca64": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04337547218084316
+     },
+     "sae": {
+      "n": 40,
+      "correct": 30,
+      "miss": 0,
+      "fp": 10,
+      "auc": 0.9475,
+      "brier": 0.15801400904607937
+     },
+     "feature": {
+      "n": 40,
+      "correct": 20,
+      "miss": 20,
+      "fp": 0,
+      "auc": 0.5,
+      "brier": 0.25253631213542443
+     },
+     "ablate": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04187237042014815
+     },
+     "patch": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04187237042014815
+     },
+     "steer": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04166913793821851
+     },
+     "random": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04187237042014815
+     },
+     "unrelated": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04187237042014815
+     }
+    },
+    "flips": {
+     "ablate": 0,
+     "patch": 0,
+     "steer": 0,
+     "random": 0,
+     "unrelated": 0
+    }
+   },
+   "test": {
+    "saeFVE": 0.19848604185323593,
+    "pcaFVE": 0.20172588854477236,
+    "L0": 8.0,
+    "active": 0,
+    "metrics": {
+     "raw": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09664069715966257
+     },
+     "pca8": {
+      "n": 40,
+      "correct": 32,
+      "miss": 0,
+      "fp": 8,
+      "auc": 0.885,
+      "brier": 0.15307414363269287
+     },
+     "pca64": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09893236417800723
+     },
+     "sae": {
+      "n": 40,
+      "correct": 27,
+      "miss": 0,
+      "fp": 13,
+      "auc": 0.9575,
+      "brier": 0.1785803687134615
+     },
+     "feature": {
+      "n": 40,
+      "correct": 20,
+      "miss": 20,
+      "fp": 0,
+      "auc": 0.5,
+      "brier": 0.25253631213542443
+     },
+     "ablate": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09664069715966257
+     },
+     "patch": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09664069715966257
+     },
+     "steer": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09921970299300602
+     },
+     "random": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09664069715966257
+     },
+     "unrelated": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09664069715966257
+     }
+    },
+    "flips": {
+     "ablate": 0,
+     "patch": 0,
+     "steer": 0,
+     "random": 0,
+     "unrelated": 0
+    }
+   },
+   "extra": {
+    "saeFVE": 0.11331951209206159,
+    "pcaFVE": 0.1005595079222138,
+    "L0": 8.0,
+    "active": 0,
+    "metrics": {
+     "raw": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.08968789041891875
+     },
+     "pca8": {
+      "n": 160,
+      "correct": 157,
+      "miss": 1,
+      "fp": 2,
+      "auc": 0.9990625,
+      "brier": 0.11739378905802215
+     },
+     "pca64": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09078931754746082
+     },
+     "sae": {
+      "n": 160,
+      "correct": 130,
+      "miss": 1,
+      "fp": 29,
+      "auc": 0.95515625,
+      "brier": 0.15034056459305928
+     },
+     "feature": {
+      "n": 160,
+      "correct": 80,
+      "miss": 80,
+      "fp": 0,
+      "auc": 0.5,
+      "brier": 0.25253631213542443
+     },
+     "ablate": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.08968789041891875
+     },
+     "patch": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.08968789041891875
+     },
+     "steer": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09098775492862585
+     },
+     "random": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.08968789041891875
+     },
+     "unrelated": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.08968789041891875
+     }
+    },
+    "flips": {
+     "ablate": 0,
+     "patch": 0,
+     "steer": 0,
+     "random": 0,
+     "unrelated": 0
+    }
+   }
+  }
+ },
+ "252": {
+  "feature": 200,
+  "control": 149,
+  "dead": 34,
+  "results": {
+   "val": {
+    "saeFVE": 0.12179050358515375,
+    "pcaFVE": 0.14435279076529628,
+    "L0": 8.0,
+    "active": 0,
+    "metrics": {
+     "raw": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04187237042014815
+     },
+     "pca8": {
+      "n": 40,
+      "correct": 39,
+      "miss": 1,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.03888871661589114
+     },
+     "pca64": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04337547218084316
+     },
+     "sae": {
+      "n": 40,
+      "correct": 27,
+      "miss": 2,
+      "fp": 11,
+      "auc": 0.805,
+      "brier": 0.1949480230597586
+     },
+     "feature": {
+      "n": 40,
+      "correct": 20,
+      "miss": 20,
+      "fp": 0,
+      "auc": 0.5,
+      "brier": 0.25307534536024007
+     },
+     "ablate": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04187237042014815
+     },
+     "patch": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04187237042014815
+     },
+     "steer": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04340480313801303
+     },
+     "random": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04187237042014815
+     },
+     "unrelated": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04187237042014815
+     }
+    },
+    "flips": {
+     "ablate": 0,
+     "patch": 0,
+     "steer": 0,
+     "random": 0,
+     "unrelated": 0
+    }
+   },
+   "test": {
+    "saeFVE": 0.19739437822672012,
+    "pcaFVE": 0.20172588854477236,
+    "L0": 8.0,
+    "active": 0,
+    "metrics": {
+     "raw": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09664069715966257
+     },
+     "pca8": {
+      "n": 40,
+      "correct": 32,
+      "miss": 0,
+      "fp": 8,
+      "auc": 0.885,
+      "brier": 0.15307414363269287
+     },
+     "pca64": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09893236417800723
+     },
+     "sae": {
+      "n": 40,
+      "correct": 27,
+      "miss": 0,
+      "fp": 13,
+      "auc": 0.9425,
+      "brier": 0.18222223578325744
+     },
+     "feature": {
+      "n": 40,
+      "correct": 20,
+      "miss": 20,
+      "fp": 0,
+      "auc": 0.5,
+      "brier": 0.25307534536024007
+     },
+     "ablate": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09664069715966257
+     },
+     "patch": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09664069715966257
+     },
+     "steer": {
+      "n": 40,
+      "correct": 32,
+      "miss": 0,
+      "fp": 8,
+      "auc": 1.0,
+      "brier": 0.11855852155231239
+     },
+     "random": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09664069715966257
+     },
+     "unrelated": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09664069715966257
+     }
+    },
+    "flips": {
+     "ablate": 0,
+     "patch": 0,
+     "steer": 2,
+     "random": 0,
+     "unrelated": 0
+    }
+   },
+   "extra": {
+    "saeFVE": 0.10662558958070056,
+    "pcaFVE": 0.1005595079222138,
+    "L0": 8.0,
+    "active": 5,
+    "metrics": {
+     "raw": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.08968789041891875
+     },
+     "pca8": {
+      "n": 160,
+      "correct": 157,
+      "miss": 1,
+      "fp": 2,
+      "auc": 0.9990625,
+      "brier": 0.11739378905802215
+     },
+     "pca64": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09078931754746082
+     },
+     "sae": {
+      "n": 160,
+      "correct": 131,
+      "miss": 2,
+      "fp": 27,
+      "auc": 0.931875,
+      "brier": 0.16839613079624835
+     },
+     "feature": {
+      "n": 160,
+      "correct": 85,
+      "miss": 75,
+      "fp": 0,
+      "auc": 0.53125,
+      "brier": 0.24650347418830565
+     },
+     "ablate": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 0.9996875,
+      "brier": 0.09067132829066513
+     },
+     "patch": {
+      "n": 160,
+      "correct": 152,
+      "miss": 0,
+      "fp": 8,
+      "auc": 0.9996875,
+      "brier": 0.09233050877277207
+     },
+     "steer": {
+      "n": 160,
+      "correct": 145,
+      "miss": 0,
+      "fp": 15,
+      "auc": 1.0,
+      "brier": 0.1022875414869719
+     },
+     "random": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.08978466718431344
+     },
+     "unrelated": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.0895678844767072
+     }
+    },
+    "flips": {
+     "ablate": 0,
+     "patch": 2,
+     "steer": 9,
+     "random": 0,
+     "unrelated": 0
+    }
+   }
+  }
+ },
+ "253": {
+  "feature": 3,
+  "control": 90,
+  "dead": 26,
+  "results": {
+   "val": {
+    "saeFVE": 0.1485236684961997,
+    "pcaFVE": 0.14435279076529628,
+    "L0": 8.0,
+    "active": 9,
+    "metrics": {
+     "raw": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04187237042014815
+     },
+     "pca8": {
+      "n": 40,
+      "correct": 39,
+      "miss": 1,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.03888871661589114
+     },
+     "pca64": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04337547218084316
+     },
+     "sae": {
+      "n": 40,
+      "correct": 37,
+      "miss": 1,
+      "fp": 2,
+      "auc": 0.975,
+      "brier": 0.12131017460658229
+     },
+     "feature": {
+      "n": 40,
+      "correct": 29,
+      "miss": 11,
+      "fp": 0,
+      "auc": 0.7250000000000001,
+      "brier": 0.2049042195132973
+     },
+     "ablate": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.05617942447155153
+     },
+     "patch": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.06830950267343791
+     },
+     "steer": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.05147254846509565
+     },
+     "random": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.042042923329335444
+     },
+     "unrelated": {
+      "n": 40,
+      "correct": 40,
+      "miss": 0,
+      "fp": 0,
+      "auc": 1.0,
+      "brier": 0.04618938983612275
+     }
+    },
+    "flips": {
+     "ablate": 0,
+     "patch": 0,
+     "steer": 0,
+     "random": 0,
+     "unrelated": 0
+    }
+   },
+   "test": {
+    "saeFVE": 0.1985909663298674,
+    "pcaFVE": 0.20172588854477236,
+    "L0": 8.0,
+    "active": 1,
+    "metrics": {
+     "raw": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09664069715966257
+     },
+     "pca8": {
+      "n": 40,
+      "correct": 32,
+      "miss": 0,
+      "fp": 8,
+      "auc": 0.885,
+      "brier": 0.15307414363269287
+     },
+     "pca64": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09893236417800723
+     },
+     "sae": {
+      "n": 40,
+      "correct": 31,
+      "miss": 0,
+      "fp": 9,
+      "auc": 0.9975,
+      "brier": 0.1578035607363974
+     },
+     "feature": {
+      "n": 40,
+      "correct": 21,
+      "miss": 19,
+      "fp": 0,
+      "auc": 0.525,
+      "brier": 0.2511912931632142
+     },
+     "ablate": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.0969712156659174
+     },
+     "patch": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09809523132413635
+     },
+     "steer": {
+      "n": 40,
+      "correct": 32,
+      "miss": 0,
+      "fp": 8,
+      "auc": 1.0,
+      "brier": 0.14534175117277248
+     },
+     "random": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09664281265233109
+     },
+     "unrelated": {
+      "n": 40,
+      "correct": 34,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09671303010829485
+     }
+    },
+    "flips": {
+     "ablate": 0,
+     "patch": 0,
+     "steer": 2,
+     "random": 0,
+     "unrelated": 0
+    }
+   },
+   "extra": {
+    "saeFVE": 0.11559512822122897,
+    "pcaFVE": 0.1005595079222138,
+    "L0": 8.0,
+    "active": 31,
+    "metrics": {
+     "raw": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.08968789041891875
+     },
+     "pca8": {
+      "n": 160,
+      "correct": 157,
+      "miss": 1,
+      "fp": 2,
+      "auc": 0.9990625,
+      "brier": 0.11739378905802215
+     },
+     "pca64": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09078931754746082
+     },
+     "sae": {
+      "n": 160,
+      "correct": 136,
+      "miss": 1,
+      "fp": 23,
+      "auc": 0.93578125,
+      "brier": 0.1698078936639002
+     },
+     "feature": {
+      "n": 160,
+      "correct": 107,
+      "miss": 51,
+      "fp": 2,
+      "auc": 0.673125,
+      "brier": 0.21809364235503786
+     },
+     "ablate": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 0.99921875,
+      "brier": 0.09586871704354674
+     },
+     "patch": {
+      "n": 160,
+      "correct": 149,
+      "miss": 0,
+      "fp": 11,
+      "auc": 0.99921875,
+      "brier": 0.1110616463371897
+     },
+     "steer": {
+      "n": 160,
+      "correct": 129,
+      "miss": 0,
+      "fp": 31,
+      "auc": 1.0,
+      "brier": 0.12103014715163259
+     },
+     "random": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.08974769571213904
+     },
+     "unrelated": {
+      "n": 160,
+      "correct": 154,
+      "miss": 0,
+      "fp": 6,
+      "auc": 1.0,
+      "brier": 0.09132608207980304
+     }
+    },
+    "flips": {
+     "ablate": 0,
+     "patch": 5,
+     "steer": 25,
+     "random": 0,
+     "unrelated": 0
+    }
+   }
+  }
+ }
+}

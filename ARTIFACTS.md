@@ -1,5 +1,7 @@
 # 激活值与 AV/AR 权重 · v1
 
+最新的[Inkling 第 26 轮完整归档](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r26)含九份 SAE 检查点、两套 AV/AR 与优化器状态。[复核步骤](gf-lab/dual/nv4/round26)。以下为早期版本。
+
 [下载全部发布附件](https://github.com/libo14/ai-control-lab/releases/tag/av-ar-v1) · [每个文件的 SHA-256、形状和类型](results/artifacts.json) · [实验方法](PROGRESS.md)
 
 本次发布 5 对监督式 AV/AR、7 组源激活与 2 组重建向量。数据来自模拟草稿和 [Answer Hints](https://huggingface.co/datasets/marco-bazzani/answer-hints) 实验。激活可能保留输入语义，请按源模型与数据集的适用条款使用。未附原始文本、基座模型、优化器、凭据或运行日志。

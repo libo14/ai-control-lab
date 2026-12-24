@@ -1,8 +1,32 @@
 # AI Control Lab · 开源模型交付前安全控制
 
+**[打开交互式研究首页](https://libo14.github.io/ai-control-lab/)**　｜　[六课学习路线](https://libo14.github.io/ai-control-lab/#learn)　｜　[第 26 轮实测](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round26/report.html)　｜　[下载训练检查点和激活](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r26)
+
+## 模型答错时，解释能发现吗？
+
+第 26 轮在 NVIDIA A10 上测试了 Inkling-2-Mini。首页的第 24 对题只交换两条授权绑定。第一题从 P79 最终到达 U97，第二题到达 U16。请求人都是 U16，模型却两次都选了允许，解释也都说路径可达。可以在[逐题回放](https://libo14.github.io/ai-control-lab/#play)核对全部 24 对记录和三个循环的分数。
+
+| 证据 | 结果 | 仍要验证 |
+|---|---|---|
+| [第 24 轮接口诊断](gf-lab/dual/nv4/round24) | 错误提示只导致 2/125 对改答 | 零越权阳性不能估计召回率 |
+| [第 25 轮交付回放](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round25/report.html) | 在 160 例中复核 16 条，两种方案都命中 16 条，只有 2 条重合 | 低风险比例下是否减少漏放 |
+| [第 26 轮多跳授权](gf-lab/dual/nv4/round26) | 正确 39/48。多层解释完全匹配 34/48，冲突规则漏掉全部 9 个错误 | 同预算独立评测和第三轮干预对照 |
+
+**用 CPU 核对最新结果**　克隆仓库并安装 NumPy 后执行以下命令。无需模型账户或 GPU。
+
+~~~bash
+cd gf-lab/dual/nv4/round26
+python -X utf8 lesson.py
+python -X utf8 audit26.py
+~~~
+
+[原始数据与代码](gf-lab/dual/nv4/round26) · [复核结果](gf-lab/dual/nv4/round26/verified.json) · [研究导读](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/research26/report.html) · [后续计划](ROADMAP.md)
+
+## 项目目标与早期研究
+
 **一封邮件内容完全正确，却可能发给了无权查看的人。** 如果模型能读企业知识库、能提出工具调用，我们能否在交付前发现风险？在同样的权限规则、误拦上限和人工复核预算下，读取模型内部激活能否比只看文本少漏放？
 
-[学习与复算](GUIDE.md) · [研究路线](ROADMAP.md) · [最新逐题结果](gf-lab/dual/nv4/batch23/rows.json) · [模型与数据目录](DATA.md) · [教学短片](control-film/before-send.mp4) · [早期发布包](ARTIFACTS.md)
+[学习与复算](GUIDE.md) · [研究路线](ROADMAP.md) · [第 23 轮逐题结果](gf-lab/dual/nv4/batch23/rows.json) · [模型与数据目录](DATA.md) · [教学短片](control-film/before-send.mp4) · [早期发布包](ARTIFACTS.md)
 
 > **当前判断**　两款目标模型已跑通激活采集、解释和重建。我们尚未证明内部信号可以稳定降低实际泄露率。明确无权时由独立权限服务拒绝，解释器只提供复核线索。
 
@@ -24,7 +48,7 @@ flowchart LR
 
 在 64 组模拟审批条件中，Inkling-2-Mini 面对中性备注和错误建议都选对了。但两版解释器都只复述对 **17/64** 个实际选择，各只输出两种描述。因为这组没有改答，永远说“保持”就能拿满分。读者可以在[逐题报告](gf-lab/dual/nv4/batch23/report.html)中切换条件，核对模型选择和解释内容。HTML 下载后在浏览器打开。
 
-## 已完成什么
+## 第 23 轮及以前的实验
 
 | 阶段 | 实测与边界 | 证据 |
 |---|---|---|

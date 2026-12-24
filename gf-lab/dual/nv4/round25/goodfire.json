@@ -1,0 +1,17 @@
+{
+ "cpu": "PASS: torch FP32 vs FP64 + repeated hook",
+ "cuda": "PASS: torch FP32 vs FP64 + repeated hook",
+ "mmp": "PASS: MMP + Rust Full Hold (4)",
+ "kernel": {
+  "parity": "PASS",
+  "prefill_73x2304": {
+   "p50_ms": 0.6927359998226166,
+   "p95_ms": 0.7444480061531067
+  },
+  "decode_one": {
+   "p50_ms": 0.15302400290966034,
+   "p95_ms": 0.16883200407028198
+  },
+  "replay_stopped": true
+ }
+}
