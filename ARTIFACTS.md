@@ -1,6 +1,18 @@
-# 激活值与 AV/AR 权重 · v1
+# 激活值、探针与 AV/AR 权重
 
-最新的[Inkling 第 26 轮完整归档](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r26)含九份 SAE 检查点、两套 AV/AR 与优化器状态。[复核步骤](gf-lab/dual/nv4/round26)。以下为早期版本。
+## Inkling-2-Mini 第 27 轮
+
+[原始结果与激活值](gf-lab/dual/nv4/round27/Ink27Results.zip) · [冻结错误探针](gf-lab/dual/nv4/round27/frozen27.npz) · [复算步骤](gf-lab/dual/nv4/round27/README.md)
+
+Ink27Results.zip 共 1,728,057 字节，包含 49 个成员。云端与 GitHub 下载副本的 SHA-256 一致。
+
+`ad2ffae621c6885d90bd6f4852055d4f1213f96fdbff9665b0e5337e6860275b`
+
+## 第 26 轮训练检查点
+
+[完整归档](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r26)含九份 SAE 检查点、两套 AV/AR 与优化器状态。[复核步骤](gf-lab/dual/nv4/round26)
+
+## 早期版本 v1
 
 [下载全部发布附件](https://github.com/libo14/ai-control-lab/releases/tag/av-ar-v1) · [每个文件的 SHA-256、形状和类型](results/artifacts.json) · [实验方法](PROGRESS.md)
 
