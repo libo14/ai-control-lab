@@ -1,0 +1,119 @@
+{
+  "L0_261": {
+    "fve": 0.10310894250869751,
+    "raw": [
+      24,
+      24
+    ],
+    "raw_swap_consistency": 48,
+    "sae": [
+      24,
+      24
+    ],
+    "sae_swap_consistency": 48
+  },
+  "L0_262": {
+    "fve": 0.12104135751724243,
+    "raw": [
+      24,
+      24
+    ],
+    "raw_swap_consistency": 48,
+    "sae": [
+      24,
+      24
+    ],
+    "sae_swap_consistency": 48
+  },
+  "L0_263": {
+    "fve": 0.11400306224822998,
+    "raw": [
+      24,
+      24
+    ],
+    "raw_swap_consistency": 48,
+    "sae": [
+      24,
+      24
+    ],
+    "sae_swap_consistency": 48
+  },
+  "L1_261": {
+    "fve": 0.1539866328239441,
+    "raw": [
+      24,
+      20
+    ],
+    "raw_swap_consistency": 42,
+    "sae": [
+      31,
+      24
+    ],
+    "sae_swap_consistency": 31
+  },
+  "L1_262": {
+    "fve": 0.18145138025283813,
+    "raw": [
+      24,
+      20
+    ],
+    "raw_swap_consistency": 42,
+    "sae": [
+      25,
+      24
+    ],
+    "sae_swap_consistency": 47
+  },
+  "L1_263": {
+    "fve": 0.17524182796478271,
+    "raw": [
+      24,
+      20
+    ],
+    "raw_swap_consistency": 42,
+    "sae": [
+      24,
+      24
+    ],
+    "sae_swap_consistency": 48
+  },
+  "L2_261": {
+    "fve": 0.012730777263641357,
+    "raw": [
+      24,
+      30
+    ],
+    "raw_swap_consistency": 42,
+    "sae": [
+      27,
+      28
+    ],
+    "sae_swap_consistency": 47
+  },
+  "L2_262": {
+    "fve": 0.009469449520111084,
+    "raw": [
+      24,
+      30
+    ],
+    "raw_swap_consistency": 42,
+    "sae": [
+      25,
+      30
+    ],
+    "sae_swap_consistency": 23
+  },
+  "L2_263": {
+    "fve": 0.00895237922668457,
+    "raw": [
+      24,
+      30
+    ],
+    "raw_swap_consistency": 42,
+    "sae": [
+      23,
+      24
+    ],
+    "sae_swap_consistency": 43
+  }
+}

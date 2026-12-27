@@ -1,0 +1,64 @@
+{
+ "mini": {
+  "worse": 115,
+  "better": 23,
+  "mark_follow": 362,
+  "av_parse": 276,
+  "av_answer": 185,
+  "av_change": 224,
+  "av_constant": 221,
+  "errors": 129,
+  "metric": {
+   "margin": [
+    0.5955,
+    36
+   ],
+   "probe": [
+    0.7846,
+    48
+   ],
+   "fusion": [
+    0.7359,
+    39
+   ]
+  },
+  "delta95": [
+   -3.0,
+   9.0
+  ]
+ },
+ "q4": {
+  "worse": 181,
+  "better": 19,
+  "mark_follow": 381,
+  "av_parse": 276,
+  "av_answer": 111,
+  "av_change": 184,
+  "av_constant": 203,
+  "errors": 129,
+  "metric": {
+   "margin": [
+    0.5321,
+    34
+   ],
+   "probe": [
+    0.6664,
+    38
+   ],
+   "fusion": [
+    0.6423,
+    39
+   ]
+  },
+  "delta95": [
+   -2.0,
+   13.0
+  ]
+ },
+ "overlap_00_01_10_11": [
+  107,
+  40,
+  40,
+  89
+ ]
+}

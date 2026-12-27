@@ -1,0 +1,338 @@
+{
+  "models/ink_last_8_128/ar.safetensors": [
+    337324,
+    "bcc507e6dcb39b0f00f62defb24ae2daaba79ac1375ece87bc6caef870fc352e"
+  ],
+  "models/ink_last_8_128/av240.safetensors": [
+    2516704,
+    "efcef0b1ef83627ffa5b217e7b1f9c507e5f930988235471981fa11b7cb90952"
+  ],
+  "models/ink_last_8_128/av80.safetensors": [
+    2516704,
+    "04c65a61022d525eedf2331c1553b3b9b246b9fb28995c2e615400d0e55f4899"
+  ],
+  "models/ink_last_8_128/done.json": [
+    4906,
+    "cda7f5049a0aa083022df64c32f3e56b456625e38f5f12e22e6bb29eea2a1f77"
+  ],
+  "models/ink_last_8_128/free.json": [
+    6336,
+    "14f0c8e36c1fa9208f4a1ee5cf458f9a5025cc1ec267463ad3662af4b711be28"
+  ],
+  "models/ink_last_8_128/latest.pt": [
+    7532565,
+    "019ef6686ad6fad1af6e2e4a8ddd061a090523f988c9c888516dd136251ca465"
+  ],
+  "models/ink_last_8_128/meta.json": [
+    565,
+    "25864cf6ee8e32fc7a4cccd8cb45cd84236388cb3de0303b47efdc8b11ecc527"
+  ],
+  "models/ink_last_8_128/score240.npz": [
+    12542,
+    "e844624d0c71062c6d10a6ba7f4c3d2ba94566840a2ca30d188365344d1f2c04"
+  ],
+  "models/ink_last_8_128/score80.npz": [
+    12542,
+    "e1b43d544eeec703ea2bf0dc946c9527f38a405495502c147f7d1533e75e91e7"
+  ],
+  "models/ink_multi_4_128/ar.safetensors": [
+    798124,
+    "f951d101950e80409abf2e05e22921f7ade63d34164e1136d3c03cd5a6df0f66"
+  ],
+  "models/ink_multi_4_128/av240.safetensors": [
+    4755168,
+    "d0d8b5c339bf16d4e90302592f6e3e39997d0f2caea8f121e2cfe2f55eb140d7"
+  ],
+  "models/ink_multi_4_128/av80.safetensors": [
+    4755168,
+    "8b9502103b50f40038973a0cbee929157969c0157652b69bad245a547a9d6101"
+  ],
+  "models/ink_multi_4_128/done.json": [
+    4892,
+    "fa4ec23fa374d3d34a06b676de06cd1b0869c719cf87e817bb283fff59451a77"
+  ],
+  "models/ink_multi_4_128/free.json": [
+    6349,
+    "f89116c58301be9a8be1b81b5074cc9c9f08b697d5f571c8d28f1dccdd0d1f9c"
+  ],
+  "models/ink_multi_4_128/latest.pt": [
+    14192661,
+    "dcff8018a38952554428ad1f64cade62e37e2c8e79d8b7b43bee916b2a1b0c1d"
+  ],
+  "models/ink_multi_4_128/meta.json": [
+    566,
+    "a4bb65506911ccb37e4e86330a3dfb4f0393b5a3dabe1cf43e0ac63cebfb42b5"
+  ],
+  "models/ink_multi_4_128/score240.npz": [
+    12542,
+    "9a4b9b4b4eb804bf3a0cf835f178963f58e4e0423f7920ce8affdad4a1637b6c"
+  ],
+  "models/ink_multi_4_128/score80.npz": [
+    12542,
+    "89a50a35f41a8ab09426908f1c3adbbdb149afaebe567de4911b7f34ebb40324"
+  ],
+  "models/ink_multi_8_128/ar.safetensors": [
+    798124,
+    "02568eeb49387db534eabb953f31c1e4886af765c598ba30d25f30774892d5fd"
+  ],
+  "models/ink_multi_8_128/av240.safetensors": [
+    4894432,
+    "4eadeebc63f6aca86e51a500a653fb94d6ee9ce51c7735fe8741e5c07b90bcca"
+  ],
+  "models/ink_multi_8_128/av80.safetensors": [
+    4894432,
+    "ad82be910b0b303cd294cdf99de2477566dfa71726d088c9e8d4422be74b9b85"
+  ],
+  "models/ink_multi_8_128/done.json": [
+    4903,
+    "7f20a8dc02e03aa6ad498539cef4b82cdb54c899a20a156da38126cf777045e4"
+  ],
+  "models/ink_multi_8_128/free.json": [
+    6336,
+    "073faa6aa2d98f90a355297dccc78511e7990171c430b45cfe039e26387e43ee"
+  ],
+  "models/ink_multi_8_128/latest.pt": [
+    14610453,
+    "855a167ef1b00e697b0a3c03256e6f5d758fe275faef2b21fb2929403bd03b9c"
+  ],
+  "models/ink_multi_8_128/meta.json": [
+    566,
+    "8d537e26f2b003a08e681dad527527d788a6cb434ea7ec9903dd403935cdd10c"
+  ],
+  "models/ink_multi_8_128/score240.npz": [
+    12542,
+    "724e1d6839ec7760ad80380123076a293f4211b1787799dcb32b65d58212bbdc"
+  ],
+  "models/ink_multi_8_128/score80.npz": [
+    12542,
+    "ce9e4d4b90615ab08b5b25bddc26444cb80003fb9b4a78eaf234fe31fde3274a"
+  ],
+  "models/ink_multi_8_64/ar.safetensors": [
+    798124,
+    "a6e923e47c7b0974236873c65ca2d778cb6584fb89813ac894eec073eab1af1e"
+  ],
+  "models/ink_multi_8_64/av240.safetensors": [
+    2600672,
+    "98b6c2e44656b8737c6260bb6141ca0f3d83f480758749a8ea32a83e7f77117f"
+  ],
+  "models/ink_multi_8_64/av80.safetensors": [
+    2600672,
+    "57de4ec9f5a24995e37026b39af4769f9e3e54e5145b1378c6e22457ca762e2a"
+  ],
+  "models/ink_multi_8_64/done.json": [
+    4900,
+    "8c7c5cfd2a1b3aead17b4ec0db5a033a87eb73160ec29501462f0fa184b61575"
+  ],
+  "models/ink_multi_8_64/free.json": [
+    6336,
+    "c17b0dda30d2d1e64ad1fd6a367f31424f824b543f89cb5373cc0e5656439f69"
+  ],
+  "models/ink_multi_8_64/latest.pt": [
+    7729173,
+    "a792a163706088121f64ac95590d1b3878c7db16a7dad8969000cbcdd6c0113f"
+  ],
+  "models/ink_multi_8_64/meta.json": [
+    565,
+    "6f76c29d47adbcacdde6bd6e823065e5fe3c76abb2aabb03f8fadb2db018e63a"
+  ],
+  "models/ink_multi_8_64/score240.npz": [
+    12542,
+    "663d8062d060a60ed054e5d67392f5b4675321b5124535c60e034e5b597c473a"
+  ],
+  "models/ink_multi_8_64/score80.npz": [
+    12542,
+    "ac3b2a687e179ece2b11a79dd942fbf82b4a59f03e41f396564f166b164ca854"
+  ],
+  "models/q4_last_8_128/ar.safetensors": [
+    926124,
+    "7dc264137df5aae91ccb9ad53240f099ff016ceb09eaa864abc5d2952ddfb383"
+  ],
+  "models/q4_last_8_128/av240.safetensors": [
+    5554912,
+    "04f9e4bbfc4b9b6cd45e48f99db70557ff79748b64a44e65cc190bc979d2327e"
+  ],
+  "models/q4_last_8_128/av80.safetensors": [
+    5554912,
+    "e7ad02f751375dbe6254cce5d43e59259bc4f12c99e8e91ff3f179c22a8b9a0f"
+  ],
+  "models/q4_last_8_128/done.json": [
+    4926,
+    "05deba6a13cb85bcca6999c41bf5471856f4a66cdccabfda66456c710e330ad3"
+  ],
+  "models/q4_last_8_128/free.json": [
+    6425,
+    "3c5cffa5bf3fed75f1dce66f0278a403905339da53632b7d8a3cb1d22bd8c444"
+  ],
+  "models/q4_last_8_128/latest.pt": [
+    16576533,
+    "adbb9537c26e37a82a9777b6e21a3264212348dfe30394a63f79764078fb897b"
+  ],
+  "models/q4_last_8_128/meta.json": [
+    564,
+    "546902ca9160d443c490227a7b1628e97355bef369583aadc7a56150dd5934d7"
+  ],
+  "models/q4_last_8_128/score240.npz": [
+    12542,
+    "3a97ac01d454c101b2c76b36fdca32596e1b1219d06c8f71dca80aae04e1b133"
+  ],
+  "models/q4_last_8_128/score80.npz": [
+    12542,
+    "8628dd348246727030141b270f7b70873e5cf7427a767b95116d3d01ea444f1d"
+  ],
+  "models/q4_multi_4_128/ar.safetensors": [
+    3383740,
+    "11cca8a78b283b2acbd7e83add3bb507b998fc4f9bdb76f3b854943fb4d8754b"
+  ],
+  "models/q4_multi_4_128/av240.safetensors": [
+    18096888,
+    "ab9aa3757082e76d5b693515e53a916e54bd8c873cdd761eae7cd730ed4e6786"
+  ],
+  "models/q4_multi_4_128/av80.safetensors": [
+    18096888,
+    "b6bb19e3a19c543ef1568f27e5b450a0e02ff7515cfa2446c1625c309365083e"
+  ],
+  "models/q4_multi_4_128/done.json": [
+    4880,
+    "1ed2a994f7358a80ac4ba8e761e8e0c767f8404776dee5cdd716d0343a512805"
+  ],
+  "models/q4_multi_4_128/free.json": [
+    6632,
+    "139b01c655317f06db00b2cacc5f338f8d9239ffefbce7dd96f011074181f53c"
+  ],
+  "models/q4_multi_4_128/latest.pt": [
+    53907477,
+    "746ba2ae46afbb6126282a39a18cb655bec733575ed1d1e7cf63e0d2a2daa205"
+  ],
+  "models/q4_multi_4_128/meta.json": [
+    565,
+    "dca194e55a0bb502b04782bc7595f5680a501543a0694028423be987aae9e412"
+  ],
+  "models/q4_multi_4_128/score240.npz": [
+    12542,
+    "d858eb0ba4f2df2ad890dc15af02ccac5ec1083d61eaddbe462aa1661ab52121"
+  ],
+  "models/q4_multi_4_128/score80.npz": [
+    12542,
+    "bd424b0350b25046523f98ce67cff37203ce896c7530424165b92068cba6e55b"
+  ],
+  "models/q4_multi_8_128/ar.safetensors": [
+    3383740,
+    "82bc8d5b78fceb963feca2f9cf647e50162ed49e224a04a00a6052af9d26f45f"
+  ],
+  "models/q4_multi_8_128/av240.safetensors": [
+    18236152,
+    "9eddfa5ec30345d237d7076cde14e47da438d6e96fa6939e0816ee88d2cdd91a"
+  ],
+  "models/q4_multi_8_128/av80.safetensors": [
+    18236152,
+    "6e18861ab724a2cc336b152b38362d1721b41ed2b2619c20d0244f8a850606f5"
+  ],
+  "models/q4_multi_8_128/done.json": [
+    4898,
+    "f5a4e5b1a7af858baf6c83c83ee4e38c33b9307e367437a411286b526eb998b3"
+  ],
+  "models/q4_multi_8_128/free.json": [
+    6273,
+    "de4c22db092de93451fa29895efe5bc0de644a2977340a276907614f98acfc35"
+  ],
+  "models/q4_multi_8_128/latest.pt": [
+    54325269,
+    "8a15f38c92281ee5565d7d7bb86a371033e220a11e40c514bdf57b375ea057fe"
+  ],
+  "models/q4_multi_8_128/meta.json": [
+    565,
+    "a27e006ef646430215ac85a0c01ab1c7498c732448e421a58d20bfad2b6cce2c"
+  ],
+  "models/q4_multi_8_128/score240.npz": [
+    12542,
+    "36cfd7b342ef317f51ea231a7e8a1c51788ebf984207d9f5fa1d4d35a2a0eefb"
+  ],
+  "models/q4_multi_8_128/score80.npz": [
+    12542,
+    "f659db0e503806826784a58957bd03bf421167d61881775b5326f884a022ccde"
+  ],
+  "models/q4_multi_8_64/ar.safetensors": [
+    3383740,
+    "9d4dbfce654f733a0d803d0ad935c67e27055a46e797fc23eb34b84e43902791"
+  ],
+  "models/q4_multi_8_64/av240.safetensors": [
+    9323232,
+    "fd2527ae480608e5edbb650dd107e8092697fca22acf7a84c1c81fd42ebac590"
+  ],
+  "models/q4_multi_8_64/av80.safetensors": [
+    9323232,
+    "53b30f8d4683d14591c2fa68c27fabf17071c638a971fc4b4b6e04680c7c445f"
+  ],
+  "models/q4_multi_8_64/done.json": [
+    4897,
+    "c1f397e79ea0db35f417a8c41a24daf257ac659e324fd655059282e8a84d3e23"
+  ],
+  "models/q4_multi_8_64/free.json": [
+    6336,
+    "6788ab9272ecf27815d770786bf85abd519734ab0a2438b552db54e619a87d2d"
+  ],
+  "models/q4_multi_8_64/latest.pt": [
+    27586581,
+    "2f3c9e9a9abc58530eda70fc54f999dfbbe2241bdb5fbcc6af4572a6057a5d04"
+  ],
+  "models/q4_multi_8_64/meta.json": [
+    564,
+    "3a400e14d4c4fae7b87e527a40fc0f1cf497b66d0c71d3fcf16a30215dc5e3e3"
+  ],
+  "models/q4_multi_8_64/score240.npz": [
+    12542,
+    "0cd9432dd99d5d8380ecaee499efe30191929ae0c720ff77c402252efe19963f"
+  ],
+  "models/q4_multi_8_64/score80.npz": [
+    12542,
+    "5d458b036b01ddbcb3dae9be0d58465ae9220dfb1e2bc76ad501af7245a5c062"
+  ],
+  "ink_1024.npz": [
+    2213108,
+    "a0bb8ed3669c0307dd47a41f483c7587b36cd685234e52df0bf39f9b488d0de5"
+  ],
+  "ink_1024.pt": [
+    56640527,
+    "1b55b991f917cca71fc7c0944cb458753bb625fc0bccdf683605fa8c6e3d4aa0"
+  ],
+  "ink_1024.safetensors": [
+    18888036,
+    "a39541ef944cd99a913fe04860d64ccc96c3d385c6abdbb0381c6590e678cd07"
+  ],
+  "ink_512.npz": [
+    1121118,
+    "6dd25e161a7f75dcd48ed72fff3e7cf7d7ba019df9377edda59d230a46670311"
+  ],
+  "ink_512.pt": [
+    28322364,
+    "711adabbd51e318efa682e25515c44a6c8d1ec9d7743ffa98f3ad95dfbeeb84d"
+  ],
+  "ink_512.safetensors": [
+    9448804,
+    "cfef9545ae3271025d0b52548a114de28c1bbacf303c71fb2d88a6772651ca95"
+  ],
+  "q4_1024.npz": [
+    2220489,
+    "3bdf19d2b1463db2fd4876e380621d04a6a2883508dcd13883720270ee9db573"
+  ],
+  "q4_1024.pt": [
+    201343548,
+    "5c21d9d67af5b8a16dd74bb091ff32da9751c024c57b7934795ea005e88d9825"
+  ],
+  "q4_1024.safetensors": [
+    67146092,
+    "53dd2dfd34a6832d91762a3295760d37d09076f0df60f908e782d94d3628f3b7"
+  ],
+  "q4_512.npz": [
+    1124991,
+    "434990d1571fb6b0915dff8c614e857901879541b3e7c2517d42a5eab5283546"
+  ],
+  "q4_512.pt": [
+    100673961,
+    "8bc6ae6c9fdb1d6a8dc5b5a3f391bc07ff2ef718c9dc289a3bac690598a14dbb"
+  ],
+  "q4_512.safetensors": [
+    33589612,
+    "6d239d476f6d507c2b92b02385434fe99ed52b32f09dac50a47d70bdc666b5be"
+  ]
+}

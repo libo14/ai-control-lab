@@ -1,5 +1,12 @@
 # 实验进度
 
+## 2026-12-27 · 第 28–29 轮
+[96 题交互对照](https://libo14.github.io/ai-control-lab/#latest) · [AMD 多模型实验](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round28/results28.html) · [A10 完整报告](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round29/results29.html) · [复算步骤](gf-lab/dual/nv4/round29) · [下载激活与权重](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r29)
+
+第 29 轮 13 项完成，NVIDIA 实例已停止。Inkling-2-Mini 在同一组 96 道题上，A10 答对 61 题，AMD 答对 57 题。按图重采样的差值区间跨零。冻结 AMD 第三次循环探针用于 A10，复核 20 题检出 12 个错误，输出分差检出 7 个。第三次循环替换关系激活使 28 题改答。完整解释与答案字母均值回注的选择完全一致，解释忠实性仍待验证。
+
+第 29 轮使用 AMD 激活训练了 8 组 AV/AR 和 4 套 SAE。回注复用第 28 轮解释与 AR。Qwen4 未在 A10 重载，DSH 仅做离线回放。后续优先用独立图复测探针，并固定答案、改变解释路径，检验重建是否依赖推理内容。
+
 ## 2026-12-25 · Inkling-2-Mini 第 27 轮
 
 A10 实测结束，魔搭控制台已确认 NVIDIA 实例停止。共测试 24 张新图、96 个字母条件，每个条件运行 11 组干预对照，共 1,056 条记录。[实验报告与复算步骤](gf-lab/dual/nv4/round27) · [产物与校验值](ARTIFACTS.md)

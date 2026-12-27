@@ -1,0 +1,11 @@
+from pathlib import Path
+p=Path('compare26.py')
+s=p.read_text(encoding='utf8').replace("choice=np.array(['AB'.index(re.search('选择([AB])',s)[1]) for s in lines])","matches=[re.search('选择([AB])',s) for s in lines]\n  valid=np.array([bool(m) for m in matches])\n  choice=np.array(['AB'.index(m[1]) if m else -1 for m in matches])")
+s=s.replace("res={}","res={'valid':int(sum(valid))}").replace("res[k]={'flips':rec['flips'],'kl':kl,","if k!='generated':np.testing.assert_array_equal(scores[~valid],base[~valid])\n   res[k]={'flips':int(sum(g[valid]!=base.argmax(1)[valid])),'kl':(np.exp(probs(base))*(probs(base)-probs(scores))).sum(1)[valid].mean(),").replace("sum(cat(mode+'_generated').argmax(1)!=cat(mode+'_center').argmax(1))","sum(cat(mode+'_generated').argmax(1)[valid]!=cat(mode+'_center').argmax(1)[valid])").replace("sum(cat(mode+'_generated').argmax(1)==cat(mode+'_center').argmax(1))","sum(cat(mode+'_generated').argmax(1)[valid]==cat(mode+'_center').argmax(1)[valid])")
+p.write_text(s,encoding='utf8')
+p=Path('choice_control.py')
+s=p.read_text(encoding='utf8').replace("choice=np.array(['AB'.index(re.search('选择([AB])',s)[1]) for s in lines])","matches=[re.search('选择([AB])',s) for s in lines]\n  valid=np.array([bool(m) for m in matches])\n  choice=np.array(['AB'.index(m[1]) if m else -1 for m in matches])").replace("assert mask.any(1).all()","assert mask.any(1)[valid].all()").replace("/mask.sum(1)","/np.maximum(1,mask.sum(1))").replace("dict(choice_match=","dict(valid=int(sum(valid)),choice_match=").replace("cos=cos.mean(),same_letter=swapped.mean(),choice_center=cent.mean(),gap=delta.mean()","cos=cos[valid].mean(),same_letter=swapped[valid].mean(),choice_center=cent[valid].mean(),gap=delta[valid].mean()").replace("delta.reshape(24,4).mean(1)[ids].mean(1)","np.nanmean(np.where(valid,delta,np.nan).reshape(24,4)[ids],axis=(1,2))")
+p.write_text(s,encoding='utf8')
+p=Path('make28.py')
+s=p.read_text(encoding='utf8').replace('再在 96 题上平均','再在可解析子集上平均').replace('复述选项 / 96','可解析 / 96|复述选项正确数').replace("[m],r['choice_match']","[m],r['valid'],r['choice_match']").replace("完整与仅字母一致 / 96","可解析 / 96|完整与仅字母一致数").replace("[m],r['agreement']","[m],r['valid'],r['agreement']").replace('均与同次运行未干预时的选择比较。','均与同次运行未干预时的选择比较。本表仅纳入出现“选择A”或“选择B”的解释。缺少选项时，字母对照原样回填，该题不计入本表。上表完整解释回注保留所有题。')
+p.write_text(s,encoding='utf8')

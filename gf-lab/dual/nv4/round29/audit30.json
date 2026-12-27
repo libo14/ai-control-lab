@@ -1,0 +1,75 @@
+{
+  "sha256": "439a0282286bbe3d0ca781aded747cb5527c88dd3c932fc10de06d41df77fe32",
+  "files": 58,
+  "condition_deltas": {
+    "baseline": 0.0,
+    "identity": 0.0,
+    "amd_state": 3.601451873779297,
+    "last_generated": 6.741416931152344,
+    "last_perm": 8.26376724243164,
+    "last_empty": 7.909624099731445,
+    "last_gold": 6.64501953125,
+    "multi_generated": 6.64501953125,
+    "multi_perm": 8.26376724243164,
+    "multi_empty": 7.909624099731445,
+    "multi_gold": 6.64501953125,
+    "last_center": 7.029010772705078,
+    "last_opposite": 8.536008834838867,
+    "multi_center": 7.029010772705078,
+    "multi_opposite": 8.536008834838867
+  },
+  "loop": {
+    "sham0": {
+      "flips": 0,
+      "max_delta": 0.0
+    },
+    "relation0": {
+      "flips": 6,
+      "max_delta": 3.2982940673828125
+    },
+    "code0": {
+      "flips": 6,
+      "max_delta": 1.2896995544433594
+    },
+    "sham1": {
+      "flips": 0,
+      "max_delta": 0.0
+    },
+    "relation1": {
+      "flips": 5,
+      "max_delta": 2.02154541015625
+    },
+    "code1": {
+      "flips": 8,
+      "max_delta": 3.184415817260742
+    },
+    "sham2": {
+      "flips": 0,
+      "max_delta": 0.0
+    },
+    "relation2": {
+      "flips": 28,
+      "max_delta": 8.036111831665039
+    },
+    "code2": {
+      "flips": 25,
+      "max_delta": 7.634492874145508
+    }
+  },
+  "batch_sizes": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "last_agreement": 96,
+  "multi_agreement": 96
+}

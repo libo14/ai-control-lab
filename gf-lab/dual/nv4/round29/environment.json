@@ -1,0 +1,10 @@
+{
+  "gpu": "name, driver_version, memory.total [MiB]\nNVIDIA A10, 580.178.04, 23028 MiB\n",
+  "py": "3.12.13 (main, Aug 20 2026, 17:28:00) [GCC 11.4.0]",
+  "torch": "2.13.0",
+  "patch": "fc583dec109946813112bef8163ce1130662e81351505cf268a150bbb9eb906f",
+  "model_size": 19526019168,
+  "packages": [
+    "huggingface_hub-2.8.0 safetensors-0.8.0 tokenizers-0.23.3 transformers-5.27.1"
+  ]
+}

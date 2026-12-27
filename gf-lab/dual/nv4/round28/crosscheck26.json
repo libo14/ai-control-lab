@@ -1,0 +1,28 @@
+{
+  "q4": {
+    "shape": [
+      384,
+      4,
+      8192
+    ],
+    "main_max": 152,
+    "extra_max": 154,
+    "changed": 11,
+    "lost": 9,
+    "gained": 2,
+    "repeat_max": 0.0
+  },
+  "ink": {
+    "shape": [
+      384,
+      3,
+      2304
+    ],
+    "main_max": 116,
+    "extra_max": 124,
+    "changed": 14,
+    "lost": 5,
+    "gained": 9,
+    "repeat_max": 0.0
+  }
+}

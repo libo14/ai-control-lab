@@ -1,5 +1,18 @@
 # 激活值、探针与 AV/AR 权重
 
+## 第 28–29 轮
+[下载全部归档](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r29) · [SHA-256 清单](gf-lab/dual/nv4/round29/SHA256SUMS.txt) · [复算步骤](gf-lab/dual/nv4/round29)
+
+| 文件 | 内容 |
+|---|---|
+| AMD28-ink / q4 / q2 / history / summary | AMD 激活、模型探针、权重与历史对照。四份硬件日志已隐去设备标识 |
+| Evidence28、Extra28、Choice28、Replay28 | 回注证据、扩展图、选项和重放 |
+| A10-029-full.zip | 8 组 AV/AR、4 套 SAE、12 个优化器检查点 |
+| A10-029-ink.zip | 末位置三轮激活，基线、对照、干预和回注各 12 批 |
+| A10-029-features / scores / recovered / review | 特征、评分、AMD 补取数据与复核包 |
+
+不含基座权重。只需要核验 96 题时，下载 AMD28-ink.zip 和 A10-029-ink.zip 即可。
+
 ## Inkling-2-Mini 第 27 轮
 
 [原始结果与激活值](gf-lab/dual/nv4/round27/Ink27Results.zip) · [冻结错误探针](gf-lab/dual/nv4/round27/frozen27.npz) · [复算步骤](gf-lab/dual/nv4/round27/README.md)

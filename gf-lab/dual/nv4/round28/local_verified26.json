@@ -1,0 +1,56 @@
+{
+  "q4": {
+    "path": "AMD28-q4.zip",
+    "sha256": "f35427571c9cd7160b83f25fdd5d587f7d93ce8cf531fbe2b7339d5bc1240cab",
+    "bytes": 405115611,
+    "members": 525,
+    "activation_shape": [
+      576,
+      4,
+      8192
+    ],
+    "checkpoints": [
+      "q4/avlast.pt",
+      "q4/avlast_ar.safetensors",
+      "q4/avlast_avfree.safetensors",
+      "q4/avmulti.pt",
+      "q4/avmulti_ar.safetensors",
+      "q4/avmulti_avfree.safetensors",
+      "q4/sae0.safetensors",
+      "q4/sae1.safetensors",
+      "q4/sae2.safetensors",
+      "q4/sae3.safetensors"
+    ]
+  },
+  "ink": {
+    "path": "AMD28-ink.zip",
+    "sha256": "0eb074aff5a90381c2f929c743e12ef79c588626eb270842408d2fc64709a28a",
+    "bytes": 92723642,
+    "members": 500,
+    "activation_shape": [
+      576,
+      3,
+      2304
+    ],
+    "checkpoints": [
+      "ink/avlast.pt",
+      "ink/avlast_ar.safetensors",
+      "ink/avlast_avfree.safetensors",
+      "ink/avmulti.pt",
+      "ink/avmulti_ar.safetensors",
+      "ink/avmulti_avfree.safetensors",
+      "ink/sae0.safetensors",
+      "ink/sae1.safetensors",
+      "ink/sae2.safetensors"
+    ]
+  },
+  "extra_q4": {
+    "path": "Extra28-q4.zip",
+    "sha256": "30919c4e92d5028eefe515ba8ff10b7382537b2bb3d71c3757dbd75b7880a112",
+    "activation_shape": [
+      384,
+      4,
+      8192
+    ]
+  }
+}

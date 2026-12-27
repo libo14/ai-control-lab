@@ -1,0 +1,42 @@
+{
+  "q2": {
+    "last": {
+      "valid": 96,
+      "generated": {
+        "flips": 2,
+        "kl": 0.026266669209517406,
+        "matches": 96
+      },
+      "center": {
+        "flips": 2,
+        "kl": 0.028595426421792008,
+        "matches": 96
+      },
+      "opposite": {
+        "flips": 94,
+        "kl": 0.6954712860834648,
+        "matches": 0
+      },
+      "agreement": 96
+    },
+    "multi": {
+      "valid": 96,
+      "generated": {
+        "flips": 2,
+        "kl": 0.027510263620488733,
+        "matches": 96
+      },
+      "center": {
+        "flips": 2,
+        "kl": 0.028595426421792008,
+        "matches": 96
+      },
+      "opposite": {
+        "flips": 94,
+        "kl": 0.6954712860834648,
+        "matches": 0
+      },
+      "agreement": 96
+    }
+  }
+}
