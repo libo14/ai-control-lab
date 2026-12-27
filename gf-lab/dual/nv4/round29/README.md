@@ -17,16 +17,33 @@ curl -fL https://github.com/libo14/ai-control-lab/releases/download/inkling-r29/
 
 魔搭工作目录为 /mnt/workspace/A10Round29/。完整包 /mnt/workspace/A10-029-full.zip 在云端按清单回读，705,566,360 字节，SHA-256 为 65c2bfe4923313b6c780165a1eba77306770590e4683c78fd149bec71e822561。包含 8 组解释器的 80 与 240 步权重、优化器检查点、AR 和 4 套 SAE。基座临时下载到 /tmp/ink2。原始目标激活在相邻的 round28 归档中。
 
-## 本地复算
+## 复算 Inkling 与 Qwen4 的解释评分
 
-使用 Python 和 NumPy，保持目录相对位置，先运行 recovered.py、verify29.py，再运行 evaluate29.py、hardware29.py 和 report29.py。verify29.py 仅在命令行指定归档及校验和时解包。复算只读取保存的分数和激活，不需要下载目标基座。
+先完成上面的新题复核，再在 round29 目录运行下列命令。额外需要 Qwen4 激活及三份 A10 归档。建议在干净的仓库副本中运行，脚本会写入解包目录、同名评分文件和本地版报告。校验时请保持 Python 断言开启。
+
+~~~bash
+base=https://github.com/libo14/ai-control-lab/releases/download/inkling-r29
+curl -fL "$base/AMD28-q4.zip" -o ../round28/AMD28-q4.zip
+for k in recovered scores features; do
+  curl -fL "$base/A10-029-$k.zip" -o "A10-029-$k.zip"
+done
+python recovered.py
+python verify29.py scores 5c894f08d78d7a61d38fd63694db4cc122673987c140c0e0b0c75850a8e02385 features 25ef4f5c43399bddb45f0ed6403d781f1e364fa8ba3b311c4515dcb61bef62f1
+python evaluate29.py
+python report29.py
+~~~
+
+在独立目录用上述归档复算后，ink_results.json 和 q4_results.json 的内容均与提交版本一致。若只检查统计结果，可跳过下面的训练归档。
+
+## 核验训练状态
+
+将 Release 中的 A10-029-full.zip 放在当前目录，再运行下列命令。
 
 ~~~text
-python verify29.py scores 5c894f08d78d7a61d38fd63694db4cc122673987c140c0e0b0c75850a8e02385 features 25ef4f5c43399bddb45f0ed6403d781f1e364fa8ba3b311c4515dcb61bef62f1
 python full29.py 65c2bfe4923313b6c780165a1eba77306770590e4683c78fd149bec71e822561 23
 ~~~
 
-第二行用于从 Downloads 的 23 个分卷还原权重包，或核验现有完整包。云端已保存完整包时无需重新训练。AMD 停机前回注原件保存在 A10-029-recovered.zip。请区分其中的 restore_ink 首批和 A10 独立运行目录。
+命令会检查整包摘要和 84 个文件的大小与摘要。参数 23 仅用于本地保留旧分卷且完整包缺失时的恢复。云端已保存完整包时无需重新训练。AMD 停机前回注原件保存在 A10-029-recovered.zip。请区分其中的 restore_ink 首批和 A10 独立运行目录。
 
 ## Inkling 基座复测
 
