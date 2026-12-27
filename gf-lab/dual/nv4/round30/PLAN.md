@@ -1,0 +1,5 @@
+# Round 30 / fixed before inference
+New synthetic permission graph benchmark. SHA256 d906d75b4ca2071f78c2f69626a9ff6bb9e8ee53fca66a7a506f211abdeb2c55. Contiguous graph split 384/64/64, four variants per graph. Disjoint ID ranges and opening sentences. 1-4 hops. Test only once per fixed method. Graph bootstrap 5000 draws, paired differences.
+Primary: frozen AMD28 layer 17 pass 3 error probe vs negative absolute logit gap. AUROC for model error, tied scores half, top 25 per encoding. Tied choices use argmax. 
+Exploratory: normalized activation ridge (penalty 1), fit on train, select one site by validation AUROC. Same-batch identity, relation and coding swaps at selected site vs layer 17 pass 3. Errors and correct turns from probe readouts are correlational.
+Answer-free supervised LoRA verbalizer: hop count and position of first edge in list (first vs second half); no verdict, correctness or letter. Compare generated, toggled half, changed depth and shuffled reconstructions, same-batch sham. Structural proxy only. SAE Top8 at layer 17 pass 3, widths 4096 and 8192, evaluate held-out FVU and usage.

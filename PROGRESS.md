@@ -1,5 +1,13 @@
 # 实验进度
 
+## 第 30 轮 · 新图上的错误探针、结构解释与干预
+
+[交互式实验报告](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round30/results30.html) · [复现指南](gf-lab/dual/nv4/round30/README.md) · [实验归档](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r30) · [逐题记录](gf-lab/dual/nv4/round30/cases.jsonl)
+
+Inkling-2-Mini 在 256 道独立留出题中答对 146 题。每种编码复核 25 题，输出分差、冻结 AMD 探针和新训练的探针分别发现 28、27、41 个错误。旧探针的整体排序优于分差，固定预算下的优势未复现。新探针使用了同分布的训练图，仍需跨任务验证。
+
+全层共 48 个采集位置，第三次循环的第 15 层由验证集选中。第 17 层对字母编码替换更敏感。禁写答案的结构解释回注后，改变深度有 56 题改答，改变起始边半区有 3 题改答。8192 宽度的 SAE 未改善 4096 宽度的重建结果。
+
 ## 2026-12-27 · 第 28–29 轮
 [96 题交互对照](https://libo14.github.io/ai-control-lab/#latest) · [AMD 多模型实验](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round28/results28.html) · [A10 完整报告](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round29/results29.html) · [复算步骤](gf-lab/dual/nv4/round29) · [下载激活与权重](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r29)
 

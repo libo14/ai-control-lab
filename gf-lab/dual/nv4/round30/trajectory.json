@@ -1,0 +1,74 @@
+{
+  "by_depth": [
+    {
+      "depth": 0,
+      "n": 256,
+      "model": 146,
+      "each": [
+        127,
+        132,
+        166
+      ],
+      "errors": 110,
+      "early_only": 30,
+      "late_only": 24,
+      "all_correct_readout": 2
+    },
+    {
+      "depth": 1,
+      "n": 64,
+      "model": 48,
+      "each": [
+        31,
+        32,
+        63
+      ],
+      "errors": 16,
+      "early_only": 0,
+      "late_only": 14,
+      "all_correct_readout": 2
+    },
+    {
+      "depth": 2,
+      "n": 64,
+      "model": 34,
+      "each": [
+        32,
+        33,
+        37
+      ],
+      "errors": 30,
+      "early_only": 9,
+      "late_only": 5,
+      "all_correct_readout": 0
+    },
+    {
+      "depth": 3,
+      "n": 64,
+      "model": 32,
+      "each": [
+        32,
+        35,
+        37
+      ],
+      "errors": 32,
+      "early_only": 10,
+      "late_only": 4,
+      "all_correct_readout": 0
+    },
+    {
+      "depth": 4,
+      "n": 64,
+      "model": 32,
+      "each": [
+        32,
+        32,
+        29
+      ],
+      "errors": 32,
+      "early_only": 11,
+      "late_only": 1,
+      "all_correct_readout": 0
+    }
+  ]
+}

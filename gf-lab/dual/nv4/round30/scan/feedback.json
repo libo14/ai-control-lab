@@ -1,0 +1,17 @@
+{
+ "sites": [
+  [
+   17,
+   3
+  ]
+ ],
+ "arms": [
+  "base",
+  "identity",
+  "generated",
+  "half",
+  "depth",
+  "shuffle",
+  "mean"
+ ]
+}

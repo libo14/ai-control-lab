@@ -1,0 +1,21 @@
+{
+ "sites": [
+  [
+   15,
+   3
+  ],
+  [
+   17,
+   3
+  ]
+ ],
+ "arms": [
+  "base",
+  "identity0",
+  "relation0",
+  "code0",
+  "identity1",
+  "relation1",
+  "code1"
+ ]
+}

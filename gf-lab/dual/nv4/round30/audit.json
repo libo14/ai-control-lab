@@ -1,0 +1,180 @@
+{
+ "patch": {
+  "sites": [
+   [
+    15,
+    3
+   ],
+   [
+    17,
+    3
+   ]
+  ],
+  "vs_fixed": 3,
+  "arms": {
+   "base": {
+    "correct": 145,
+    "flips": 0,
+    "lost": 0,
+    "gain": 0,
+    "delta": 0.0,
+    "kl": 0.0
+   },
+   "identity0": {
+    "correct": 145,
+    "flips": 0,
+    "lost": 0,
+    "gain": 0,
+    "delta": 0.0,
+    "kl": 0.0
+   },
+   "relation0": {
+    "correct": 111,
+    "flips": 40,
+    "lost": 37,
+    "gain": 3,
+    "delta": 7.485500335693359,
+    "kl": 0.33245338769124666
+   },
+   "code0": {
+    "correct": 161,
+    "flips": 22,
+    "lost": 3,
+    "gain": 19,
+    "delta": 7.301919937133789,
+    "kl": 0.1628536846556842
+   },
+   "identity1": {
+    "correct": 145,
+    "flips": 0,
+    "lost": 0,
+    "gain": 0,
+    "delta": 0.0,
+    "kl": 0.0
+   },
+   "relation1": {
+    "correct": 111,
+    "flips": 38,
+    "lost": 36,
+    "gain": 2,
+    "delta": 7.544940948486328,
+    "kl": 0.3339712140860739
+   },
+   "code1": {
+    "correct": 113,
+    "flips": 192,
+    "lost": 112,
+    "gain": 80,
+    "delta": 8.144325256347656,
+    "kl": 0.877633676531541
+   }
+  }
+ },
+ "feedback": {
+  "sites": [
+   [
+    17,
+    3
+   ]
+  ],
+  "vs_fixed": 3,
+  "arms": {
+   "base": {
+    "correct": 145,
+    "flips": 0,
+    "lost": 0,
+    "gain": 0,
+    "delta": 0.0,
+    "kl": 0.0
+   },
+   "identity": {
+    "correct": 145,
+    "flips": 0,
+    "lost": 0,
+    "gain": 0,
+    "delta": 0.0,
+    "kl": 0.0
+   },
+   "generated": {
+    "correct": 130,
+    "flips": 17,
+    "lost": 16,
+    "gain": 1,
+    "delta": 7.375308990478516,
+    "kl": 0.14896699091242205
+   },
+   "half": {
+    "correct": 129,
+    "flips": 18,
+    "lost": 17,
+    "gain": 1,
+    "delta": 7.132251739501953,
+    "kl": 0.144542405643008
+   },
+   "depth": {
+    "correct": 128,
+    "flips": 45,
+    "lost": 31,
+    "gain": 14,
+    "delta": 7.883892059326172,
+    "kl": 0.20142055013648263
+   },
+   "shuffle": {
+    "correct": 128,
+    "flips": 49,
+    "lost": 33,
+    "gain": 16,
+    "delta": 8.450950622558594,
+    "kl": 0.2719728427254089
+   },
+   "mean": {
+    "correct": 128,
+    "flips": 21,
+    "lost": 19,
+    "gain": 2,
+    "delta": 8.167938232421875,
+    "kl": 0.18520550200027514
+   }
+  },
+  "vs_generated": {
+   "base": 17,
+   "identity": 17,
+   "generated": 0,
+   "half": 3,
+   "depth": 56,
+   "shuffle": 60,
+   "mean": 32
+  }
+ },
+ "nla": {
+  "valid": 256,
+  "free_exact": 144,
+  "chance": 32,
+  "80": {
+   "exact": 126,
+   "depth": 207,
+   "position": 156,
+   "cos": 0.30784618854522705,
+   "shuffle": 0.0033742524683475494
+  },
+  "240": {
+   "exact": 148,
+   "depth": 225,
+   "position": 169,
+   "cos": 0.29784083366394043,
+   "shuffle": 0.014209173619747162
+  }
+ },
+ "sae": {
+  "4096": {
+   "fvu": 0.25473329424858093,
+   "active": 190,
+   "l0": 8.0
+  },
+  "8192": {
+   "fvu": 0.25699931383132935,
+   "active": 204,
+   "l0": 8.0
+  }
+ }
+}
