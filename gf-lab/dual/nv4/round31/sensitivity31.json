@@ -1,0 +1,45 @@
+[
+  {
+    "distance": 0,
+    "n": 30,
+    "strong_pairs": [
+      1797,
+      1925
+    ]
+  },
+  {
+    "distance": 0.01,
+    "n": 26,
+    "strong_pairs": [
+      1797,
+      1925
+    ]
+  },
+  {
+    "distance": 0.02,
+    "n": 26,
+    "strong_pairs": [
+      1797
+    ]
+  },
+  {
+    "distance": 0.025,
+    "n": 23,
+    "strong_pairs": []
+  },
+  {
+    "distance": 0.05,
+    "n": 19,
+    "strong_pairs": []
+  },
+  {
+    "distance": 0.075,
+    "n": 8,
+    "strong_pairs": []
+  },
+  {
+    "distance": 0.1,
+    "n": 3,
+    "strong_pairs": []
+  }
+]

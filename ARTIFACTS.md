@@ -1,5 +1,11 @@
 # 激活值、探针与 AV/AR 权重
 
+## 第 31 轮 · 层、头、组件、专家路由及读出权重
+
+[交互报告](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round31/report31.html) · [复现步骤](https://github.com/libo14/ai-control-lab/tree/main/gf-lab/dual/nv4/round31) · [下载激活和权重](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r31)
+
+[下载整包](https://github.com/libo14/ai-control-lab/releases/download/inkling-r31/Round31-complete.zip) · [原始 GPU 产物](https://github.com/libo14/ai-control-lab/releases/download/inkling-r31/A10-R31.zip) · [离线读出与案例](https://github.com/libo14/ai-control-lab/releases/download/inkling-r31/Round31-offline.zip) · [SHA-256](gf-lab/dual/nv4/round31/SHA256SUMS.txt)。整包已内含后两包。
+
 ## 第 30 轮 · 新图上的错误探针、结构解释与干预
 
 [交互式实验报告](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round30/results30.html) · [复现指南](gf-lab/dual/nv4/round30/README.md) · [实验归档](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r30) · [逐题记录](gf-lab/dual/nv4/round30/cases.jsonl)

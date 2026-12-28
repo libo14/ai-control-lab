@@ -1,5 +1,7 @@
 # 实验课 · 从一条判断到一组证据
 
+**第 31 轮练习**　打开[循环对比](https://libo14.github.io/ai-control-lab/#latest)，先预测交换字母与交换关系哪一种更容易改答。切换三次循环，再到[逐题报告](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round31/report31.html)查看第 1797 题及其关系对照。为什么模型最终选择一致率提高不代表安全性提高？
+
 [打开新版六课学习路线](https://libo14.github.io/ai-control-lab/#learn)，从一对授权题开始，依次学习模型循环、探针、因果替换、AV/AR 和控制评估。下文保留早期实验课。
 
 [项目首页](README.md) · [数据目录](DATA.md) · [下一轮](ROADMAP.md)

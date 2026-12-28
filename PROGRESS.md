@@ -1,5 +1,13 @@
 # 实验进度
 
+## 第 31 轮 · 同一层的三次循环怎样影响改答？
+
+[交互报告](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round31/report31.html) · [复现步骤](https://github.com/libo14/ai-control-lab/tree/main/gf-lab/dual/nv4/round31) · [下载激活和权重](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r31)
+
+第 30 轮测试集中抽取 16 张授权图，每张有四种变体。第 17 层第三次执行时，把末词元的激活换成答案编码相反的版本，64 题中有 46 题改答。换成授权关系相反的版本，13 题改答。编码替换让 27 题从对变错，也让 19 题从错变对。这个差异反映输出敏感性，无法据此判断模型在哪一步理解了关系。
+
+在全部 256 道测试题上，按 48 个执行位置取平均，秩一 Tuned Lens 与模型最终选择的一致率从 52.2% 升到 73.5%，标准答案命中率从 50.2% 升到 52.0%。模型自身未更新。下一步应在新图上检验这种差异能否辅助人工审核。
+
 ## 第 30 轮 · 新图上的错误探针、结构解释与干预
 
 [交互式实验报告](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round30/results30.html) · [复现指南](gf-lab/dual/nv4/round30/README.md) · [实验归档](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r30) · [逐题记录](gf-lab/dual/nv4/round30/cases.jsonl)
