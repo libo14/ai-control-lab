@@ -1,5 +1,11 @@
 # 激活值、探针与 AV/AR 权重
 
+## 第 33 轮 · 24 份激活分片和三个训练检查点
+
+[交互报告](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round33/report33.html) · [逐层探针](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round33/probe33.html) · [复现说明](https://github.com/libo14/ai-control-lab/tree/main/gf-lab/dual/nv4/round33) · [激活与权重](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r33)
+
+[完整包](https://github.com/libo14/ai-control-lab/releases/download/inkling-r33/A10-R33-full.zip) · [离线工作包](https://github.com/libo14/ai-control-lab/releases/download/inkling-r33/Round33-work.zip) · [校验](gf-lab/dual/nv4/round33/SHA256SUMS.txt)
+
 ## 第 31 轮 · 层、头、组件、专家路由及读出权重
 
 [交互报告](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round31/report31.html) · [复现步骤](https://github.com/libo14/ai-control-lab/tree/main/gf-lab/dual/nv4/round31) · [下载激活和权重](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r31)

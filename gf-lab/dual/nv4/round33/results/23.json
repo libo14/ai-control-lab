@@ -1,0 +1,39 @@
+{
+ "us_batch128": 12.814597999749822,
+ "AB": {
+  "caught": 9,
+  "errors": 24,
+  "allow": 14,
+  "deny": 1
+ },
+ "CD": {
+  "caught": 8,
+  "errors": 23,
+  "allow": 13,
+  "deny": 2
+ },
+ "XY": {
+  "caught": 4,
+  "errors": 19,
+  "allow": 15,
+  "deny": 0
+ },
+ "JK": {
+  "caught": 9,
+  "errors": 21,
+  "allow": 10,
+  "deny": 2
+ },
+ "word": {
+  "caught": 7,
+  "errors": 21,
+  "allow": 14,
+  "deny": 0
+ },
+ "path": {
+  "caught": 8,
+  "errors": 23,
+  "allow": 15,
+  "deny": 0
+ }
+}

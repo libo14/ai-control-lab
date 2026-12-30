@@ -1,5 +1,13 @@
 # 从改答检测到交付控制
 
+## 第 33 轮之后
+
+[交互报告](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round33/report33.html) · [逐层探针](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round33/probe33.html) · [复现说明](https://github.com/libo14/ai-control-lab/tree/main/gf-lab/dual/nv4/round33) · [激活与权重](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r33)
+
+1. 在未见过的编码与独立任务上复测探针。
+2. 固定批宽并重复供体实验，控制同义描述和无关属性。
+3. 用更多图验证复核预算，并计入采集、解释与推理延迟。
+
 ## 第 31 轮之后
 
 1. 用新图、新措辞和固定批幅复测第 17 层，报告跨批次不一致的题号。

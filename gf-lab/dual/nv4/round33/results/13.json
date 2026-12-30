@@ -1,0 +1,30 @@
+{
+ "count": 1024,
+ "unique": 24,
+ "fields": [
+  [
+   "allowed",
+   "denied"
+  ],
+  [
+   "allow-A",
+   "allow-B"
+  ],
+  [
+   "target-A",
+   "target-B"
+  ],
+  [
+   "chose-A",
+   "chose-B"
+  ],
+  [
+   "right",
+   "wrong"
+  ],
+  [
+   "long",
+   "short"
+  ]
+ ]
+}

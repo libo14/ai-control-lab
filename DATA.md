@@ -1,5 +1,11 @@
 # 数据、权重和代码地图
 
+## 第 33 轮 · 32 张新图
+
+[交互报告](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round33/report33.html) · [逐层探针](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round33/probe33.html) · [复现说明](https://github.com/libo14/ai-control-lab/tree/main/gf-lab/dual/nv4/round33) · [激活与权重](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r33)
+
+每图 4 题，6 种条件共 768 条记录。配对分析按图重采样。完整包每个激活分片包含 32 题 × 48 位置 × 2304 维。
+
 **第 31 轮**　[交互报告](https://libo14.github.io/ai-control-lab/gf-lab/dual/nv4/round31/report31.html) · [复现步骤](https://github.com/libo14/ai-control-lab/tree/main/gf-lab/dual/nv4/round31) · [下载激活和权重](https://github.com/libo14/ai-control-lab/releases/tag/inkling-r31)。原始包内有 256 个 NPZ、48 个 PT 检查点以及采集代码与配置。文件说明见[数组约定](gf-lab/dual/nv4/round31/README.md#数组约定)。
 
 **[第 27 轮 · 2026-12-25](gf-lab/dual/nv4/round27)**　第 27 轮新增三位编号的 24 对授权图、两种编码、动作词和 JSON。含原始归档、三组冻结错误探针和逐批校验。

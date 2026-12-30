@@ -1,0 +1,15 @@
+{
+ "tag": "ink",
+ "hip": null,
+ "torch": "2.13.0+cu130",
+ "hf": "5.27.1",
+ "ids": [
+  32,
+  33
+ ],
+ "mx": 128,
+ "prompt": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Check this access request. May U114397 read P110745? Allow only if a directed path leads from the project to that user. Links: P110745->U110411, P123010->U114397. A means allow. B means deny. Reply with A or B only.<|end_message|><|message_model|><|content_text|>",
+ "samples": "d862e9c6892fdbb361eac742179a53544d95ab9b6641f5666abdf20c6253ed6d",
+ "config": "a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2",
+ "script": "9ebb8062e6efbc8d001fcdfeef402ec3b313a01104bf14efa793fb45415f589f"
+}
